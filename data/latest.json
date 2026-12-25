@@ -1,8 +1,12 @@
 {
-  "updatedAt": "2026-12-25T08:18:16.095Z",
+  "updatedAt": "2026-12-25T08:36:11.336Z",
   "sources": {
-    "game": "error: steam: The operation was aborted due to timeout",
-    "tech": "ok",
+    "cn_free": "ok",
+    "cn_grossing": "ok",
+    "us_free": "ok",
+    "steam": "ok",
+    "hackernews": "ok",
+    "github": "ok",
     "finance": "ok"
   },
   "game": {
@@ -554,22 +558,143 @@
         }
       ]
     },
-    "steam": []
+    "steam": [
+      {
+        "rank": 1,
+        "name": "CS2",
+        "peak": 1255940,
+        "url": "https://store.steampowered.com/app/730/"
+      },
+      {
+        "rank": 2,
+        "name": "Dota 2",
+        "peak": 774351,
+        "url": "https://store.steampowered.com/app/570/"
+      },
+      {
+        "rank": 3,
+        "name": "绝地求生 PUBG",
+        "peak": 891468,
+        "url": "https://store.steampowered.com/app/578080/"
+      },
+      {
+        "rank": 4,
+        "name": "Wallpaper Engine 壁纸引擎",
+        "peak": 112194,
+        "url": "https://store.steampowered.com/app/431960/"
+      },
+      {
+        "rank": 5,
+        "name": "流放之路2",
+        "peak": 425430,
+        "url": "https://store.steampowered.com/app/2694490/"
+      },
+      {
+        "rank": 6,
+        "name": "ROB RUN",
+        "peak": 324095,
+        "url": "https://store.steampowered.com/app/4262460/"
+      },
+      {
+        "rank": 7,
+        "name": "Deadlock",
+        "peak": 182586,
+        "url": "https://store.steampowered.com/app/1422450/"
+      },
+      {
+        "rank": 8,
+        "name": "Apex 英雄",
+        "peak": 200389,
+        "url": "https://store.steampowered.com/app/1172470/"
+      },
+      {
+        "rank": 9,
+        "name": "杀戮尖塔2",
+        "peak": 119800,
+        "url": "https://store.steampowered.com/app/2868840/"
+      },
+      {
+        "rank": 10,
+        "name": "战争雷霆",
+        "peak": 112240,
+        "url": "https://store.steampowered.com/app/236390/"
+      },
+      {
+        "rank": 11,
+        "name": "彩虹六号：围攻",
+        "peak": 84656,
+        "url": "https://store.steampowered.com/app/359550/"
+      },
+      {
+        "rank": 12,
+        "name": "漫威争锋",
+        "peak": 78842,
+        "url": "https://store.steampowered.com/app/2767030/"
+      },
+      {
+        "rank": 13,
+        "name": "App 1938090",
+        "peak": 74802,
+        "url": "https://store.steampowered.com/app/1938090/"
+      },
+      {
+        "rank": 14,
+        "name": "黎明杀机",
+        "peak": 56530,
+        "url": "https://store.steampowered.com/app/381210/"
+      },
+      {
+        "rank": 15,
+        "name": "App 1973530",
+        "peak": 80061,
+        "url": "https://store.steampowered.com/app/1973530/"
+      },
+      {
+        "rank": 16,
+        "name": "几何冲刺",
+        "peak": 53845,
+        "url": "https://store.steampowered.com/app/322170/"
+      },
+      {
+        "rank": 17,
+        "name": "星露谷物语",
+        "peak": 103294,
+        "url": "https://store.steampowered.com/app/413150/"
+      },
+      {
+        "rank": 18,
+        "name": "星际战甲",
+        "peak": 79300,
+        "url": "https://store.steampowered.com/app/230410/"
+      },
+      {
+        "rank": 19,
+        "name": "腐蚀 Rust",
+        "peak": 116043,
+        "url": "https://store.steampowered.com/app/252490/"
+      },
+      {
+        "rank": 20,
+        "name": "泰拉瑞亚",
+        "peak": 46801,
+        "url": "https://store.steampowered.com/app/105600/"
+      }
+    ]
   },
   "tech": {
     "hackernews": [
       {
         "rank": 1,
         "title": "Open-source AI backers are organizing for a Washington fight",
-        "points": 1455,
-        "comments": 512,
+        "points": 1470,
+        "comments": 515,
         "url": "https://www.semafor.com/article/12/23/2026/open-source-ai-backers-are-organizing-for-a-washington-fight",
         "titleZh": ""
       },
       {
         "rank": 2,
         "title": "Shellvetica",
-        "points": 1376,
+        "points": 1377,
         "comments": 166,
         "url": "https://eieio.games/shellvetica/",
         "titleZh": ""
@@ -577,15 +702,15 @@
       {
         "rank": 3,
         "title": "Tell HN: Merry Christmas",
-        "points": 1240,
-        "comments": 380,
+        "points": 1260,
+        "comments": 388,
         "url": "https://news.ycombinator.com/item?id=51039205",
         "titleZh": ""
       },
       {
         "rank": 4,
         "title": "Jensen Huang says Nvidia will now be a frontier AI model company",
-        "points": 1182,
+        "points": 1189,
         "comments": 718,
         "url": "https://vectorwire.ai/article/jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-company-9abdda",
         "titleZh": ""
@@ -593,7 +718,7 @@
       {
         "rank": 5,
         "title": "Getting Started with Open Models",
-        "points": 971,
+        "points": 993,
         "comments": 139,
         "url": "https://gist.github.com/abalashov/8d0dcc9f036381b235c0e229541b78c0",
         "titleZh": ""
@@ -601,23 +726,23 @@
       {
         "rank": 6,
         "title": "Dutch court orders Meta to halt sales of smart glasses in the Netherlands",
-        "points": 797,
-        "comments": 1068,
+        "points": 807,
+        "comments": 1075,
         "url": "https://www.reuters.com/world/dutch-court-orders-meta-halt-sales-smart-glasses-netherlands-2026-12-24/",
         "titleZh": ""
       },
       {
         "rank": 7,
         "title": "Backdoor in upstream anacron since Dec 2025",
-        "points": 499,
-        "comments": 151,
+        "points": 504,
+        "comments": 156,
         "url": "https://www.openwall.com/lists/oss-security/2026/12/24/12",
         "titleZh": ""
       },
       {
         "rank": 8,
         "title": "An Arm Hackintosh with a Metal driver for AMD RDNA3 GPUs",
-        "points": 487,
+        "points": 488,
         "comments": 224,
         "url": "https://www.jeffgeerling.com/blog/2026/thelio-astra-hackintosh-with-amd-gpu/",
         "titleZh": ""
@@ -625,23 +750,23 @@
       {
         "rank": 9,
         "title": "Opus had silently removed full protein sequences from our mutation SFT data",
-        "points": 364,
-        "comments": 111,
+        "points": 399,
+        "comments": 119,
         "url": "https://twitter.com/wufang40615703/status/2136311263143874671",
         "titleZh": ""
       },
       {
         "rank": 10,
         "title": "A full 0-click AirDrop chain from a TLS bug",
-        "points": 272,
-        "comments": 74,
+        "points": 278,
+        "comments": 77,
         "url": "https://calif.io/research/airdrop",
         "titleZh": ""
       },
       {
         "rank": 11,
         "title": "Show HN: I rebuilt 5.3 km of the Berlin Wall in 3D, with its 1984 graffiti",
-        "points": 258,
+        "points": 264,
         "comments": 91,
         "url": "https://mackgrenfell.com/berlin-wall",
         "titleZh": ""
@@ -649,39 +774,39 @@
       {
         "rank": 12,
         "title": "The hard problem of consciousness doesn't correlate with anything",
-        "points": 253,
-        "comments": 438,
+        "points": 256,
+        "comments": 445,
         "url": "https://www.astralcodexten.com/p/the-hard-problem-of-consciousness",
         "titleZh": ""
       },
       {
         "rank": 13,
         "title": "The CIA Station in Mexico: The Last JFK Assassination Records Secrets",
-        "points": 247,
-        "comments": 117,
+        "points": 250,
+        "comments": 121,
         "url": "https://nsarchive.gwu.edu/briefing-book/intelligence-mexico/2026-10-01/cia-station-mexico-last-jfk-assassination-records",
         "titleZh": ""
       },
       {
         "rank": 14,
         "title": "Show HN: Say Sans – see how English sounds",
-        "points": 219,
-        "comments": 109,
+        "points": 222,
+        "comments": 110,
         "url": "https://adam.am/saysans/",
         "titleZh": ""
       },
       {
         "rank": 15,
         "title": "For decades, he unclogged Mexico City's sewers. No one wants to replace him",
-        "points": 172,
-        "comments": 86,
+        "points": 175,
+        "comments": 87,
         "url": "https://www.nytimes.com/2026/12/23/world/americas/mexico-city-sewer-drains-diver.html",
         "titleZh": ""
       },
       {
         "rank": 16,
         "title": "The IBM mainframe: How it runs and why it survives (2023)",
-        "points": 165,
+        "points": 168,
         "comments": 81,
         "url": "https://arstechnica.com/information-technology/2023/07/the-ibm-mainframe-how-it-runs-and-why-it-survives/",
         "titleZh": ""
@@ -689,33 +814,33 @@
       {
         "rank": 17,
         "title": "I built a live commentator for my kids' table hockey game",
-        "points": 153,
-        "comments": 25,
+        "points": 155,
+        "comments": 26,
         "url": "https://simedw.com/2026/12/23/tinyrink-ice-hockey/",
         "titleZh": ""
       },
       {
         "rank": 18,
         "title": "I spent three months investigating Pangram's false positives",
-        "points": 148,
-        "comments": 82,
+        "points": 150,
+        "comments": 84,
         "url": "https://www.xda-developers.com/spent-three-months-investigating-pangram-building-own-ai-detector/",
         "titleZh": ""
       },
       {
         "rank": 19,
-        "title": "Roc is sans-io",
-        "points": 131,
-        "comments": 25,
-        "url": "https://arjunbajaj.com/roc-is-sans-io/",
+        "title": "What's New in Ruby 4.1",
+        "points": 136,
+        "comments": 42,
+        "url": "https://nithinbekal.com/posts/ruby-4-1/",
         "titleZh": ""
       },
       {
         "rank": 20,
-        "title": "What's New in Ruby 4.1",
-        "points": 128,
-        "comments": 41,
-        "url": "https://nithinbekal.com/posts/ruby-4-1/",
+        "title": "Roc is sans-io",
+        "points": 131,
+        "comments": 28,
+        "url": "https://arjunbajaj.com/roc-is-sans-io/",
         "titleZh": ""
       }
     ],
@@ -724,7 +849,7 @@
         "repo": "nextlevelbuilder/ui-ux-pro-max-skill",
         "desc": "An AI skill that provides design intelligence for building professional UI/UX across multiple platforms.",
         "lang": "Python",
-        "stars": "170,718",
+        "stars": "170,754",
         "today": "1,251",
         "url": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill"
       },
@@ -732,7 +857,7 @@
         "repo": "google-gemini/demolab",
         "desc": "Skills, prompts, and scripts used to build and reproduce Gemini model demos",
         "lang": "JavaScript",
-        "stars": "9,665",
+        "stars": "9,681",
         "today": "560",
         "url": "https://github.com/google-gemini/demolab"
       },
@@ -740,7 +865,7 @@
         "repo": "google/skills",
         "desc": "Agent Skills for Google products and technologies",
         "lang": "Python",
-        "stars": "27,580",
+        "stars": "27,585",
         "today": "267",
         "url": "https://github.com/google/skills"
       },
@@ -748,7 +873,7 @@
         "repo": "NVIDIA/NOCA",
         "desc": "NVIDIA Open Computer Agent (NOCA): a computer-use agent and CLI for desktop, browser, and terminal workflows on isolated target machines.",
         "lang": "Python",
-        "stars": "12,621",
+        "stars": "12,633",
         "today": "1,669",
         "url": "https://github.com/NVIDIA/NOCA"
       },
@@ -756,7 +881,7 @@
         "repo": "earendil-works/pi",
         "desc": "AI agent toolkit: unified LLM API, agent loop, TUI, coding agent CLI",
         "lang": "TypeScript",
-        "stars": "129,563",
+        "stars": "129,568",
         "today": "422",
         "url": "https://github.com/earendil-works/pi"
       },
@@ -764,7 +889,7 @@
         "repo": "stablyai/orca",
         "desc": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.",
         "lang": "TypeScript",
-        "stars": "212,045",
+        "stars": "212,097",
         "today": "3,035",
         "url": "https://github.com/stablyai/orca"
       },
@@ -772,7 +897,7 @@
         "repo": "kalil0321/reverse-api-engineer",
         "desc": "Reverse engineer any website into a typed API client. Works with Claude Code, Codex, Cursor and OpenCode.",
         "lang": "Python",
-        "stars": "10,549",
+        "stars": "10,567",
         "today": "986",
         "url": "https://github.com/kalil0321/reverse-api-engineer"
       },
@@ -780,7 +905,7 @@
         "repo": "f/prompts.chat",
         "desc": "f.k.a. Awesome ChatGPT Prompts. Share, discover, and collect prompts from the community. Free and open source — self-host for your organization with complete privacy.",
         "lang": "MDX",
-        "stars": "181,382",
+        "stars": "181,389",
         "today": "127",
         "url": "https://github.com/f/prompts.chat"
       },
@@ -788,7 +913,7 @@
         "repo": "hacksider/Deep-Live-Cam",
         "desc": "real time face swap and one-click video deepfake with only a single image",
         "lang": "Python",
-        "stars": "102,192",
+        "stars": "102,197",
         "today": "450",
         "url": "https://github.com/hacksider/Deep-Live-Cam"
       },
@@ -796,7 +921,7 @@
         "repo": "alibaba/open-code-review",
         "desc": "Secure, fast, efficient, battle-tested at Alibaba's scale. Hybrid architecture code review tool: deterministic pipelines + LLM Agent, precise line-level comments, built-in multi-language ruleset (NPE, thread-safety, XSS, SQL injection), OpenAI & Anthropic compatible.",
         "lang": "Go",
-        "stars": "61,002",
+        "stars": "61,012",
         "today": "444",
         "url": "https://github.com/alibaba/open-code-review"
       },
@@ -804,7 +929,7 @@
         "repo": "BerriAI/litellm",
         "desc": "The fastest, litest AI Gateway. Rust core with Python SDK. Call 100+ LLM APIs in OpenAI (or native) format with cost tracking, guardrails, load balancing, and logging [Bedrock, Azure, OpenAI, Anthropic, OpenAI, VertexAI, vLLM, Nvidia NIM]",
         "lang": "Python",
-        "stars": "65,876",
+        "stars": "65,879",
         "today": "75",
         "url": "https://github.com/BerriAI/litellm"
       },
@@ -812,7 +937,7 @@
         "repo": "fastrepl/anarlog",
         "desc": "Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK & native Rust/GPUI alternative to Granola.",
         "lang": "Rust",
-        "stars": "14,335",
+        "stars": "14,341",
         "today": "373",
         "url": "https://github.com/fastrepl/anarlog"
       },
@@ -820,7 +945,7 @@
         "repo": "anthropics/skills",
         "desc": "Public repository for Agent Skills",
         "lang": "Python",
-        "stars": "212,063",
+        "stars": "212,070",
         "today": "414",
         "url": "https://github.com/anthropics/skills"
       },
@@ -828,7 +953,7 @@
         "repo": "pingdotgg/t3code",
         "desc": "The best way to control Claude Code, Codex and more from any computer or phone",
         "lang": "TypeScript",
-        "stars": "111,403",
+        "stars": "111,412",
         "today": "1,051",
         "url": "https://github.com/pingdotgg/t3code"
       },
@@ -836,7 +961,7 @@
         "repo": "anthropics/sandbox-runtime",
         "desc": "A lightweight sandboxing tool for enforcing filesystem and network restrictions on arbitrary processes at the OS level, without requiring a container.",
         "lang": "TypeScript",
-        "stars": "8,515",
+        "stars": "8,520",
         "today": "435",
         "url": "https://github.com/anthropics/sandbox-runtime"
       },
@@ -844,7 +969,7 @@
         "repo": "pydantic/monty",
         "desc": "A secure Python sandbox, written in Rust, for code written by AI.",
         "lang": "Rust",
-        "stars": "9,968",
+        "stars": "9,977",
         "today": "118",
         "url": "https://github.com/pydantic/monty"
       },
@@ -852,7 +977,7 @@
         "repo": "Thysrael/Horizon",
         "desc": "📡 Your own AI-powered news radar. Generates daily briefings in English & Chinese. | 用 AI 构建你专属的新闻雷达",
         "lang": "Python",
-        "stars": "17,304",
+        "stars": "17,326",
         "today": "361",
         "url": "https://github.com/Thysrael/Horizon"
       },
@@ -860,7 +985,7 @@
         "repo": "x119/OpenIHU",
         "desc": "Take control of your Volvo.",
         "lang": "Python",
-        "stars": "273",
+        "stars": "276",
         "today": "37",
         "url": "https://github.com/x119/OpenIHU"
       }
@@ -869,213 +994,213 @@
   "finance": [
     {
       "rank": 1,
+      "title": "中证协发布两项团体标准",
+      "summary": "【中证协发布两项团体标准】中证协公告，根据《团体标准管理规定》和《中国证券业协会团体标准工作规范》的相关规定，经第八届理事会第十一次会议表决通过，《证券公司投资者适当性管理规范》（编号：T/TSAC 001—2026）、《证券公司投资者纠纷",
+      "time": "16:29",
+      "url": "https://finance.eastmoney.com/a/202612253964355749.html"
+    },
+    {
+      "rank": 2,
+      "title": "智飞生物：收到重庆证监局警示函",
+      "summary": "【智飞生物：收到重庆证监局警示函】智飞生物(300122.SZ)公告称，公司及相关人员收到重庆证监局下发的行政监管措施决定书，因2025年一季度、半年度、三季度未充分评估部分存货减值迹象，存货跌价准备计提不及时不充分，导致相关财务数据披露不",
+      "time": "16:28",
+      "url": "https://finance.eastmoney.com/a/202612253964356223.html"
+    },
+    {
+      "rank": 3,
+      "title": "沙特国际机场11亿美元签下30年“长单”",
+      "summary": "【沙特国际机场11亿美元签下30年“长单”】沙特周四签署了一项为期30年、投资额11亿美元的协议，旨在开发阿卜哈国际机场新航站楼。该项目计划到2030年将机场年旅客吞吐量提升至700多万人次，待所有建设阶段完成后则超过1300万人次。",
+      "time": "16:27",
+      "url": "https://finance.eastmoney.com/a/202612253964355351.html"
+    },
+    {
+      "rank": 4,
+      "title": "哈三联：签署P-CAB创新药项目技术转让合同",
+      "summary": "【哈三联：签署P-CAB创新药项目技术转让合同】12月25日，哈三联(002900.SZ)公告称，公司与沈阳药科大学签署《技术转让合同》，沈阳药科大学将其持有的P-CAB创新药项目相关专利及技术成果的全球权益独家、有偿转让给公司，转让价款总",
+      "time": "16:27",
+      "url": "https://finance.eastmoney.com/a/202612253964355666.html"
+    },
+    {
+      "rank": 5,
+      "title": "中国远洋运输公司增资至380.7亿 增幅约372%",
+      "summary": "【中国远洋运输公司增资至380.7亿 增幅约372%】天眼查显示，近日，中国远洋运输有限公司发生工商变更，注册资本由约80.7亿人民币增至约380.7亿人民币，增幅约372%。该公司成立于1983年10月，法定代表人为万敏，经营范围包括国际",
+      "time": "16:25",
+      "url": "https://finance.eastmoney.com/a/202612253964353847.html"
+    },
+    {
+      "rank": 6,
+      "title": "2026年全国棉花总产量达658.4万吨",
+      "summary": "【2026年全国棉花总产量达658.4万吨】国家统计局今天发布的数据显示，2026年全国棉花产量为658.4万吨，总体保持稳定。分地区看，新疆植棉预期收益稳定，棉农种植意愿较强，播种面积比上年增加76.7万亩；良种推广和配套栽培技术持续改进",
+      "time": "16:24",
+      "url": "https://finance.eastmoney.com/a/202612253964349880.html"
+    },
+    {
+      "rank": 7,
+      "title": "嘉环科技携手东南大学、华为共建AIPL人工智能实践实验室",
+      "summary": "【嘉环科技携手东南大学、华为共建AIPL人工智能实践实验室】据嘉环科技官微消息，近日，嘉环科技联合东南大学数学学院、华为共同举行交流座谈会暨AIPL（AI Practice Lab，人工智能实践实验室）揭牌仪式。此次揭牌标志着三方协同合作迈",
+      "time": "16:22",
+      "url": "https://finance.eastmoney.com/a/202612253964349786.html"
+    },
+    {
+      "rank": 8,
+      "title": "豫食协肉制品专委会成立 将推进“河南肉篮子”产品规划",
+      "summary": "【豫食协肉制品专委会成立 将推进“河南肉篮子”产品规划】12月24日，河南省食品工业协会肉制品专业委员会正式成立。记者在现场获悉，河南牧业经济学院食品科学学院院长邹建任专委会主任，河南华英农业发展股份有限公司、河南华昱控股有限公司等为副主任",
+      "time": "16:21",
+      "url": "https://finance.eastmoney.com/a/202612253964346125.html"
+    },
+    {
+      "rank": 9,
+      "title": "伊朗称两艘油轮在霍尔木兹海峡附近海域发生爆炸",
+      "summary": "【伊朗称两艘油轮在霍尔木兹海峡附近海域发生爆炸】据央视新闻，当地时间25日，伊朗伊斯兰革命卫队海军表示，当天清晨，两艘油轮，一艘位于霍尔木兹海峡以东，另一艘位于盖奈姆岛以北海域，发生触雷爆炸并起火。这两艘油轮当时正通过“船对船”转运方式进行",
+      "time": "16:20",
+      "url": "https://finance.eastmoney.com/a/202612253964346568.html"
+    },
+    {
+      "rank": 10,
+      "title": "科华生物：取得7项医疗器械注册证",
+      "summary": "【科华生物：取得7项医疗器械注册证】科华生物(002022.SZ)公告称，公司及全资子公司西安科华近日收到上海市药监局和陕西省药监局颁发的医疗器械注册证，共取得7项产品注册证，包括载脂蛋白C2测定试剂盒、脂联素测定试剂盒、乳酸脱氢酶同工酶1",
+      "time": "16:16",
+      "url": "https://finance.eastmoney.com/a/202612253964343673.html"
+    },
+    {
+      "rank": 11,
+      "title": "科力远：子公司补缴税款及滞纳金合计2195.96万元",
+      "summary": "【科力远：子公司补缴税款及滞纳金合计2195.96万元】科力远(600478.SH)公告称，公司全资子公司佛山科霸近日补缴税款及滞纳金合计2195.96万元，其中税款1185.18万元，滞纳金1010.78万元。本次补缴不涉及行政处罚，将计",
+      "time": "16:12",
+      "url": "https://finance.eastmoney.com/a/202612253964342595.html"
+    },
+    {
+      "rank": 12,
+      "title": "工信部NVDB提示：防范Apache Traffic Server多个超高危安全漏洞",
+      "summary": "【工信部NVDB提示：防范Apache Traffic Server多个超高危安全漏洞】近日，工业和信息化部网络安全威胁和漏洞信息共享平台（NVDB）监测发现，Apache Traffic Server存在5个超高危安全漏洞，危害严重。",
+      "time": "16:11",
+      "url": "https://finance.eastmoney.com/a/202612253964342628.html"
+    },
+    {
+      "rank": 13,
       "title": "凯美特气：安庆凯美特检修完成并复产",
       "summary": "【凯美特气：安庆凯美特检修完成并复产】凯美特气(002549.SZ)公告称，公司全资子公司安庆凯美特根据上游例行停车检修安排，于2026年9月5日同步停车，现已完成全部检修及维护保养，进入正常生产状态。",
       "time": "16:10",
       "url": "https://finance.eastmoney.com/a/202612253964342377.html"
     },
     {
-      "rank": 2,
+      "rank": 14,
       "title": "中国电信：2027年要深化Token经营 全面推进“智改”",
       "summary": "【中国电信：2027年要深化Token经营 全面推进“智改”】据人民邮电报消息，12月24日至25日，中国电信2027年度工作会在京召开。会议要求，2027年，全集团要全面深入实施云改数转智惠战略，高质量完成全年各项目标任务。",
       "time": "16:10",
       "url": "https://finance.eastmoney.com/a/202612253964342462.html"
     },
     {
-      "rank": 3,
+      "rank": 15,
       "title": "伊朗声称两艘油轮在霍尔木兹海峡附近触雷起火",
       "summary": "伊朗声称两艘油轮在霍尔木兹海峡附近触雷起火。",
       "time": "16:07",
       "url": "https://finance.eastmoney.com/a/202612253964341274.html"
     },
     {
-      "rank": 4,
+      "rank": 16,
       "title": "深圳续期个人申请深圳市新能源小汽车增量指标申领指引",
       "summary": "【深圳续期个人申请深圳市新能源小汽车增量指标申领指引】本市户籍人员、非本市户籍的内地居民，在本市办理境外人员临时住宿登记且有效的华侨、港澳台地区居民以及在本市办理签证或居留许可且有效的外国人，符合《深圳市小汽车增量调控管理实施细则》第十五条",
       "time": "16:05",
       "url": "https://finance.eastmoney.com/a/202612253964341059.html"
     },
     {
-      "rank": 5,
+      "rank": 17,
       "title": "印度对马来西亚邻苯二甲酸二异壬酯征收反倾销税",
       "summary": "【印度对马来西亚邻苯二甲酸二异壬酯征收反倾销税】据中国贸易救济信息网消息，2026年12月23日，印度财政部税收局发布第43/2026-Customs(ADD)号通报称，接受印度商工部于2026年9月25日对原产于或进口自马来西亚的邻苯二甲",
       "time": "16:03",
       "url": "https://finance.eastmoney.com/a/202612253964340682.html"
     },
     {
-      "rank": 6,
+      "rank": 18,
       "title": "特斯拉获批收购德国机床厂商 马斯克落子机器人上游设备",
       "summary": "【特斯拉获批收购德国机床厂商 马斯克落子机器人上游设备】德国联邦卡特尔局宣布，批准特斯拉收购德国精密机床制造商埃马克（EMAG）集团的部分资产。交易标的包括制造系统与高精度机床（金属成型、电化学加工设备）、激光加工设备、配套知识产权以及相关",
       "time": "16:03",
       "url": "https://finance.eastmoney.com/a/202612253964340456.html"
     },
     {
-      "rank": 7,
+      "rank": 19,
       "title": "巴西对韩国冷轧板卷启动反倾销调查",
       "summary": "【巴西对韩国冷轧板卷启动反倾销调查】据中国贸易救济信息网12月25日消息，2026年12月15日，巴西发展、工业、贸易和服务部外贸秘书处发布2026年第124号公告，应巴西国内企业提交的申请，对原产于韩国的冷轧板卷启动反倾销调查。",
       "time": "16:03",
       "url": "https://finance.eastmoney.com/a/202612253964339384.html"
     },
     {
-      "rank": 8,
+      "rank": 20,
       "title": "土耳其11月旅游入境人数同比下降3.52%",
       "summary": "土耳其11月旅游入境人数同比下降3.52%。",
       "time": "16:02",
       "url": "https://finance.eastmoney.com/a/202612253964340575.html"
     },
     {
-      "rank": 9,
+      "rank": 21,
       "title": "比特币站上5万美元关口 过去24小时涨1.48%",
       "summary": "【比特币站上5万美元关口 过去24小时涨1.48%】行情数据显示，比特币报50,085.60美元，创12月10日以来新高，过去24小时上涨1.48%；以太坊报1,582.87美元，上涨0.37%；Solana上涨0.98%，比特币现金上涨0",
       "time": "15:53",
       "url": "https://finance.eastmoney.com/a/202612253964334524.html"
     },
     {
-      "rank": 10,
+      "rank": 22,
       "title": "券商估计三星电子剩余可用于股东回报的资金规模为55万亿至75万亿韩元",
       "summary": "【券商估计三星电子剩余可用于股东回报的资金规模为55万亿至75万亿韩元】韩国KB证券25日测算，三星电子剩余可用于股东回报的资金规模预估为55万亿至75万亿韩元。KB证券预计，在股息所得单独征税制度修订后，三星电子将大幅提高剩余股东回报资金",
       "time": "15:53",
       "url": "https://finance.eastmoney.com/a/202612253964334182.html"
     },
     {
-      "rank": 11,
+      "rank": 23,
       "title": "马斯克称明年AI将全方面超越人类",
       "summary": "【马斯克称明年AI将全方面超越人类】特斯拉和SpaceX首席执行官马斯克25日在社交平台转发网友帖文，并评论：“到2027年，AI将在几乎所有方面超越人类。”他认为，人类实际上已经进入AI奇点时代，未来10至15年全球机器人数量可能达到数十",
       "time": "15:49",
       "url": "https://finance.eastmoney.com/a/202612253964332779.html"
     },
     {
-      "rank": 12,
+      "rank": 24,
+      "title": "市场震荡调整！大资金依旧出手ETF 何时否极泰来？",
+      "summary": "【市场震荡调整！大资金依旧出手ETF 何时否极泰来？】依旧值得注意的是，市场不断回落之际，大资金不断出手承接，2只宽基ETF成交爆量，科创50ETF广发全天成交近90亿元，创历史天量，较上一日激增超11.6倍，全天换手率达99.8%；沪深3",
+      "time": "15:49",
+      "url": "https://finance.eastmoney.com/a/202612253964335051.html"
+    },
+    {
+      "rank": 25,
       "title": "广州市番禺区市监局：对卡蓓诺运营方介入调查",
       "summary": "【广州市番禺区市监局：对卡蓓诺运营方介入调查】12月25日，记者从广州市番禺区市场监督管理局了解到，该局已对广州市平辰贸易有限公司就卡蓓诺洗发水宣传内容等介入调查。据公开资料显示，广州市平辰贸易有限公司为卡蓓诺商标持有者及运营方。此前该品牌",
       "time": "15:48",
       "url": "https://finance.eastmoney.com/a/202612253964332650.html"
     },
     {
-      "rank": 13,
+      "rank": 26,
       "title": "一品红：全资子公司获盐酸丙卡特罗颗粒药品注册证书",
       "summary": "【一品红：全资子公司获盐酸丙卡特罗颗粒药品注册证书】一品红(300723.SZ)公告称，公司全资子公司广州一品红制药近日收到国家药监局核准签发的盐酸丙卡特罗颗粒《药品注册证书》。该药品注册分类为化学药品3类，视同通过一致性评价，适应症为缓解",
       "time": "15:48",
       "url": "https://finance.eastmoney.com/a/202612253964332552.html"
     },
     {
-      "rank": 14,
+      "rank": 27,
       "title": "晨星预计美六大科技巨头明年资本支出达1.2万亿美元 增速从87%骤降至约30%",
       "summary": "【晨星预计美六大科技巨头明年资本支出达1.2万亿美元 增速从87%骤降至约30%】晨星公司预计，谷歌、微软、亚马逊、Meta、SpaceX和甲骨文这六家公司明年的合计资本支出将达到1.2万亿美元，高于今年预计的9000亿美元，但增速将从今年",
       "time": "15:46",
       "url": "https://finance.eastmoney.com/a/202612253964332211.html"
     },
     {
-      "rank": 15,
+      "rank": 28,
       "title": "海泰新光：光通信业务整体仍处于培育拓展阶段",
       "summary": "【海泰新光：光通信业务整体仍处于培育拓展阶段】海泰新光(688677)12月25日在互动平台表示，光通信业务整体仍处于培育拓展阶段，新技术研发、客户验证及商业化落地均存在不确定性。",
       "time": "15:44",
       "url": "https://finance.eastmoney.com/a/202612253964328784.html"
     },
     {
-      "rank": 16,
+      "rank": 29,
       "title": "偷拍侵犯隐私 荷兰一法院裁决禁售Meta智能眼镜",
       "summary": "【偷拍侵犯隐私 荷兰一法院裁决禁售Meta智能眼镜】荷兰阿姆斯特丹一家法院24日作出裁决，禁止美国元宇宙平台公司(Meta)的智能眼镜在荷兰境内销售，称该设备极易在他人不知情的情况下对其进行拍摄。Meta不认同法院裁决，并表示将提起上诉。",
       "time": "15:43",
       "url": "https://finance.eastmoney.com/a/202612253964328469.html"
     },
     {
-      "rank": 17,
+      "rank": 30,
       "title": "江苏电力现货市场转入正式运行",
       "summary": "【江苏电力现货市场转入正式运行】江苏电力现货市场正式转入运行，成为继山西、广东、山东、甘肃、蒙西、湖北、浙江、河北南网、安徽、陕西、福建、南方区域电力市场之后，第13个转入正式运行的地区，电力现货市场建设在长三角负荷中心再落一子。",
       "time": "15:42",
       "url": "https://finance.eastmoney.com/a/202612253964328384.html"
-    },
-    {
-      "rank": 18,
-      "title": "杰富瑞：看好SpaceX达成2027新增10GW算力的目标",
-      "summary": "【杰富瑞：看好SpaceX达成2027新增10GW算力的目标】SpaceX计划2027年新增约10GW的AI算力容量，杰富瑞对该目标较有信心。该行分析师Julien Dumoulin-Smith 24日在给客户的报告中指出，若达标，Spac",
-      "time": "15:41",
-      "url": "https://finance.eastmoney.com/a/202612253964327870.html"
-    },
-    {
-      "rank": 19,
-      "title": "英特尔披露多项进展 内存分层降本最高39%",
-      "summary": "【英特尔披露多项进展 内存分层降本最高39%】在2026年IEEE国际电子器件大会上，英特尔代工发表了多项研究成果，涉及面向数据中心和AI的内存优化、锗纳米带晶体管进展，以及先进逻辑晶体管微缩和3D架构的关键使能技术。英特尔代工的研究显示，",
-      "time": "15:41",
-      "url": "https://finance.eastmoney.com/a/202612253964327793.html"
-    },
-    {
-      "rank": 20,
-      "title": "永杰新材：拟5000万元—1亿元回购公司股份",
-      "summary": "【永杰新材：拟5000万元—1亿元回购公司股份】永杰新材(603271)12月25日公告，公司拟以5000万元—1亿元回购股份，用于员工持股计划或股权激励，回购股份价格不超过45.41元/股。",
-      "time": "15:41",
-      "url": "https://finance.eastmoney.com/a/202612253964328647.html"
-    },
-    {
-      "rank": 21,
-      "title": "华工科技：800G和1.6T光模块已批量交付",
-      "summary": "【华工科技：800G和1.6T光模块已批量交付】华工科技12月25日在互动平台表示，公司国内算力中心光模块客户覆盖头部互联网厂商和设备厂商，800G和1.6T光模块已批量交付。公司高度关注前沿技术发展情况，对于与主业相关的前沿技术会进行前瞻",
-      "time": "15:36",
-      "url": "https://finance.eastmoney.com/a/202612253964326245.html"
-    },
-    {
-      "rank": 22,
-      "title": "上海医药：子公司获得医疗器械注册证",
-      "summary": "【上海医药：子公司获得医疗器械注册证】上海医药(601607.SH)公告称，公司下属上药康鸽收到上海市药品监督管理局颁发的医疗器械注册证，产品为一次性使用输卵管组合导管，适用于子宫输卵管造影及选择性输卵管造影、疏通和治疗。该产品获批标志上药",
-      "time": "15:34",
-      "url": "https://finance.eastmoney.com/a/202612253964326146.html"
-    },
-    {
-      "rank": 23,
-      "title": "康缘药业：获得六味苷糖片药品注册证书",
-      "summary": "【康缘药业：获得六味苷糖片药品注册证书】康缘药业(600557.SH)公告称，公司近日收到国家药品监督管理局签发的六味苷糖片《药品注册证书》。该药品为中药创新药1.1类，用于更年期综合征中医辨证属肾阴虚证，症见潮热汗出、眩晕、骨关节肌肉痛、",
-      "time": "15:34",
-      "url": "https://finance.eastmoney.com/a/202612253964326060.html"
-    },
-    {
-      "rank": 24,
-      "title": "韩国迎寒潮 首尔发布今冬首个寒潮预警",
-      "summary": "【韩国迎寒潮 首尔发布今冬首个寒潮预警】韩国行政安全部（行安部）25日将寒潮灾难危机预警上调到第二级别“注意”，首尔市也将于下午9时发布今冬首个寒潮预警。",
-      "time": "15:34",
-      "url": "https://finance.eastmoney.com/a/202612253964326443.html"
-    },
-    {
-      "rank": 25,
-      "title": "12月25日涨停复盘：29只股涨停 广东鸿图4连板",
-      "summary": "【12月25日涨停复盘：29只股涨停 广东鸿图4连板】涨停个股数量方面，今日共计29股涨停，另有22只个股盘中一度触及涨停，封板率56.86%。",
-      "time": "15:31",
-      "url": "https://finance.eastmoney.com/a/202612253964323791.html"
-    },
-    {
-      "rank": 26,
-      "title": "超声电子：目前覆铜板业务订单充足 产能利用率良好",
-      "summary": "【超声电子：目前覆铜板业务订单充足 产能利用率良好】超声电子(000823)12月25日在互动平台表示，目前，公司覆铜板业务订单充足，产能利用率良好，公司将根据订单和市场需求情况合理安排生产，保障产品交付。公司是苹果公司合格供应商，基于商业",
-      "time": "15:31",
-      "url": "https://finance.eastmoney.com/a/202612253964324243.html"
-    },
-    {
-      "rank": 27,
-      "title": "客户信息遭贩卖？招行辟谣：不存在客户信息泄露的情况",
-      "summary": "【客户信息遭贩卖？招行辟谣：不存在客户信息泄露的情况】12月25日，“招行辟谣”微信公众号发布声明表示，近日，个别账号在境外网络平台发布有人贩卖所谓招商银行客户信息的情况。经核查，网传信息与该行真实客户信息不符。",
-      "time": "15:25",
-      "url": "https://finance.eastmoney.com/a/202612253964322989.html"
-    },
-    {
-      "rank": 28,
-      "title": "MiniMax在腾讯上单日创建沙箱峰值超千万个",
-      "summary": "【MiniMax在腾讯上单日创建沙箱峰值超千万个】腾讯云通过官方公众号介绍与MiniMax在大模型研发领域的最新合作进展。腾讯云表示，过去一年，随着MiniMax从M2.5一路迭代至M4，其在腾讯云上单日创建的沙箱峰值已超千万个；同时，Ag",
-      "time": "15:23",
-      "url": "https://finance.eastmoney.com/a/202612253964323431.html"
-    },
-    {
-      "rank": 29,
-      "title": "资管大佬称美联储或比预期更早转向 贵金属将迎重大利好",
-      "summary": "【资管大佬称美联储或比预期更早转向 贵金属将迎重大利好】Crescat Capital创始人兼首席执行官Kevin Smith最新表示，为应对迫在眉睫的经济衰退威胁，美联储将不得不比市场目前预期的更早改变其鹰派政策路线——这一转变将对贵金属",
-      "time": "15:20",
-      "url": "https://finance.eastmoney.com/a/202612253964319859.html"
-    },
-    {
-      "rank": 30,
-      "title": "国债期货收盘全线下跌",
-      "summary": "【国债期货收盘全线下跌】30年期主力合约跌0.18%报119.260元，10年期主力合约跌0.06%报110.450元，5年期主力合约跌0.04%报107.050元，2年期主力合约跌0.03%报102.790元。",
-      "time": "15:19",
-      "url": "https://finance.eastmoney.com/a/202612253964320441.html"
     }
   ]
 }
