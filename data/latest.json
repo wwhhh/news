@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-25T08:36:11.336Z",
+  "updatedAt": "2026-12-25T11:27:56.857Z",
   "sources": {
     "cn_free": "ok",
     "cn_grossing": "ok",
@@ -50,21 +50,21 @@
         },
         {
           "rank": 5,
-          "name": "和平精英",
-          "developer": "Shenzhen Tencent Tianyou Technology Ltd",
-          "category": "游戏",
-          "price": "免费",
-          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/22/aa/3d/22aa3d2e-ff69-b285-3eeb-570018bc6ea4/AppIcon-1x_U007emarketing-0-10-0-85-220-0.png/53x53bb.png",
-          "url": "https://apps.apple.com/cn/app/id1321803705"
-        },
-        {
-          "rank": 6,
           "name": "燕云十六声",
           "developer": "网易移动游戏",
           "category": "游戏",
           "price": "免费",
           "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/5f/26/c6/5f26c6bc-1ebf-9558-78cd-c63cf2b4d0d3/AppIcon-0-0-1x_U007emarketing-0-11-0-85-220.png/53x53bb.png",
           "url": "https://apps.apple.com/cn/app/id6475668638"
+        },
+        {
+          "rank": 6,
+          "name": "和平精英",
+          "developer": "Shenzhen Tencent Tianyou Technology Ltd",
+          "category": "游戏",
+          "price": "免费",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/22/aa/3d/22aa3d2e-ff69-b285-3eeb-570018bc6ea4/AppIcon-1x_U007emarketing-0-10-0-85-220-0.png/53x53bb.png",
+          "url": "https://apps.apple.com/cn/app/id1321803705"
         },
         {
           "rank": 7,
@@ -122,21 +122,21 @@
         },
         {
           "rank": 13,
-          "name": "腾讯欢乐斗地主",
-          "developer": "Shenzhen Tencent Tianyou Technology Ltd",
-          "category": "游戏",
-          "price": "免费",
-          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/8e/46/6f/8e466f37-4120-88af-7c0c-132f30ee8a96/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/53x53bb.png",
-          "url": "https://apps.apple.com/cn/app/id446324234"
-        },
-        {
-          "rank": 14,
           "name": "地铁跑酷 - 冬日奇缘",
           "developer": "iDreamSky Technology Limited",
           "category": "游戏",
           "price": "免费",
           "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/56/80/bf/5680bff4-b7b4-f908-e8ad-b64584f848ed/AppIcon-1x_U007emarketing-0-8-0-85-220-0.png/53x53bb.png",
           "url": "https://apps.apple.com/cn/app/id995122577"
+        },
+        {
+          "rank": 14,
+          "name": "腾讯欢乐斗地主",
+          "developer": "Shenzhen Tencent Tianyou Technology Ltd",
+          "category": "游戏",
+          "price": "免费",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/8e/46/6f/8e466f37-4120-88af-7c0c-132f30ee8a96/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/53x53bb.png",
+          "url": "https://apps.apple.com/cn/app/id446324234"
         },
         {
           "rank": 15,
@@ -149,24 +149,6 @@
         },
         {
           "rank": 16,
-          "name": "QQ飞车",
-          "developer": "Shenzhen Tencent Tianyou Technology Ltd",
-          "category": "游戏",
-          "price": "免费",
-          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/a9/80/71/a9807128-2f0e-d542-d1e7-0d328295f8e9/AppIcon-1x_U007emarketing-0-8-0-85-220-0.png/53x53bb.png",
-          "url": "https://apps.apple.com/cn/app/id1235504705"
-        },
-        {
-          "rank": 17,
-          "name": "奇迹：新纪元",
-          "developer": "Guangzhou Zhongxu Shuke Information Technology Co., Ltd",
-          "category": "游戏",
-          "price": "免费",
-          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/e8/3b/7e/e83b7e18-b642-709d-3342-de43fe24d841/AppIcon-0-0-1x_U007epad-0-1-85-220.png/53x53bb.png",
-          "url": "https://apps.apple.com/cn/app/id6785404803"
-        },
-        {
-          "rank": 18,
           "name": "Curfew: 多人联机恐怖游戏",
           "developer": "Shreyan Narula",
           "category": "游戏",
@@ -175,7 +157,16 @@
           "url": "https://apps.apple.com/cn/app/id6827351694"
         },
         {
-          "rank": 19,
+          "rank": 17,
+          "name": "QQ飞车",
+          "developer": "Shenzhen Tencent Tianyou Technology Ltd",
+          "category": "游戏",
+          "price": "免费",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/a9/80/71/a9807128-2f0e-d542-d1e7-0d328295f8e9/AppIcon-1x_U007emarketing-0-8-0-85-220-0.png/53x53bb.png",
+          "url": "https://apps.apple.com/cn/app/id1235504705"
+        },
+        {
+          "rank": 18,
           "name": "火影忍者",
           "developer": "Shenzhen Tencent Tianyou Technology Ltd",
           "category": "游戏",
@@ -184,18 +175,36 @@
           "url": "https://apps.apple.com/cn/app/id955396648"
         },
         {
-          "rank": 20,
+          "rank": 19,
           "name": "我的世界：移动版",
           "developer": "网易移动游戏(MC)",
           "category": "游戏",
           "price": "免费",
           "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/ec/c1/c6/ecc1c6e1-da06-172b-593f-3fffb9f3efcb/AppIcon-0-0-1x_U007emarketing-0-11-0-85-220.png/53x53bb.png",
           "url": "https://apps.apple.com/cn/app/id1243986797"
+        },
+        {
+          "rank": 20,
+          "name": "奇迹：新纪元",
+          "developer": "Guangzhou Zhongxu Shuke Information Technology Co., Ltd",
+          "category": "游戏",
+          "price": "免费",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/e8/3b/7e/e83b7e18-b642-709d-3342-de43fe24d841/AppIcon-0-0-1x_U007epad-0-1-85-220.png/53x53bb.png",
+          "url": "https://apps.apple.com/cn/app/id6785404803"
         }
       ],
       "cn_grossing": [
         {
           "rank": 1,
+          "name": "燕云十六声",
+          "developer": "网易移动游戏",
+          "category": "游戏",
+          "price": "免费",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/5f/26/c6/5f26c6bc-1ebf-9558-78cd-c63cf2b4d0d3/AppIcon-0-0-1x_U007emarketing-0-11-0-85-220.png/53x53bb.png",
+          "url": "https://apps.apple.com/cn/app/id6475668638"
+        },
+        {
+          "rank": 2,
           "name": "王者荣耀",
           "developer": "Shenzhen Tencent Tianyou Technology Ltd",
           "category": "游戏",
@@ -204,7 +213,7 @@
           "url": "https://apps.apple.com/cn/app/id989673964"
         },
         {
-          "rank": 2,
+          "rank": 3,
           "name": "无尽冬日",
           "developer": "Shanghai Qingdi Technology Company Limited",
           "category": "游戏",
@@ -213,22 +222,13 @@
           "url": "https://apps.apple.com/cn/app/id6478492012"
         },
         {
-          "rank": 3,
+          "rank": 4,
           "name": "三国志：王道天下",
           "developer": "Shanghai Hode Information Technology Co.,Ltd.",
           "category": "游戏",
           "price": "免费",
           "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/7a/20/11/7a201198-2494-1190-e448-c141da8cd741/AppIcon-0-0-1x_U007emarketing-0-11-0-85-220.png/53x53bb.png",
           "url": "https://apps.apple.com/cn/app/id6758007435"
-        },
-        {
-          "rank": 4,
-          "name": "和平精英",
-          "developer": "Shenzhen Tencent Tianyou Technology Ltd",
-          "category": "游戏",
-          "price": "免费",
-          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/22/aa/3d/22aa3d2e-ff69-b285-3eeb-570018bc6ea4/AppIcon-1x_U007emarketing-0-10-0-85-220-0.png/53x53bb.png",
-          "url": "https://apps.apple.com/cn/app/id1321803705"
         },
         {
           "rank": 5,
@@ -241,6 +241,15 @@
         },
         {
           "rank": 6,
+          "name": "和平精英",
+          "developer": "Shenzhen Tencent Tianyou Technology Ltd",
+          "category": "游戏",
+          "price": "免费",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/22/aa/3d/22aa3d2e-ff69-b285-3eeb-570018bc6ea4/AppIcon-1x_U007emarketing-0-10-0-85-220-0.png/53x53bb.png",
+          "url": "https://apps.apple.com/cn/app/id1321803705"
+        },
+        {
+          "rank": 7,
           "name": "无畏契约：源能行动",
           "developer": "Shenzhen Tencent Tianyou Technology Ltd",
           "category": "游戏",
@@ -249,7 +258,7 @@
           "url": "https://apps.apple.com/cn/app/id6535673811"
         },
         {
-          "rank": 7,
+          "rank": 8,
           "name": "开心消消乐",
           "developer": "乐元素",
           "category": "游戏",
@@ -258,7 +267,7 @@
           "url": "https://apps.apple.com/cn/app/id791532221"
         },
         {
-          "rank": 8,
+          "rank": 9,
           "name": "原神",
           "developer": "miHoYo Games",
           "category": "游戏",
@@ -267,7 +276,7 @@
           "url": "https://apps.apple.com/cn/app/id1467190251"
         },
         {
-          "rank": 9,
+          "rank": 10,
           "name": "梦幻西游",
           "developer": "网易移动游戏",
           "category": "游戏",
@@ -276,7 +285,7 @@
           "url": "https://apps.apple.com/cn/app/id940547441"
         },
         {
-          "rank": 10,
+          "rank": 11,
           "name": "火影忍者",
           "developer": "Shenzhen Tencent Tianyou Technology Ltd",
           "category": "游戏",
@@ -285,7 +294,7 @@
           "url": "https://apps.apple.com/cn/app/id955396648"
         },
         {
-          "rank": 11,
+          "rank": 12,
           "name": "率土之滨",
           "developer": "网易移动游戏",
           "category": "游戏",
@@ -294,7 +303,16 @@
           "url": "https://apps.apple.com/cn/app/id909211092"
         },
         {
-          "rank": 12,
+          "rank": 13,
+          "name": "逆水寒",
+          "developer": "网易移动游戏",
+          "category": "游戏",
+          "price": "免费",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/d1/05/8a/d1058a3e-9d50-5681-daf1-67b92b4b4390/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/53x53bb.png",
+          "url": "https://apps.apple.com/cn/app/id1541570980"
+        },
+        {
+          "rank": 14,
           "name": "向僵尸开炮-尸潮来袭",
           "developer": "Hainan Shengchang Network Technology Co., Ltd.",
           "category": "游戏",
@@ -303,34 +321,7 @@
           "url": "https://apps.apple.com/cn/app/id6474293468"
         },
         {
-          "rank": 13,
-          "name": "异人之下",
-          "developer": "Shenzhen Tencent Tianyou Technology Ltd",
-          "category": "游戏",
-          "price": "免费",
-          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/b6/ca/66/b6ca6680-a2ae-5524-37ad-b0e8fb1053ff/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/53x53bb.png",
-          "url": "https://apps.apple.com/cn/app/id6754126913"
-        },
-        {
-          "rank": 14,
-          "name": "捕鱼大作战-街机打鱼游戏王者",
-          "developer": "Tuyoo Online HK Limited",
-          "category": "游戏",
-          "price": "免费",
-          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/06/af/06/06af0605-bba9-f1a5-3e6d-88919fbf6d5d/AppIcon-1x_U007emarketing-0-8-0-85-220-0.png/53x53bb.png",
-          "url": "https://apps.apple.com/cn/app/id1525863146"
-        },
-        {
           "rank": 15,
-          "name": "我的花园世界",
-          "developer": "厦门麟贝互娱科技有限公司",
-          "category": "游戏",
-          "price": "免费",
-          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/21/ca/76/21ca7633-cc46-8f3e-aa56-d827a16436cf/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/53x53bb.png",
-          "url": "https://apps.apple.com/cn/app/id6746321359"
-        },
-        {
-          "rank": 16,
           "name": "幻唐志：逍遥外传",
           "developer": "Guangzhou Duoyi Network Co., Ltd.",
           "category": "游戏",
@@ -339,16 +330,34 @@
           "url": "https://apps.apple.com/cn/app/id1282917929"
         },
         {
-          "rank": 17,
-          "name": "三国：冰河时代",
-          "developer": "EVISTA PTE. LTD.",
+          "rank": 16,
+          "name": "异人之下",
+          "developer": "Shenzhen Tencent Tianyou Technology Ltd",
           "category": "游戏",
           "price": "免费",
-          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/26/eb/49/26eb49d0-c8c4-8031-4565-059c2c134b12/AppIcon-0-0-1x_U007emarketing-0-11-0-85-220.png/53x53bb.png",
-          "url": "https://apps.apple.com/cn/app/id6503432459"
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/b6/ca/66/b6ca6680-a2ae-5524-37ad-b0e8fb1053ff/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/53x53bb.png",
+          "url": "https://apps.apple.com/cn/app/id6754126913"
+        },
+        {
+          "rank": 17,
+          "name": "捕鱼大作战-街机打鱼游戏王者",
+          "developer": "Tuyoo Online HK Limited",
+          "category": "游戏",
+          "price": "免费",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/06/af/06/06af0605-bba9-f1a5-3e6d-88919fbf6d5d/AppIcon-1x_U007emarketing-0-8-0-85-220-0.png/53x53bb.png",
+          "url": "https://apps.apple.com/cn/app/id1525863146"
         },
         {
           "rank": 18,
+          "name": "我的花园世界",
+          "developer": "厦门麟贝互娱科技有限公司",
+          "category": "游戏",
+          "price": "免费",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/21/ca/76/21ca7633-cc46-8f3e-aa56-d827a16436cf/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/53x53bb.png",
+          "url": "https://apps.apple.com/cn/app/id6746321359"
+        },
+        {
+          "rank": 19,
           "name": "指尖四川麻将",
           "developer": "Shenzhen Zen-Game Technology CO.,LTD",
           "category": "游戏",
@@ -357,22 +366,13 @@
           "url": "https://apps.apple.com/cn/app/id891616303"
         },
         {
-          "rank": 19,
-          "name": "穿越火线-枪战王者",
-          "developer": "Shenzhen Tencent Tianyou Technology Ltd",
-          "category": "游戏",
-          "price": "免费",
-          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/99/79/85/99798503-97d3-9e8a-36f4-733eef786871/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/53x53bb.png",
-          "url": "https://apps.apple.com/cn/app/id1042545880"
-        },
-        {
           "rank": 20,
-          "name": "逆水寒",
-          "developer": "网易移动游戏",
+          "name": "三国：冰河时代",
+          "developer": "EVISTA PTE. LTD.",
           "category": "游戏",
           "price": "免费",
-          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/d1/05/8a/d1058a3e-9d50-5681-daf1-67b92b4b4390/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/53x53bb.png",
-          "url": "https://apps.apple.com/cn/app/id1541570980"
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/26/eb/49/26eb49d0-c8c4-8031-4565-059c2c134b12/AppIcon-0-0-1x_U007emarketing-0-11-0-85-220.png/53x53bb.png",
+          "url": "https://apps.apple.com/cn/app/id6503432459"
         }
       ],
       "us_free": [
@@ -405,6 +405,15 @@
         },
         {
           "rank": 4,
+          "name": "Meta Horizon",
+          "developer": "Meta Platforms, Inc.",
+          "category": "Games",
+          "price": "免费",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/22/16/3e/22163ebc-422b-d353-2e54-0dd84db8d3df/AppIcon-MetaHorizon-0-0-1x_U007emarketing-0-8-0-85-220.png/53x53bb.png",
+          "url": "https://apps.apple.com/us/app/id1366478176"
+        },
+        {
+          "rank": 5,
           "name": "Roblox",
           "developer": "Roblox Corporation",
           "category": "Games",
@@ -413,22 +422,13 @@
           "url": "https://apps.apple.com/us/app/id431946152"
         },
         {
-          "rank": 5,
+          "rank": 6,
           "name": "Tidy House: Clean Room Sort",
           "developer": "Shycheese",
           "category": "Games",
           "price": "免费",
           "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/23/12/5b/23125b9d-2686-a983-a151-a85b5af79563/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/53x53bb.png",
           "url": "https://apps.apple.com/us/app/id6829605223"
-        },
-        {
-          "rank": 6,
-          "name": "Meta Horizon",
-          "developer": "Meta Platforms, Inc.",
-          "category": "Games",
-          "price": "免费",
-          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/22/16/3e/22163ebc-422b-d353-2e54-0dd84db8d3df/AppIcon-MetaHorizon-0-0-1x_U007emarketing-0-8-0-85-220.png/53x53bb.png",
-          "url": "https://apps.apple.com/us/app/id1366478176"
         },
         {
           "rank": 7,
@@ -468,21 +468,21 @@
         },
         {
           "rank": 11,
-          "name": "Vita Mahjong",
-          "developer": "Vita Studio",
-          "category": "Games",
-          "price": "免费",
-          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/64/27/e8/6427e82e-96e5-8601-8ba2-66e668da00da/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/53x53bb.png",
-          "url": "https://apps.apple.com/us/app/id6468921495"
-        },
-        {
-          "rank": 12,
           "name": "Imposter Game - Party Edition",
           "developer": "Sven Vucak",
           "category": "Games",
           "price": "免费",
           "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/68/46/f4/6846f45a-611e-9ec4-d137-80e88f9b1b0f/AppIcon-0-0-1x_U007emarketing-0-11-0-85-220.png/53x53bb.png",
           "url": "https://apps.apple.com/us/app/id6745120053"
+        },
+        {
+          "rank": 12,
+          "name": "Vita Mahjong",
+          "developer": "Vita Studio",
+          "category": "Games",
+          "price": "免费",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/64/27/e8/6427e82e-96e5-8601-8ba2-66e668da00da/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/53x53bb.png",
+          "url": "https://apps.apple.com/us/app/id6468921495"
         },
         {
           "rank": 13,
@@ -686,15 +686,15 @@
       {
         "rank": 1,
         "title": "Open-source AI backers are organizing for a Washington fight",
-        "points": 1470,
-        "comments": 515,
+        "points": 1621,
+        "comments": 569,
         "url": "https://www.semafor.com/article/12/23/2026/open-source-ai-backers-are-organizing-for-a-washington-fight",
         "titleZh": ""
       },
       {
         "rank": 2,
         "title": "Shellvetica",
-        "points": 1377,
+        "points": 1392,
         "comments": 166,
         "url": "https://eieio.games/shellvetica/",
         "titleZh": ""
@@ -702,505 +702,481 @@
       {
         "rank": 3,
         "title": "Tell HN: Merry Christmas",
-        "points": 1260,
-        "comments": 388,
+        "points": 1382,
+        "comments": 411,
         "url": "https://news.ycombinator.com/item?id=51039205",
         "titleZh": ""
       },
       {
         "rank": 4,
         "title": "Jensen Huang says Nvidia will now be a frontier AI model company",
-        "points": 1189,
-        "comments": 718,
+        "points": 1222,
+        "comments": 729,
         "url": "https://vectorwire.ai/article/jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-company-9abdda",
         "titleZh": ""
       },
       {
         "rank": 5,
         "title": "Getting Started with Open Models",
-        "points": 993,
-        "comments": 139,
+        "points": 1139,
+        "comments": 156,
         "url": "https://gist.github.com/abalashov/8d0dcc9f036381b235c0e229541b78c0",
         "titleZh": ""
       },
       {
         "rank": 6,
         "title": "Dutch court orders Meta to halt sales of smart glasses in the Netherlands",
-        "points": 807,
-        "comments": 1075,
+        "points": 871,
+        "comments": 1091,
         "url": "https://www.reuters.com/world/dutch-court-orders-meta-halt-sales-smart-glasses-netherlands-2026-12-24/",
         "titleZh": ""
       },
       {
         "rank": 7,
-        "title": "Backdoor in upstream anacron since Dec 2025",
-        "points": 504,
-        "comments": 156,
-        "url": "https://www.openwall.com/lists/oss-security/2026/12/24/12",
+        "title": "Opus had silently removed full protein sequences from our mutation SFT data",
+        "points": 727,
+        "comments": 241,
+        "url": "https://twitter.com/wufang40615703/status/2136311263143874671",
         "titleZh": ""
       },
       {
         "rank": 8,
-        "title": "An Arm Hackintosh with a Metal driver for AMD RDNA3 GPUs",
-        "points": 488,
-        "comments": 224,
-        "url": "https://www.jeffgeerling.com/blog/2026/thelio-astra-hackintosh-with-amd-gpu/",
+        "title": "Backdoor in upstream anacron since Dec 2025",
+        "points": 573,
+        "comments": 194,
+        "url": "https://www.openwall.com/lists/oss-security/2026/12/24/12",
         "titleZh": ""
       },
       {
         "rank": 9,
-        "title": "Opus had silently removed full protein sequences from our mutation SFT data",
-        "points": 399,
-        "comments": 119,
-        "url": "https://twitter.com/wufang40615703/status/2136311263143874671",
+        "title": "An Arm Hackintosh with a Metal driver for AMD RDNA3 GPUs",
+        "points": 505,
+        "comments": 232,
+        "url": "https://www.jeffgeerling.com/blog/2026/thelio-astra-hackintosh-with-amd-gpu/",
         "titleZh": ""
       },
       {
         "rank": 10,
         "title": "A full 0-click AirDrop chain from a TLS bug",
-        "points": 278,
-        "comments": 77,
+        "points": 337,
+        "comments": 98,
         "url": "https://calif.io/research/airdrop",
         "titleZh": ""
       },
       {
         "rank": 11,
-        "title": "Show HN: I rebuilt 5.3 km of the Berlin Wall in 3D, with its 1984 graffiti",
-        "points": 264,
-        "comments": 91,
-        "url": "https://mackgrenfell.com/berlin-wall",
+        "title": "The hard problem of consciousness doesn't correlate with anything",
+        "points": 278,
+        "comments": 472,
+        "url": "https://www.astralcodexten.com/p/the-hard-problem-of-consciousness",
         "titleZh": ""
       },
       {
         "rank": 12,
-        "title": "The hard problem of consciousness doesn't correlate with anything",
-        "points": 256,
-        "comments": 445,
-        "url": "https://www.astralcodexten.com/p/the-hard-problem-of-consciousness",
+        "title": "Show HN: I rebuilt 5.3 km of the Berlin Wall in 3D, with its 1984 graffiti",
+        "points": 278,
+        "comments": 96,
+        "url": "https://mackgrenfell.com/berlin-wall",
         "titleZh": ""
       },
       {
         "rank": 13,
         "title": "The CIA Station in Mexico: The Last JFK Assassination Records Secrets",
-        "points": 250,
-        "comments": 121,
+        "points": 264,
+        "comments": 126,
         "url": "https://nsarchive.gwu.edu/briefing-book/intelligence-mexico/2026-10-01/cia-station-mexico-last-jfk-assassination-records",
         "titleZh": ""
       },
       {
         "rank": 14,
         "title": "Show HN: Say Sans – see how English sounds",
-        "points": 222,
-        "comments": 110,
+        "points": 236,
+        "comments": 125,
         "url": "https://adam.am/saysans/",
         "titleZh": ""
       },
       {
         "rank": 15,
-        "title": "For decades, he unclogged Mexico City's sewers. No one wants to replace him",
-        "points": 175,
-        "comments": 87,
-        "url": "https://www.nytimes.com/2026/12/23/world/americas/mexico-city-sewer-drains-diver.html",
-        "titleZh": ""
-      },
-      {
-        "rank": 16,
         "title": "The IBM mainframe: How it runs and why it survives (2023)",
-        "points": 168,
-        "comments": 81,
+        "points": 187,
+        "comments": 89,
         "url": "https://arstechnica.com/information-technology/2023/07/the-ibm-mainframe-how-it-runs-and-why-it-survives/",
         "titleZh": ""
       },
       {
+        "rank": 16,
+        "title": "For decades, he unclogged Mexico City's sewers. No one wants to replace him",
+        "points": 183,
+        "comments": 91,
+        "url": "https://www.nytimes.com/2026/12/23/world/americas/mexico-city-sewer-drains-diver.html",
+        "titleZh": ""
+      },
+      {
         "rank": 17,
+        "title": "What's New in Ruby 4.1",
+        "points": 181,
+        "comments": 67,
+        "url": "https://nithinbekal.com/posts/ruby-4-1/",
+        "titleZh": ""
+      },
+      {
+        "rank": 18,
         "title": "I built a live commentator for my kids' table hockey game",
-        "points": 155,
+        "points": 170,
         "comments": 26,
         "url": "https://simedw.com/2026/12/23/tinyrink-ice-hockey/",
         "titleZh": ""
       },
       {
-        "rank": 18,
-        "title": "I spent three months investigating Pangram's false positives",
-        "points": 150,
-        "comments": 84,
-        "url": "https://www.xda-developers.com/spent-three-months-investigating-pangram-building-own-ai-detector/",
-        "titleZh": ""
-      },
-      {
         "rank": 19,
-        "title": "What's New in Ruby 4.1",
-        "points": 136,
-        "comments": 42,
-        "url": "https://nithinbekal.com/posts/ruby-4-1/",
+        "title": "I spent three months investigating Pangram's false positives",
+        "points": 163,
+        "comments": 90,
+        "url": "https://www.xda-developers.com/spent-three-months-investigating-pangram-building-own-ai-detector/",
         "titleZh": ""
       },
       {
         "rank": 20,
         "title": "Roc is sans-io",
-        "points": 131,
-        "comments": 28,
+        "points": 149,
+        "comments": 32,
         "url": "https://arjunbajaj.com/roc-is-sans-io/",
         "titleZh": ""
       }
     ],
     "github": [
       {
-        "repo": "nextlevelbuilder/ui-ux-pro-max-skill",
-        "desc": "An AI skill that provides design intelligence for building professional UI/UX across multiple platforms.",
+        "repo": "Thysrael/Horizon",
+        "desc": "📡 Your own AI-powered news radar. Generates daily briefings in English & Chinese. | 用 AI 构建你专属的新闻雷达",
         "lang": "Python",
-        "stars": "170,754",
-        "today": "1,251",
-        "url": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill"
+        "stars": "17,466",
+        "today": "361",
+        "url": "https://github.com/Thysrael/Horizon"
+      },
+      {
+        "repo": "ccch1mneyyy/dsh-Go",
+        "desc": "dsh-go — DeepSeek Harness Claude Code Codex Antigravity等Agent装进口袋：手机本机运行，也能遥控你的电脑。",
+        "lang": "Dart",
+        "stars": "76,407",
+        "today": "2,386",
+        "url": "https://github.com/ccch1mneyyy/dsh-Go"
       },
       {
         "repo": "google-gemini/demolab",
         "desc": "Skills, prompts, and scripts used to build and reproduce Gemini model demos",
         "lang": "JavaScript",
-        "stars": "9,681",
-        "today": "560",
+        "stars": "9,779",
+        "today": "882",
         "url": "https://github.com/google-gemini/demolab"
-      },
-      {
-        "repo": "google/skills",
-        "desc": "Agent Skills for Google products and technologies",
-        "lang": "Python",
-        "stars": "27,585",
-        "today": "267",
-        "url": "https://github.com/google/skills"
-      },
-      {
-        "repo": "NVIDIA/NOCA",
-        "desc": "NVIDIA Open Computer Agent (NOCA): a computer-use agent and CLI for desktop, browser, and terminal workflows on isolated target machines.",
-        "lang": "Python",
-        "stars": "12,633",
-        "today": "1,669",
-        "url": "https://github.com/NVIDIA/NOCA"
-      },
-      {
-        "repo": "earendil-works/pi",
-        "desc": "AI agent toolkit: unified LLM API, agent loop, TUI, coding agent CLI",
-        "lang": "TypeScript",
-        "stars": "129,568",
-        "today": "422",
-        "url": "https://github.com/earendil-works/pi"
-      },
-      {
-        "repo": "stablyai/orca",
-        "desc": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.",
-        "lang": "TypeScript",
-        "stars": "212,097",
-        "today": "3,035",
-        "url": "https://github.com/stablyai/orca"
-      },
-      {
-        "repo": "kalil0321/reverse-api-engineer",
-        "desc": "Reverse engineer any website into a typed API client. Works with Claude Code, Codex, Cursor and OpenCode.",
-        "lang": "Python",
-        "stars": "10,567",
-        "today": "986",
-        "url": "https://github.com/kalil0321/reverse-api-engineer"
-      },
-      {
-        "repo": "f/prompts.chat",
-        "desc": "f.k.a. Awesome ChatGPT Prompts. Share, discover, and collect prompts from the community. Free and open source — self-host for your organization with complete privacy.",
-        "lang": "MDX",
-        "stars": "181,389",
-        "today": "127",
-        "url": "https://github.com/f/prompts.chat"
-      },
-      {
-        "repo": "hacksider/Deep-Live-Cam",
-        "desc": "real time face swap and one-click video deepfake with only a single image",
-        "lang": "Python",
-        "stars": "102,197",
-        "today": "450",
-        "url": "https://github.com/hacksider/Deep-Live-Cam"
       },
       {
         "repo": "alibaba/open-code-review",
         "desc": "Secure, fast, efficient, battle-tested at Alibaba's scale. Hybrid architecture code review tool: deterministic pipelines + LLM Agent, precise line-level comments, built-in multi-language ruleset (NPE, thread-safety, XSS, SQL injection), OpenAI & Anthropic compatible.",
         "lang": "Go",
-        "stars": "61,012",
-        "today": "444",
+        "stars": "61,067",
+        "today": "455",
         "url": "https://github.com/alibaba/open-code-review"
       },
       {
-        "repo": "BerriAI/litellm",
-        "desc": "The fastest, litest AI Gateway. Rust core with Python SDK. Call 100+ LLM APIs in OpenAI (or native) format with cost tracking, guardrails, load balancing, and logging [Bedrock, Azure, OpenAI, Anthropic, OpenAI, VertexAI, vLLM, Nvidia NIM]",
+        "repo": "mlflow/mlflow",
+        "desc": "The open source AI engineering platform for agents, LLMs, and ML models. MLflow enables teams of all sizes to debug, evaluate, monitor, and optimize production-quality AI applications while controlling costs and managing access to models and data.",
         "lang": "Python",
-        "stars": "65,879",
-        "today": "75",
-        "url": "https://github.com/BerriAI/litellm"
+        "stars": "30,103",
+        "today": "95",
+        "url": "https://github.com/mlflow/mlflow"
       },
       {
-        "repo": "fastrepl/anarlog",
-        "desc": "Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK & native Rust/GPUI alternative to Granola.",
-        "lang": "Rust",
-        "stars": "14,341",
-        "today": "373",
-        "url": "https://github.com/fastrepl/anarlog"
-      },
-      {
-        "repo": "anthropics/skills",
-        "desc": "Public repository for Agent Skills",
+        "repo": "nextlevelbuilder/ui-ux-pro-max-skill",
+        "desc": "An AI skill that provides design intelligence for building professional UI/UX across multiple platforms.",
         "lang": "Python",
-        "stars": "212,070",
-        "today": "414",
-        "url": "https://github.com/anthropics/skills"
+        "stars": "171,037",
+        "today": "1,963",
+        "url": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill"
       },
       {
-        "repo": "pingdotgg/t3code",
-        "desc": "The best way to control Claude Code, Codex and more from any computer or phone",
-        "lang": "TypeScript",
-        "stars": "111,412",
-        "today": "1,051",
-        "url": "https://github.com/pingdotgg/t3code"
+        "repo": "kalil0321/reverse-api-engineer",
+        "desc": "Reverse engineer any website into a typed API client. Works with Claude Code, Codex, Cursor and OpenCode.",
+        "lang": "Python",
+        "stars": "10,750",
+        "today": "1,522",
+        "url": "https://github.com/kalil0321/reverse-api-engineer"
       },
       {
-        "repo": "anthropics/sandbox-runtime",
-        "desc": "A lightweight sandboxing tool for enforcing filesystem and network restrictions on arbitrary processes at the OS level, without requiring a container.",
+        "repo": "Gamer92000/echo-dot-assist",
+        "desc": "Turn Amazon Echos (Echo Dot 3, Echo Dot 2, Echo 2) into local Home Assistant voice satellites. Keeps Amazon's mic processing and wake word engine, replaces Alexa with a small C daemon speaking ESPHome or Wyoming. Multiroom music via Music Assistant, Bluetooth speaker and proxy, no cloud.",
+        "lang": "C",
+        "stars": "3,510",
+        "today": "308",
+        "url": "https://github.com/Gamer92000/echo-dot-assist"
+      },
+      {
+        "repo": "ccch1mneyyy/dsh-TUI",
+        "desc": "DSH's officially top-recommended TUI plugin — high performance, low overhead, cute pixel whale, smooth mouse interaction. One-command install via npm. / DSH 官方首推的 TUI 插件，高性能低占用，可爱像素鲸鱼，流畅鼠标交互，npm 一键安装",
         "lang": "TypeScript",
-        "stars": "8,520",
-        "today": "435",
-        "url": "https://github.com/anthropics/sandbox-runtime"
+        "stars": "9,490",
+        "today": "55",
+        "url": "https://github.com/ccch1mneyyy/dsh-TUI"
       },
       {
         "repo": "pydantic/monty",
         "desc": "A secure Python sandbox, written in Rust, for code written by AI.",
         "lang": "Rust",
-        "stars": "9,977",
-        "today": "118",
+        "stars": "10,011",
+        "today": "281",
         "url": "https://github.com/pydantic/monty"
       },
       {
-        "repo": "Thysrael/Horizon",
-        "desc": "📡 Your own AI-powered news radar. Generates daily briefings in English & Chinese. | 用 AI 构建你专属的新闻雷达",
-        "lang": "Python",
-        "stars": "17,326",
-        "today": "361",
-        "url": "https://github.com/Thysrael/Horizon"
+        "repo": "armanlife/arman-vpn-client",
+        "desc": "Unofficial Firefox VPN client for Android, Windows, macOS, and Linux. Works with your Mozilla account.",
+        "lang": "Go",
+        "stars": "2,152",
+        "today": "396",
+        "url": "https://github.com/armanlife/arman-vpn-client"
       },
       {
-        "repo": "x119/OpenIHU",
-        "desc": "Take control of your Volvo.",
+        "repo": "thesysdev/openui",
+        "desc": "The Open Standard for Generative UI",
+        "lang": "TypeScript",
+        "stars": "25,473",
+        "today": "301",
+        "url": "https://github.com/thesysdev/openui"
+      },
+      {
+        "repo": "BerriAI/litellm",
+        "desc": "The fastest, litest AI Gateway. Rust core with Python SDK. Call 100+ LLM APIs in OpenAI (or native) format with cost tracking, guardrails, load balancing, and logging [Bedrock, Azure, OpenAI, Anthropic, OpenAI, VertexAI, vLLM, Nvidia NIM]",
         "lang": "Python",
-        "stars": "276",
-        "today": "37",
-        "url": "https://github.com/x119/OpenIHU"
+        "stars": "65,918",
+        "today": "267",
+        "url": "https://github.com/BerriAI/litellm"
+      },
+      {
+        "repo": "0x0funky/agent-sprite-forge",
+        "desc": "Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole games you can play in the browser.",
+        "lang": "Python",
+        "stars": "7,164",
+        "today": "127",
+        "url": "https://github.com/0x0funky/agent-sprite-forge"
+      },
+      {
+        "repo": "pingdotgg/t3code",
+        "desc": "The best way to control Claude Code, Codex and more from any computer or phone",
+        "lang": "TypeScript",
+        "stars": "111,567",
+        "today": "1,283",
+        "url": "https://github.com/pingdotgg/t3code"
       }
     ]
   },
   "finance": [
     {
       "rank": 1,
-      "title": "中证协发布两项团体标准",
-      "summary": "【中证协发布两项团体标准】中证协公告，根据《团体标准管理规定》和《中国证券业协会团体标准工作规范》的相关规定，经第八届理事会第十一次会议表决通过，《证券公司投资者适当性管理规范》（编号：T/TSAC 001—2026）、《证券公司投资者纠纷",
-      "time": "16:29",
-      "url": "https://finance.eastmoney.com/a/202612253964355749.html"
+      "title": "皇氏集团：全资子公司拟4752万元收购遵义乳业20%股权",
+      "summary": "【皇氏集团：全资子公司拟4752万元收购遵义乳业20%股权】皇氏集团(002329.SZ)公告称，公司全资子公司皇氏乳业集团拟以自有资金及自筹资金4752万元受让贵州农投基金持有的皇氏集团遵义乳业有限公司20%股权，并支付相关资金占用费。",
+      "time": "19:23",
+      "url": "https://finance.eastmoney.com/a/202612253964499267.html"
     },
     {
       "rank": 2,
-      "title": "智飞生物：收到重庆证监局警示函",
-      "summary": "【智飞生物：收到重庆证监局警示函】智飞生物(300122.SZ)公告称，公司及相关人员收到重庆证监局下发的行政监管措施决定书，因2025年一季度、半年度、三季度未充分评估部分存货减值迹象，存货跌价准备计提不及时不充分，导致相关财务数据披露不",
-      "time": "16:28",
-      "url": "https://finance.eastmoney.com/a/202612253964356223.html"
+      "title": "华西证券：控股股东拟协议转让4.90%股份",
+      "summary": "【华西证券：控股股东拟协议转让4.90%股份】华西证券(002926.SZ)公告称，公司控股股东泸州老窖集团有限责任公司拟将其持有的公司128,625,000股股份(占总股本4.90%)作价12.75亿元，出资至泸州金桂控股集团有限公司。",
+      "time": "19:21",
+      "url": "https://finance.eastmoney.com/a/202612253964499337.html"
     },
     {
       "rank": 3,
-      "title": "沙特国际机场11亿美元签下30年“长单”",
-      "summary": "【沙特国际机场11亿美元签下30年“长单”】沙特周四签署了一项为期30年、投资额11亿美元的协议，旨在开发阿卜哈国际机场新航站楼。该项目计划到2030年将机场年旅客吞吐量提升至700多万人次，待所有建设阶段完成后则超过1300万人次。",
-      "time": "16:27",
-      "url": "https://finance.eastmoney.com/a/202612253964355351.html"
+      "title": "行云科技：签订3.13亿元算力服务合同",
+      "summary": "【行云科技：签订3.13亿元算力服务合同】行云科技(300209.SZ)公告称，公司与VK客户签署《算力服务合同》，向其提供算力服务，服务期限为每批次算力适配完成日起60个月，含税总金额3.13亿元，月服务费522万元。首批算力节点预计于2",
+      "time": "19:20",
+      "url": "https://finance.eastmoney.com/a/202612253964498318.html"
     },
     {
       "rank": 4,
-      "title": "哈三联：签署P-CAB创新药项目技术转让合同",
-      "summary": "【哈三联：签署P-CAB创新药项目技术转让合同】12月25日，哈三联(002900.SZ)公告称，公司与沈阳药科大学签署《技术转让合同》，沈阳药科大学将其持有的P-CAB创新药项目相关专利及技术成果的全球权益独家、有偿转让给公司，转让价款总",
-      "time": "16:27",
-      "url": "https://finance.eastmoney.com/a/202612253964355666.html"
+      "title": "肯特股份：拟3000万元至6000万元回购股份用于注销",
+      "summary": "【肯特股份：拟3000万元至6000万元回购股份用于注销】肯特股份(301591.SZ)公告称，公司拟以集中竞价交易方式回购公司A股股份，回购资金总额不低于3000万元且不超过6000万元，回购价格不超过51.08元/股，回购股份将用于注销",
+      "time": "19:20",
+      "url": "https://finance.eastmoney.com/a/202612253964498130.html"
     },
     {
       "rank": 5,
-      "title": "中国远洋运输公司增资至380.7亿 增幅约372%",
-      "summary": "【中国远洋运输公司增资至380.7亿 增幅约372%】天眼查显示，近日，中国远洋运输有限公司发生工商变更，注册资本由约80.7亿人民币增至约380.7亿人民币，增幅约372%。该公司成立于1983年10月，法定代表人为万敏，经营范围包括国际",
-      "time": "16:25",
-      "url": "https://finance.eastmoney.com/a/202612253964353847.html"
+      "title": "交易商协会对国泰海通启动自律调查",
+      "summary": "【交易商协会对国泰海通启动自律调查】根据市场机构反映的情况和交易商协会日常监测的信息，国泰海通证券股份有限公司不遵守其所签署的自律公约，在提供中介服务过程中存在“内卷式”竞争，干扰市场正常秩序，涉嫌违反银行间债券市场自律管理相关规定。依据《",
+      "time": "19:15",
+      "url": "https://finance.eastmoney.com/a/202612253964493388.html"
     },
     {
       "rank": 6,
-      "title": "2026年全国棉花总产量达658.4万吨",
-      "summary": "【2026年全国棉花总产量达658.4万吨】国家统计局今天发布的数据显示，2026年全国棉花产量为658.4万吨，总体保持稳定。分地区看，新疆植棉预期收益稳定，棉农种植意愿较强，播种面积比上年增加76.7万亩；良种推广和配套栽培技术持续改进",
-      "time": "16:24",
-      "url": "https://finance.eastmoney.com/a/202612253964349880.html"
+      "title": "仁信新材：拟以简易程序向特定对象发行股票募资不超3亿元",
+      "summary": "【仁信新材：拟以简易程序向特定对象发行股票募资不超3亿元】仁信新材(301395.SZ)公告称，拟以简易程序向不超过35名特定对象发行股票，募集资金总额不超过3亿元，扣除发行费用后拟用于聚苯新材料一体化10万吨/年光学级PMMA树脂新材料项",
+      "time": "19:12",
+      "url": "https://finance.eastmoney.com/a/202612253964484936.html"
     },
     {
       "rank": 7,
-      "title": "嘉环科技携手东南大学、华为共建AIPL人工智能实践实验室",
-      "summary": "【嘉环科技携手东南大学、华为共建AIPL人工智能实践实验室】据嘉环科技官微消息，近日，嘉环科技联合东南大学数学学院、华为共同举行交流座谈会暨AIPL（AI Practice Lab，人工智能实践实验室）揭牌仪式。此次揭牌标志着三方协同合作迈",
-      "time": "16:22",
-      "url": "https://finance.eastmoney.com/a/202612253964349786.html"
+      "title": "致尚科技：拟3000万元—5000万元回购公司股份",
+      "summary": "【致尚科技：拟3000万元—5000万元回购公司股份】致尚科技(301486)12月25日公告，公司拟以3000万元—5000万元回购股份，用于股权激励或员工持股计划，回购股份价格不超过200元/股。",
+      "time": "19:10",
+      "url": "https://finance.eastmoney.com/a/202612253964485238.html"
     },
     {
       "rank": 8,
-      "title": "豫食协肉制品专委会成立 将推进“河南肉篮子”产品规划",
-      "summary": "【豫食协肉制品专委会成立 将推进“河南肉篮子”产品规划】12月24日，河南省食品工业协会肉制品专业委员会正式成立。记者在现场获悉，河南牧业经济学院食品科学学院院长邹建任专委会主任，河南华英农业发展股份有限公司、河南华昱控股有限公司等为副主任",
-      "time": "16:21",
-      "url": "https://finance.eastmoney.com/a/202612253964346125.html"
+      "title": "沃尔玛社区店苏州首店12月25日开业",
+      "summary": "【沃尔玛社区店苏州首店12月25日开业】沃尔玛社区店苏州园区新光天地店12月25日开业。这是沃尔玛社区店首次走出深圳、落子华东。继苏州之后，沃尔玛社区店还将陆续在广州、西安、杭州、北京等城市开业，加快拓展跨区域布局。",
+      "time": "19:09",
+      "url": "https://finance.eastmoney.com/a/202612253964485335.html"
     },
     {
       "rank": 9,
-      "title": "伊朗称两艘油轮在霍尔木兹海峡附近海域发生爆炸",
-      "summary": "【伊朗称两艘油轮在霍尔木兹海峡附近海域发生爆炸】据央视新闻，当地时间25日，伊朗伊斯兰革命卫队海军表示，当天清晨，两艘油轮，一艘位于霍尔木兹海峡以东，另一艘位于盖奈姆岛以北海域，发生触雷爆炸并起火。这两艘油轮当时正通过“船对船”转运方式进行",
-      "time": "16:20",
-      "url": "https://finance.eastmoney.com/a/202612253964346568.html"
+      "title": "芬兰总统称该国本周击落了一枚可能来自俄罗斯的导弹",
+      "summary": "芬兰总统称该国本周击落了一枚可能来自俄罗斯的导弹。",
+      "time": "19:08",
+      "url": "https://finance.eastmoney.com/a/202612253964487547.html"
     },
     {
       "rank": 10,
-      "title": "科华生物：取得7项医疗器械注册证",
-      "summary": "【科华生物：取得7项医疗器械注册证】科华生物(002022.SZ)公告称，公司及全资子公司西安科华近日收到上海市药监局和陕西省药监局颁发的医疗器械注册证，共取得7项产品注册证，包括载脂蛋白C2测定试剂盒、脂联素测定试剂盒、乳酸脱氢酶同工酶1",
-      "time": "16:16",
-      "url": "https://finance.eastmoney.com/a/202612253964343673.html"
+      "title": "长鑫科技：今日首次回购1352万股公司股份 耗资约5亿元",
+      "summary": "【长鑫科技：今日首次回购1352万股公司股份 耗资约5亿元】长鑫科技(688825.SH)公告称，公司于2026年12月25日通过集中竞价交易方式首次回购股份1352.04万股，占总股本比例0.02%，回购成交最高价37.41元/股，最低价",
+      "time": "19:01",
+      "url": "https://finance.eastmoney.com/a/202612253964473150.html"
     },
     {
       "rank": 11,
-      "title": "科力远：子公司补缴税款及滞纳金合计2195.96万元",
-      "summary": "【科力远：子公司补缴税款及滞纳金合计2195.96万元】科力远(600478.SH)公告称，公司全资子公司佛山科霸近日补缴税款及滞纳金合计2195.96万元，其中税款1185.18万元，滞纳金1010.78万元。本次补缴不涉及行政处罚，将计",
-      "time": "16:12",
-      "url": "https://finance.eastmoney.com/a/202612253964342595.html"
+      "title": "佳禾智能：拟3.3亿元收购华泽电子55%股权",
+      "summary": "【佳禾智能：拟3.3亿元收购华泽电子55%股权】佳禾智能(300793.SZ)公告称，公司拟以现金方式收购东莞市华泽电子科技有限公司55%股权，交易价格为3.3亿元。",
+      "time": "19:01",
+      "url": "https://finance.eastmoney.com/a/202612253964474254.html"
     },
     {
       "rank": 12,
-      "title": "工信部NVDB提示：防范Apache Traffic Server多个超高危安全漏洞",
-      "summary": "【工信部NVDB提示：防范Apache Traffic Server多个超高危安全漏洞】近日，工业和信息化部网络安全威胁和漏洞信息共享平台（NVDB）监测发现，Apache Traffic Server存在5个超高危安全漏洞，危害严重。",
-      "time": "16:11",
-      "url": "https://finance.eastmoney.com/a/202612253964342628.html"
+      "title": "*ST英飞：实施资本公积转增股本 12月28日停牌一个交易日",
+      "summary": "【*ST英飞：实施资本公积转增股本 12月28日停牌一个交易日】*ST英飞(002528.SZ)公告称，根据深圳市中级人民法院裁定批准的重整计划，公司将以现有总股本11.99亿股为基数，按每10股转增11股的比例实施资本公积转增股本，共计转",
+      "time": "18:58",
+      "url": "https://finance.eastmoney.com/a/202612253964472785.html"
     },
     {
       "rank": 13,
-      "title": "凯美特气：安庆凯美特检修完成并复产",
-      "summary": "【凯美特气：安庆凯美特检修完成并复产】凯美特气(002549.SZ)公告称，公司全资子公司安庆凯美特根据上游例行停车检修安排，于2026年9月5日同步停车，现已完成全部检修及维护保养，进入正常生产状态。",
-      "time": "16:10",
-      "url": "https://finance.eastmoney.com/a/202612253964342377.html"
+      "title": "西安奕材：拟约97亿元、60亿元分别投建合肥硅材料基地项目、武汉硅材料基地扩产项目 生产半导体用12英寸硅单晶抛光片及外延片",
+      "summary": "【西安奕材：拟约60亿元投建奕斯伟武汉硅材料基地扩产项目 生产半导体用12英寸硅单晶抛光片及外延片】西安奕材(688783.SH)公告称，公司拟在武汉项目基础上追加投资约60亿元建设奕斯伟武汉硅材料基地扩产项目，其中资本金20亿元，武汉东湖",
+      "time": "18:55",
+      "url": "https://finance.eastmoney.com/a/202612253964470943.html"
     },
     {
       "rank": 14,
-      "title": "中国电信：2027年要深化Token经营 全面推进“智改”",
-      "summary": "【中国电信：2027年要深化Token经营 全面推进“智改”】据人民邮电报消息，12月24日至25日，中国电信2027年度工作会在京召开。会议要求，2027年，全集团要全面深入实施云改数转智惠战略，高质量完成全年各项目标任务。",
-      "time": "16:10",
-      "url": "https://finance.eastmoney.com/a/202612253964342462.html"
+      "title": "外交部：中俄旅游合作取得丰硕成果",
+      "summary": "【外交部：中俄旅游合作取得丰硕成果】郭嘉昆表示，当前，中俄旅游合作取得丰硕成果，双方游客互访量持续攀升。中方愿同俄方一道，着力提升人员往来便利化水平，推动两国旅游合作高质量发展，夯实中俄世代友好的民意基础。",
+      "time": "18:54",
+      "url": "https://finance.eastmoney.com/a/202612253964468088.html"
     },
     {
       "rank": 15,
-      "title": "伊朗声称两艘油轮在霍尔木兹海峡附近触雷起火",
-      "summary": "伊朗声称两艘油轮在霍尔木兹海峡附近触雷起火。",
-      "time": "16:07",
-      "url": "https://finance.eastmoney.com/a/202612253964341274.html"
+      "title": "国家邮政局对中通快递开展行政约谈",
+      "summary": "【国家邮政局对中通快递开展行政约谈】12月25日，国家邮政局就相关中通快递经营机构存在协议客户安全管理不严格、虚构寄递流程信息等问题，约谈中通快递股份有限公司，要求该公司迅速排查整改问题隐患，健全寄递流程信息管控措施，切实保障消费者合法权益",
+      "time": "18:53",
+      "url": "https://finance.eastmoney.com/a/202612253964467864.html"
     },
     {
       "rank": 16,
-      "title": "深圳续期个人申请深圳市新能源小汽车增量指标申领指引",
-      "summary": "【深圳续期个人申请深圳市新能源小汽车增量指标申领指引】本市户籍人员、非本市户籍的内地居民，在本市办理境外人员临时住宿登记且有效的华侨、港澳台地区居民以及在本市办理签证或居留许可且有效的外国人，符合《深圳市小汽车增量调控管理实施细则》第十五条",
-      "time": "16:05",
-      "url": "https://finance.eastmoney.com/a/202612253964341059.html"
+      "title": "*ST纳川：重整投资人一致行动人拟增持不低于5000万元",
+      "summary": "【*ST纳川：重整投资人一致行动人拟增持不低于5000万元】*ST纳川(300198.SZ)公告称，公司重整投资人泉州创新投资及其控股股东的一致行动人泉州产投于2026年12月17日至12月21日通过集中竞价方式增持公司股份148.6万股，",
+      "time": "18:52",
+      "url": "https://finance.eastmoney.com/a/202612253964470867.html"
     },
     {
       "rank": 17,
-      "title": "印度对马来西亚邻苯二甲酸二异壬酯征收反倾销税",
-      "summary": "【印度对马来西亚邻苯二甲酸二异壬酯征收反倾销税】据中国贸易救济信息网消息，2026年12月23日，印度财政部税收局发布第43/2026-Customs(ADD)号通报称，接受印度商工部于2026年9月25日对原产于或进口自马来西亚的邻苯二甲",
-      "time": "16:03",
-      "url": "https://finance.eastmoney.com/a/202612253964340682.html"
+      "title": "长电科技：全资子公司厂房屋顶发生火情 无人员伤亡",
+      "summary": "【长电科技：全资子公司厂房屋顶发生火情 无人员伤亡】长电科技公告，2026年12月24日18时50分许，公司位于江阴城东厂区的全资子公司江阴长电先进封装有限公司B2厂房屋顶发生火情，火势已被及时扑灭，无人员伤亡。",
+      "time": "18:52",
+      "url": "https://finance.eastmoney.com/a/202612253964471771.html"
     },
     {
       "rank": 18,
-      "title": "特斯拉获批收购德国机床厂商 马斯克落子机器人上游设备",
-      "summary": "【特斯拉获批收购德国机床厂商 马斯克落子机器人上游设备】德国联邦卡特尔局宣布，批准特斯拉收购德国精密机床制造商埃马克（EMAG）集团的部分资产。交易标的包括制造系统与高精度机床（金属成型、电化学加工设备）、激光加工设备、配套知识产权以及相关",
-      "time": "16:03",
-      "url": "https://finance.eastmoney.com/a/202612253964340456.html"
+      "title": "华蓝集团：控股股东拟增持不低于2000万元公司股份",
+      "summary": "【华蓝集团：控股股东拟增持不低于2000万元公司股份】华蓝集团(301027.SZ)公告称，公司控股股东深圳市栩桐投资合伙企业(有限合伙)计划自公告披露之日起3个月内，以集中竞价、大宗交易等深交所允许的方式增持公司股份，拟增持金额不低于20",
+      "time": "18:52",
+      "url": "https://finance.eastmoney.com/a/202612253964472092.html"
     },
     {
       "rank": 19,
-      "title": "巴西对韩国冷轧板卷启动反倾销调查",
-      "summary": "【巴西对韩国冷轧板卷启动反倾销调查】据中国贸易救济信息网12月25日消息，2026年12月15日，巴西发展、工业、贸易和服务部外贸秘书处发布2026年第124号公告，应巴西国内企业提交的申请，对原产于韩国的冷轧板卷启动反倾销调查。",
-      "time": "16:03",
-      "url": "https://finance.eastmoney.com/a/202612253964339384.html"
+      "title": "国家发展改革委召开基础设施REITs工作协调推进会",
+      "summary": "【国家发展改革委召开基础设施REITs工作协调推进会】据国家发改委消息，12月25日，国家发展改革委党组成员、副主任岳修虎同志主持召开基础设施REITs工作协调推进会，会同相关部门研究项目申报发行中的堵点卡点问题和优化措施。",
+      "time": "18:51",
+      "url": "https://finance.eastmoney.com/a/202612253964468460.html"
     },
     {
       "rank": 20,
-      "title": "土耳其11月旅游入境人数同比下降3.52%",
-      "summary": "土耳其11月旅游入境人数同比下降3.52%。",
-      "time": "16:02",
-      "url": "https://finance.eastmoney.com/a/202612253964340575.html"
+      "title": "8天4板天融信：公司暂未形成后量子密码相关产品收入",
+      "summary": "【8天4板天融信：股票交易异常波动 后量子密码及AI安全业务暂未形成大规模收入】天融信(002212.SZ)公告称，公司提示，后量子密码算法标准尚未发布，暂未形成相关产品收入；AI安全业务处于初期发展阶段，暂未形成大规模收入，不会对当期经营",
+      "time": "18:50",
+      "url": "https://finance.eastmoney.com/a/202612253964468211.html"
     },
     {
       "rank": 21,
-      "title": "比特币站上5万美元关口 过去24小时涨1.48%",
-      "summary": "【比特币站上5万美元关口 过去24小时涨1.48%】行情数据显示，比特币报50,085.60美元，创12月10日以来新高，过去24小时上涨1.48%；以太坊报1,582.87美元，上涨0.37%；Solana上涨0.98%，比特币现金上涨0",
-      "time": "15:53",
-      "url": "https://finance.eastmoney.com/a/202612253964334524.html"
+      "title": "勘设股份：第一大股东张林被立案调查并实施留置",
+      "summary": "【勘设股份：第一大股东张林被立案调查并实施留置】勘设股份(603458.SH)公告称，公司近日收到《立案通知书》和《留置通知书》，公司第一大股东张林被相关监察委员会立案调查并实施留置措施。张林不属于公司董事、高级管理人员。截至公告披露日，公",
+      "time": "18:47",
+      "url": "https://finance.eastmoney.com/a/202612253964467712.html"
     },
     {
       "rank": 22,
-      "title": "券商估计三星电子剩余可用于股东回报的资金规模为55万亿至75万亿韩元",
-      "summary": "【券商估计三星电子剩余可用于股东回报的资金规模为55万亿至75万亿韩元】韩国KB证券25日测算，三星电子剩余可用于股东回报的资金规模预估为55万亿至75万亿韩元。KB证券预计，在股息所得单独征税制度修订后，三星电子将大幅提高剩余股东回报资金",
-      "time": "15:53",
-      "url": "https://finance.eastmoney.com/a/202612253964334182.html"
+      "title": "中国贸促会副会长李兴乾会见日本瑞穗银行行长加藤胜彦",
+      "summary": "【中国贸促会副会长李兴乾会见日本瑞穗银行行长加藤胜彦】中国贸促会副会长李兴乾在京会见日本瑞穗银行行长加藤胜彦一行。双方围绕促进两国工商界交流、服务外资企业在华发展、加强产业链供应链国际合作等议题进行交流。",
+      "time": "18:47",
+      "url": "https://finance.eastmoney.com/a/202612253964467687.html"
     },
     {
       "rank": 23,
-      "title": "马斯克称明年AI将全方面超越人类",
-      "summary": "【马斯克称明年AI将全方面超越人类】特斯拉和SpaceX首席执行官马斯克25日在社交平台转发网友帖文，并评论：“到2027年，AI将在几乎所有方面超越人类。”他认为，人类实际上已经进入AI奇点时代，未来10至15年全球机器人数量可能达到数十",
-      "time": "15:49",
-      "url": "https://finance.eastmoney.com/a/202612253964332779.html"
+      "title": "中复神鹰：年产3万吨高性能碳纤维项目部分产线投产",
+      "summary": "【中复神鹰：年产3万吨高性能碳纤维项目部分产线投产】中复神鹰(688295.SH)公告称，公司全资子公司投资建设的“年产3万吨高性能碳纤维建设项目”碳化4号线正式投产，碳化5号线、6号线已进入开车试生产阶段。",
+      "time": "18:44",
+      "url": "https://finance.eastmoney.com/a/202612253964458617.html"
     },
     {
       "rank": 24,
-      "title": "市场震荡调整！大资金依旧出手ETF 何时否极泰来？",
-      "summary": "【市场震荡调整！大资金依旧出手ETF 何时否极泰来？】依旧值得注意的是，市场不断回落之际，大资金不断出手承接，2只宽基ETF成交爆量，科创50ETF广发全天成交近90亿元，创历史天量，较上一日激增超11.6倍，全天换手率达99.8%；沪深3",
-      "time": "15:49",
-      "url": "https://finance.eastmoney.com/a/202612253964335051.html"
+      "title": "证监会拟加强证券评级机构现场及非现场检查",
+      "summary": "【证监会拟加强证券评级机构现场及非现场检查】证监会拟加强证券评级机构备案管理与日常监管衔接，根据备案情况开展现场和非现场检查。对未按规定报送报告、资料，拒绝或阻碍监管检查，或者不如实提供文件资料的机构，依法给予行政处罚。",
+      "time": "18:44",
+      "url": "https://finance.eastmoney.com/a/202612253964458526.html"
     },
     {
       "rank": 25,
-      "title": "广州市番禺区市监局：对卡蓓诺运营方介入调查",
-      "summary": "【广州市番禺区市监局：对卡蓓诺运营方介入调查】12月25日，记者从广州市番禺区市场监督管理局了解到，该局已对广州市平辰贸易有限公司就卡蓓诺洗发水宣传内容等介入调查。据公开资料显示，广州市平辰贸易有限公司为卡蓓诺商标持有者及运营方。此前该品牌",
-      "time": "15:48",
-      "url": "https://finance.eastmoney.com/a/202612253964332650.html"
+      "title": "君实生物：注射用JS217药物临床试验申请获受理",
+      "summary": "【君实生物：注射用JS217药物临床试验申请获受理】君实生物(688180)12月25日公告，近日，公司收到国家药监局核准签发的《受理通知书》，注射用JS217（项目代号“JS217”）的临床试验申请获得受理。JS217是公司自主研发的靶向",
+      "time": "18:44",
+      "url": "https://finance.eastmoney.com/a/202612253964459811.html"
     },
     {
       "rank": 26,
-      "title": "一品红：全资子公司获盐酸丙卡特罗颗粒药品注册证书",
-      "summary": "【一品红：全资子公司获盐酸丙卡特罗颗粒药品注册证书】一品红(300723.SZ)公告称，公司全资子公司广州一品红制药近日收到国家药监局核准签发的盐酸丙卡特罗颗粒《药品注册证书》。该药品注册分类为化学药品3类，视同通过一致性评价，适应症为缓解",
-      "time": "15:48",
-      "url": "https://finance.eastmoney.com/a/202612253964332552.html"
+      "title": "国家邮政局对中通快递开展行政约谈",
+      "summary": "【中通快递回应行政约谈：诚恳接受 认真整改】12月25日，国家邮政局就相关中通快递经营机构存在协议客户安全管理不严格、虚构寄递流程信息等问题，约谈中通快递股份有限公司，要求该公司迅速排查整改问题隐患，健全寄递流程信息管控措施，切实保障消费者",
+      "time": "18:42",
+      "url": "https://finance.eastmoney.com/a/202612253964457917.html"
     },
     {
       "rank": 27,
-      "title": "晨星预计美六大科技巨头明年资本支出达1.2万亿美元 增速从87%骤降至约30%",
-      "summary": "【晨星预计美六大科技巨头明年资本支出达1.2万亿美元 增速从87%骤降至约30%】晨星公司预计，谷歌、微软、亚马逊、Meta、SpaceX和甲骨文这六家公司明年的合计资本支出将达到1.2万亿美元，高于今年预计的9000亿美元，但增速将从今年",
-      "time": "15:46",
-      "url": "https://finance.eastmoney.com/a/202612253964332211.html"
+      "title": "证监会拟强化证券评级机构股东及实际控制人信息备案",
+      "summary": "【证监会拟强化证券评级机构股东及实际控制人信息备案】证监会拟要求证券评级机构首次备案时提交股权结构说明，包括注册资本、股东名单及出资额或持股比例、股东在其他实体的持股情况，以及实际控制人和受益所有人情况。实际控制人、受益所有人及持股5%以上",
+      "time": "18:42",
+      "url": "https://finance.eastmoney.com/a/202612253964458455.html"
     },
     {
       "rank": 28,
-      "title": "海泰新光：光通信业务整体仍处于培育拓展阶段",
-      "summary": "【海泰新光：光通信业务整体仍处于培育拓展阶段】海泰新光(688677)12月25日在互动平台表示，光通信业务整体仍处于培育拓展阶段，新技术研发、客户验证及商业化落地均存在不确定性。",
-      "time": "15:44",
-      "url": "https://finance.eastmoney.com/a/202612253964328784.html"
+      "title": "2026年A股“净回报”高达1.3万亿元",
+      "summary": "【2026年A股“净回报”高达1.3万亿元】2026年临近收官，今年A股分红、回购、融资及股东减持规模分别有多大？一进一出之间，A股又实现了多少“净回报”？",
+      "time": "18:42",
+      "url": "https://finance.eastmoney.com/a/202612253964460217.html"
     },
     {
       "rank": 29,
-      "title": "偷拍侵犯隐私 荷兰一法院裁决禁售Meta智能眼镜",
-      "summary": "【偷拍侵犯隐私 荷兰一法院裁决禁售Meta智能眼镜】荷兰阿姆斯特丹一家法院24日作出裁决，禁止美国元宇宙平台公司(Meta)的智能眼镜在荷兰境内销售，称该设备极易在他人不知情的情况下对其进行拍摄。Meta不认同法院裁决，并表示将提起上诉。",
-      "time": "15:43",
-      "url": "https://finance.eastmoney.com/a/202612253964328469.html"
+      "title": "海正生材：拟向特定对象发行股票募资不超5.04亿元",
+      "summary": "【海正生材：拟向特定对象发行股票募资不超5.04亿元】海正生材(688203.SH)公告称，公司董事会审议通过向特定对象发行股票方案，拟募集资金总额不超过5.04亿元，用于年产15万吨聚乳酸项目(二期)及补充流动资金或偿还银行贷款。",
+      "time": "18:42",
+      "url": "https://finance.eastmoney.com/a/202612253964457660.html"
     },
     {
       "rank": 30,
-      "title": "江苏电力现货市场转入正式运行",
-      "summary": "【江苏电力现货市场转入正式运行】江苏电力现货市场正式转入运行，成为继山西、广东、山东、甘肃、蒙西、湖北、浙江、河北南网、安徽、陕西、福建、南方区域电力市场之后，第13个转入正式运行的地区，电力现货市场建设在长三角负荷中心再落一子。",
-      "time": "15:42",
-      "url": "https://finance.eastmoney.com/a/202612253964328384.html"
+      "title": "证监会拟对证券评级机构开展首次备案核验 必要时进行现场核验",
+      "summary": "【证监会拟对证券评级机构开展首次备案核验 必要时进行现场核验】证监会拟对首次备案的资信评级机构组织开展备案核验，可采取审阅材料、面谈、征询意见等方式，必要时进行现场核验。备案材料完备的，证监会自收齐材料之日起20个工作日内公告备案信息，补正",
+      "time": "18:40",
+      "url": "https://finance.eastmoney.com/a/202612253964457530.html"
     }
   ]
 }
