@@ -1,0 +1,29 @@
+name: crawl
+
+on:
+  schedule:
+    - cron: "7 */2 * * *" # 每 2 小时（控制 Cloudflare Pages 免费档构建次数）
+  workflow_dispatch: {}
+
+permissions:
+  contents: write
+
+jobs:
+  crawl:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 18
+      - name: Crawl
+        run: node crawl.mjs
+        env:
+          NO_HISTORY: "1"
+      - name: Commit latest.json
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add data/latest.json
+          git diff --cached --quiet || git commit -m "chore: update data $(date -u +%FT%TZ)"
+          git push

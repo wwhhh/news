@@ -1,0 +1,181 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>今日热榜 · 新闻 + 资源</title>
+<style>
+  :root { color-scheme: dark; }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0; background: #0e1117; color: #e6e6e6;
+    font: 14px/1.6 -apple-system, "Segoe UI", "Microsoft YaHei", sans-serif;
+  }
+  header {
+    position: sticky; top: 0; z-index: 10;
+    display: flex; align-items: center; gap: 16px;
+    padding: 14px 22px; background: rgba(14,17,23,.85);
+    backdrop-filter: blur(8px); border-bottom: 1px solid #23272f;
+  }
+  header h1 { font-size: 18px; margin: 0; letter-spacing: .5px; }
+  header .sub { color: #8b93a3; font-size: 12px; }
+  header .spacer { flex: 1; }
+  button {
+    background: #2f81f7; color: #fff; border: 0; border-radius: 6px;
+    padding: 8px 16px; font-size: 13px; cursor: pointer;
+  }
+  button:disabled { opacity: .5; cursor: default; }
+  main { max-width: 1200px; margin: 0 auto; padding: 22px; display: grid; gap: 24px; }
+  .grid2 { display: grid; grid-template-columns: 1fr 1fr; gap: 24px; }
+  @media (max-width: 820px) { .grid2 { grid-template-columns: 1fr; } }
+  section {
+    background: #151a22; border: 1px solid #23272f; border-radius: 12px;
+    padding: 18px 20px;
+  }
+  section h2 { margin: 0 0 14px; font-size: 15px; display: flex; align-items: center; gap: 8px; }
+  .tag { font-size: 11px; color: #8b93a3; background: #1f2530; padding: 2px 8px; border-radius: 10px; font-weight: normal; }
+  ol { margin: 0; padding: 0; list-style: none; }
+  .row { display: flex; gap: 10px; align-items: baseline; padding: 8px 4px; border-bottom: 1px solid #1d232c; }
+  .row:last-child { border-bottom: 0; }
+  .rank { flex: 0 0 24px; text-align: center; font-weight: 700; color: #8b93a3; font-size: 13px; }
+  .rank.top { color: #f0883e; }
+  .row a { color: #dbe2ec; text-decoration: none; }
+  .row a:hover { color: #2f81f7; }
+  .meta { color: #6b7280; font-size: 12px; white-space: nowrap; margin-left: auto; }
+  .heat { color: #f0883e; font-size: 12px; }
+  /* 游戏卡片 */
+  .games { display: grid; grid-template-columns: repeat(auto-fill, minmax(240px, 1fr)); gap: 12px; }
+  .game { display: flex; gap: 10px; background: #10151c; border: 1px solid #23272f; border-radius: 10px; padding: 8px; }
+  .game img { width: 92px; height: 35px; object-fit: cover; border-radius: 6px; background: #1f2530; }
+  .game .gname { font-size: 13px; font-weight: 600; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+  .game .peak { color: #6b7280; font-size: 11px; }
+  .game .rank-badge { flex: 0 0 22px; height: 22px; line-height: 22px; text-align: center; border-radius: 6px; background: #1f2530; color: #f0883e; font-weight: 700; font-size: 12px; }
+</style>
+</head>
+<body>
+<header>
+  <h1>今日热榜</h1>
+  <span class="sub" id="updated">—</span>
+  <div class="spacer"></div>
+  <button id="refresh">刷新</button>
+</header>
+<main>
+  <div class="grid2">
+    <section id="sec-news">
+      <h2>新闻热点 <span class="tag">百度热搜</span></h2>
+      <ol id="news"></ol>
+    </section>
+    <section id="sec-videos">
+      <h2>热门内容 <span class="tag">B站热门</span></h2>
+      <ol id="videos"></ol>
+    </section>
+  </div>
+  <section id="sec-games">
+    <h2>热门游戏 <span class="tag">Steam 在线榜</span></h2>
+    <div class="games" id="games"></div>
+  </section>
+  <section id="sec-yt">
+    <h2>YouTube 热门 <span class="tag">Trending</span></h2>
+    <ol id="youtube"></ol>
+  </section>
+  <section id="sec-gh">
+    <h2>GitHub 热门项目 <span class="tag">Trending</span></h2>
+    <ol id="github"></ol>
+  </section>
+</main>
+
+<script>
+const $ = (id) => document.getElementById(id);
+const fmt = (n) => {
+  if (n == null) return "";
+  if (n >= 1e8) return (n / 1e8).toFixed(1) + "亿";
+  if (n >= 1e4) return (n / 1e4).toFixed(1) + "万";
+  return String(n);
+};
+const esc = (s) => String(s ?? "").replace(/[&<>"]/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]));
+
+function renderNews(list) {
+  $("news").innerHTML = (list || []).map((it, i) => `
+    <li class="row">
+      <span class="rank ${it.rank <= 3 ? "top" : ""}">${it.isTop ? "顶" : it.rank}</span>
+      <a href="${esc(it.url)}" target="_blank" rel="noopener">${esc(it.title)}</a>
+      ${it.heat != null ? `<span class="heat">${esc(it.heat)}</span>` : ""}
+    </li>`).join("");
+}
+
+function renderVideos(list) {
+  $("videos").innerHTML = (list || []).map((it) => `
+    <li class="row">
+      <span class="rank ${it.rank <= 3 ? "top" : ""}">${it.rank}</span>
+      <a href="${esc(it.url)}" target="_blank" rel="noopener">${esc(it.title)}</a>
+      <span class="meta">${esc(it.owner)} · ${fmt(it.view)}播放</span>
+    </li>`).join("");
+}
+
+function renderYoutube(list) {
+  const sec = $("sec-yt");
+  if (!list || !list.length) { sec.style.display = "none"; return; }
+  sec.style.display = "";
+  $("youtube").innerHTML = list.map((it) => `
+    <li class="row">
+      <span class="rank ${it.rank <= 3 ? "top" : ""}">${it.rank}</span>
+      <a href="${esc(it.url)}" target="_blank" rel="noopener">${esc(it.title)}</a>
+      <span class="meta">${esc(it.channel)} · ${esc(it.viewText)}</span>
+    </li>`).join("");
+}
+
+function renderGithub(list) {
+  const sec = $("sec-gh");
+  if (!list || !list.length) { sec.style.display = "none"; return; }
+  sec.style.display = "";
+  $("github").innerHTML = list.map((it, i) => `
+    <li class="row" style="align-items:flex-start">
+      <span class="rank ${i < 3 ? "top" : ""}">${i + 1}</span>
+      <div style="min-width:0;flex:1">
+        <a href="${esc(it.url)}" target="_blank" rel="noopener">${esc(it.repo)}</a>
+        ${it.desc ? `<div class="meta" style="white-space:normal">${esc(it.desc)}</div>` : ""}
+      </div>
+      <span class="meta" style="text-align:right;white-space:nowrap">${esc(it.lang)}<br>★ ${esc(it.stars || "0")} <span class="heat">+${esc(it.today || "0")}</span></span>
+    </li>`).join("");
+}
+
+function renderGames(list) {
+  $("games").innerHTML = (list || []).map((it) => `
+    <div class="game">
+      <span class="rank-badge">${it.rank}</span>
+      <img src="${esc(it.image)}" loading="lazy" onerror="this.style.visibility='hidden'" alt="" />
+      <div style="min-width:0">
+        <div class="gname">${esc(it.name)}</div>
+        <div class="peak">峰值 ${fmt(it.peak)}</div>
+      </div>
+    </div>`).join("");
+}
+
+async function load() {
+  const btn = $("refresh");
+  btn.disabled = true; btn.textContent = "刷新中…";
+  try {
+    const r = await fetch(`./data/latest.json?t=${Date.now()}`);
+    const j = await r.json();
+    if (!j) return;
+    renderNews(j.news);
+    renderVideos(j.videos);
+    renderGames(j.games);
+    renderYoutube(j.youtube);
+    renderGithub(j.github);
+    if (j.updatedAt) {
+      $("updated").textContent = "更新于 " + new Date(j.updatedAt).toLocaleString("zh-CN");
+    }
+  } catch (e) {
+    $("updated").textContent = "加载失败：" + e.message;
+  } finally {
+    btn.disabled = false; btn.textContent = "刷新";
+  }
+}
+
+$("refresh").addEventListener("click", load);
+load();
+setInterval(load, 5 * 60 * 1000);
+</script>
+</body>
+</html>
