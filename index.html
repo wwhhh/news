@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1" />
-<title>今日热榜 · 新闻 + 资源</title>
+<title>今日排行 · 多平台榜单</title>
 <style>
   :root { color-scheme: dark; }
   * { box-sizing: border-box; }
@@ -11,144 +11,182 @@
     margin: 0; background: #0e1117; color: #e6e6e6;
     font: 14px/1.6 -apple-system, "Segoe UI", "Microsoft YaHei", sans-serif;
   }
-  header {
-    position: sticky; top: 0; z-index: 10;
-    display: flex; align-items: center; gap: 16px;
-    padding: 14px 22px; background: rgba(14,17,23,.85);
-    backdrop-filter: blur(8px); border-bottom: 1px solid #23272f;
+  a { color: inherit; text-decoration: none; }
+
+  /* 左侧导航 */
+  .sidebar {
+    position: fixed; top: 0; left: 0; bottom: 0; width: 176px;
+    background: #12161d; border-right: 1px solid #23272f;
+    padding: 20px 12px; overflow-y: auto;
   }
-  header h1 { font-size: 18px; margin: 0; letter-spacing: .5px; }
-  header .sub { color: #8b93a3; font-size: 12px; }
+  .sidebar .logo {
+    font-size: 16px; font-weight: 700; letter-spacing: .5px;
+    margin: 0 8px 18px; color: #fff;
+  }
+  .sidebar a {
+    display: flex; align-items: center; gap: 8px;
+    padding: 9px 12px; margin: 2px 0; border-radius: 8px;
+    color: #9aa3b2; font-size: 13.5px;
+  }
+  .sidebar a:hover { background: #1b212b; color: #e6e6e6; }
+  .sidebar a.active { background: #1f2a3a; color: #4c9aff; font-weight: 600; }
+  .sidebar .dot { width: 6px; height: 6px; border-radius: 50%; background: currentColor; opacity: .7; flex: 0 0 auto; }
+
+  main { margin-left: 176px; padding: 24px 28px; max-width: 1080px; }
+  header {
+    display: flex; align-items: baseline; gap: 14px; margin-bottom: 22px;
+  }
+  header h1 { font-size: 20px; margin: 0; }
+  header .sub { color: #8b93a3; font-size: 12.5px; }
   header .spacer { flex: 1; }
   button {
     background: #2f81f7; color: #fff; border: 0; border-radius: 6px;
-    padding: 8px 16px; font-size: 13px; cursor: pointer;
+    padding: 7px 14px; font-size: 12.5px; cursor: pointer;
   }
-  button:disabled { opacity: .5; cursor: default; }
-  main { max-width: 1200px; margin: 0 auto; padding: 22px; display: grid; gap: 24px; }
-  .grid2 { display: grid; grid-template-columns: 1fr 1fr; gap: 24px; }
-  @media (max-width: 820px) { .grid2 { grid-template-columns: 1fr; } }
-  section {
-    background: #151a22; border: 1px solid #23272f; border-radius: 12px;
-    padding: 18px 20px;
+  button:disabled { opacity: .5; }
+
+  section { margin-bottom: 34px; scroll-margin-top: 20px; }
+  section > h2 {
+    font-size: 16px; margin: 0 0 12px; padding-bottom: 8px;
+    border-bottom: 1px solid #1f2530; display: flex; align-items: center; gap: 9px;
   }
-  section h2 { margin: 0 0 14px; font-size: 15px; display: flex; align-items: center; gap: 8px; }
-  .tag { font-size: 11px; color: #8b93a3; background: #1f2530; padding: 2px 8px; border-radius: 10px; font-weight: normal; }
+  section > h2 .tag { font-size: 11px; color: #8b93a3; background: #1c222c; padding: 2px 8px; border-radius: 10px; font-weight: normal; }
+
   ol { margin: 0; padding: 0; list-style: none; }
-  .row { display: flex; gap: 10px; align-items: baseline; padding: 8px 4px; border-bottom: 1px solid #1d232c; }
+  .row { display: flex; gap: 12px; align-items: center; padding: 8px 4px; border-bottom: 1px solid #161c25; }
   .row:last-child { border-bottom: 0; }
-  .rank { flex: 0 0 24px; text-align: center; font-weight: 700; color: #8b93a3; font-size: 13px; }
+  .rank {
+    flex: 0 0 26px; text-align: center; font-weight: 700; color: #8b93a3; font-size: 13px;
+    font-variant-numeric: tabular-nums;
+  }
   .rank.top { color: #f0883e; }
-  .row a { color: #dbe2ec; text-decoration: none; }
-  .row a:hover { color: #2f81f7; }
-  .meta { color: #6b7280; font-size: 12px; white-space: nowrap; margin-left: auto; }
-  .heat { color: #f0883e; font-size: 12px; }
-  /* 游戏卡片 */
-  .games { display: grid; grid-template-columns: repeat(auto-fill, minmax(240px, 1fr)); gap: 12px; }
-  .game { display: flex; gap: 10px; background: #10151c; border: 1px solid #23272f; border-radius: 10px; padding: 8px; }
-  .game img { width: 92px; height: 35px; object-fit: cover; border-radius: 6px; background: #1f2530; }
-  .game .gname { font-size: 13px; font-weight: 600; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
-  .game .peak { color: #6b7280; font-size: 11px; }
-  .game .rank-badge { flex: 0 0 22px; height: 22px; line-height: 22px; text-align: center; border-radius: 6px; background: #1f2530; color: #f0883e; font-weight: 700; font-size: 12px; }
+  .title { flex: 1; min-width: 0; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+  .title a:hover { color: #4c9aff; }
+  .sub { color: #6b7280; font-size: 12px; }
+  .heat { color: #f0883e; font-size: 12.5px; white-space: nowrap; font-variant-numeric: tabular-nums; }
+  .growth { color: #4cae4f; font-size: 12px; white-space: nowrap; }
+  .rising-tag { color: #4cae4f; font-size: 11px; border: 1px solid #2c4a34; padding: 0 5px; border-radius: 4px; white-space: nowrap; }
+  .divider { height: 12px; border: 0; }
+
+  .gh-name { font-weight: 600; }
+  .gh-desc { color: #8b93a3; font-size: 12px; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+
+  @media (max-width: 760px) {
+    .sidebar { position: static; width: 100%; display: flex; flex-wrap: wrap; gap: 4px; border-right: 0; border-bottom: 1px solid #23272f; padding: 10px 12px; }
+    .sidebar .logo { display: none; }
+    .sidebar a { padding: 6px 10px; }
+    main { margin-left: 0; padding: 16px; }
+  }
 </style>
 </head>
 <body>
-<header>
-  <h1>今日热榜</h1>
-  <span class="sub" id="updated">—</span>
-  <div class="spacer"></div>
-  <button id="refresh">刷新</button>
-</header>
+<nav class="sidebar">
+  <div class="logo">今日排行</div>
+  <a href="#zhihu"><span class="dot"></span>知乎热榜</a>
+  <a href="#douyin"><span class="dot"></span>抖音热榜</a>
+  <a href="#overseas"><span class="dot"></span>海外新闻</a>
+  <a href="#bili"><span class="dot"></span>B站热门</a>
+  <a href="#youtube"><span class="dot"></span>YouTube</a>
+  <a href="#steam"><span class="dot"></span>Steam 游戏</a>
+  <a href="#github"><span class="dot"></span>GitHub 项目</a>
+</nav>
+
 <main>
-  <div class="grid2">
-    <section id="sec-news">
-      <h2>新闻热点 <span class="tag">百度热搜</span></h2>
-      <ol id="news"></ol>
-    </section>
-    <section id="sec-videos">
-      <h2>热门内容 <span class="tag">B站热门</span></h2>
-      <ol id="videos"></ol>
-    </section>
-  </div>
-  <section id="sec-games">
-    <h2>热门游戏 <span class="tag">Steam 在线榜</span></h2>
-    <div class="games" id="games"></div>
-  </section>
-  <section id="sec-yt">
-    <h2>YouTube 热门 <span class="tag">Trending</span></h2>
-    <ol id="youtube"></ol>
-  </section>
-  <section id="sec-gh">
-    <h2>GitHub 热门项目 <span class="tag">Trending</span></h2>
-    <ol id="github"></ol>
-  </section>
+  <header>
+    <h1>今日排行</h1>
+    <span class="sub" id="updated">—</span>
+    <div class="spacer"></div>
+    <button id="refresh">刷新</button>
+  </header>
+
+  <section id="zhihu"><h2>知乎热榜 <span class="tag">知乎</span></h2><ol id="l-zhihu"></ol></section>
+  <section id="douyin"><h2>抖音热榜 <span class="tag">抖音</span></h2><ol id="l-douyin"></ol></section>
+  <section id="overseas"><h2>海外新闻 <span class="tag">Reddit</span></h2><ol id="l-overseas"></ol></section>
+  <section id="bili"><h2>B站热门 <span class="tag">Bilibili</span></h2><ol id="l-bili"></ol></section>
+  <section id="youtube"><h2>YouTube 热门 <span class="tag">YouTube</span></h2><ol id="l-youtube"></ol></section>
+  <section id="steam"><h2>Steam 游戏 <span class="tag">同时在线</span></h2><ol id="l-steam"></ol></section>
+  <section id="github"><h2>GitHub 项目 <span class="tag">Trending</span></h2><ol id="l-github"></ol></section>
 </main>
 
 <script>
 const $ = (id) => document.getElementById(id);
+const esc = (s) => String(s ?? "").replace(/[&<>"]/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]));
 const fmt = (n) => {
-  if (n == null) return "";
+  if (n == null || n === "") return "";
+  if (typeof n === "string") return n;
   if (n >= 1e8) return (n / 1e8).toFixed(1) + "亿";
   if (n >= 1e4) return (n / 1e4).toFixed(1) + "万";
-  return String(n);
+  return n.toLocaleString();
 };
-const esc = (s) => String(s ?? "").replace(/[&<>"]/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]));
+const rankCls = (r) => (r <= 3 ? "rank top" : "rank");
 
-function renderNews(list) {
-  $("news").innerHTML = (list || []).map((it, i) => `
+// 通用排行行：rank + 标题 + 热度
+function renderList(id, list, opts = {}) {
+  const el = $(id);
+  if (!list || !list.length) { el.innerHTML = ""; return; }
+  el.innerHTML = list.map((it, i) => `
     <li class="row">
-      <span class="rank ${it.rank <= 3 ? "top" : ""}">${it.isTop ? "顶" : it.rank}</span>
-      <a href="${esc(it.url)}" target="_blank" rel="noopener">${esc(it.title)}</a>
-      ${it.heat != null ? `<span class="heat">${esc(it.heat)}</span>` : ""}
+      <span class="${rankCls(it.rank || i + 1)}">${it.rank || i + 1}</span>
+      <span class="title">${opts.link && it.url ? `<a href="${esc(it.url)}" target="_blank" rel="noopener">${esc(it.title)}</a>` : esc(it.title)}</span>
+      ${opts.sub ? `<span class="sub">${esc(opts.sub(it))}</span>` : ""}
+      ${it.rising ? `<span class="rising-tag">上升</span>` : ""}
+      ${opts.heat !== false ? `<span class="heat">${fmt(opts.heatFn ? opts.heatFn(it) : it.heat)}</span>` : ""}
     </li>`).join("");
 }
 
-function renderVideos(list) {
-  $("videos").innerHTML = (list || []).map((it) => `
-    <li class="row">
-      <span class="rank ${it.rank <= 3 ? "top" : ""}">${it.rank}</span>
-      <a href="${esc(it.url)}" target="_blank" rel="noopener">${esc(it.title)}</a>
-      <span class="meta">${esc(it.owner)} · ${fmt(it.view)}播放</span>
-    </li>`).join("");
-}
-
-function renderYoutube(list) {
-  const sec = $("sec-yt");
-  if (!list || !list.length) { sec.style.display = "none"; return; }
-  sec.style.display = "";
-  $("youtube").innerHTML = list.map((it) => `
-    <li class="row">
-      <span class="rank ${it.rank <= 3 ? "top" : ""}">${it.rank}</span>
-      <a href="${esc(it.url)}" target="_blank" rel="noopener">${esc(it.title)}</a>
-      <span class="meta">${esc(it.channel)} · ${esc(it.viewText)}</span>
-    </li>`).join("");
+function renderOverseas(o) {
+  const el = $("l-overseas");
+  const rows = [];
+  (o.top || []).forEach((it, i) => {
+    rows.push(`
+      <li class="row">
+        <span class="${rankCls(i + 1)}">${i + 1}</span>
+        <span class="title"><a href="${esc(it.url)}" target="_blank" rel="noopener">${esc(it.title)}</a></span>
+        <span class="sub">r/${esc(it.sub)}</span>
+        <span class="heat">${fmt(it.heat)}</span>
+      </li>`);
+  });
+  if (o.rising && o.rising.length) {
+    rows.push('<li class="divider"></li>');
+    o.rising.forEach((it) => {
+      rows.push(`
+        <li class="row">
+          <span class="rank">↑</span>
+          <span class="title"><a href="${esc(it.url)}" target="_blank" rel="noopener">${esc(it.title)}</a></span>
+          <span class="sub">r/${esc(it.sub)}</span>
+          <span class="rising-tag">上升</span>
+          <span class="heat">${fmt(it.heat)}</span>
+        </li>`);
+    });
+  }
+  el.innerHTML = rows.join("");
 }
 
 function renderGithub(list) {
-  const sec = $("sec-gh");
-  if (!list || !list.length) { sec.style.display = "none"; return; }
-  sec.style.display = "";
-  $("github").innerHTML = list.map((it, i) => `
-    <li class="row" style="align-items:flex-start">
-      <span class="rank ${i < 3 ? "top" : ""}">${i + 1}</span>
-      <div style="min-width:0;flex:1">
-        <a href="${esc(it.url)}" target="_blank" rel="noopener">${esc(it.repo)}</a>
-        ${it.desc ? `<div class="meta" style="white-space:normal">${esc(it.desc)}</div>` : ""}
-      </div>
-      <span class="meta" style="text-align:right;white-space:nowrap">${esc(it.lang)}<br>★ ${esc(it.stars || "0")} <span class="heat">+${esc(it.today || "0")}</span></span>
+  const el = $("l-github");
+  if (!list || !list.length) { el.innerHTML = ""; return; }
+  el.innerHTML = list.map((it, i) => `
+    <li class="row">
+      <span class="${rankCls(i + 1)}">${i + 1}</span>
+      <span class="title" style="white-space:normal">
+        <a class="gh-name" href="${esc(it.url)}" target="_blank" rel="noopener">${esc(it.repo)}</a>
+        ${it.desc ? `<div class="gh-desc">${esc(it.desc)}</div>` : ""}
+      </span>
+      ${it.lang ? `<span class="sub">${esc(it.lang)}</span>` : ""}
+      <span class="heat">★ ${esc(it.heat || "0")}</span>
+      ${it.growth ? `<span class="growth">+${esc(it.growth)}</span>` : ""}
     </li>`).join("");
 }
 
-function renderGames(list) {
-  $("games").innerHTML = (list || []).map((it) => `
-    <div class="game">
-      <span class="rank-badge">${it.rank}</span>
-      <img src="${esc(it.image)}" loading="lazy" onerror="this.style.visibility='hidden'" alt="" />
-      <div style="min-width:0">
-        <div class="gname">${esc(it.name)}</div>
-        <div class="peak">峰值 ${fmt(it.peak)}</div>
-      </div>
-    </div>`).join("");
+function render(data) {
+  renderList("l-zhihu", data.zhihu);
+  renderList("l-douyin", data.douyin);
+  renderOverseas(data.overseas || {});
+  renderList("l-bili", data.bili, { sub: (it) => it.owner, heatFn: (it) => it.heat });
+  renderList("l-youtube", data.youtube, { sub: (it) => it.owner, heatFn: (it) => it.heat });
+  renderList("l-steam", data.steam, { heatFn: (it) => it.heat });
+  renderGithub(data.github);
+  if (data.updatedAt) $("updated").textContent = "更新于 " + new Date(data.updatedAt).toLocaleString("zh-CN");
 }
 
 async function load() {
@@ -157,15 +195,7 @@ async function load() {
   try {
     const r = await fetch(`./data/latest.json?t=${Date.now()}`);
     const j = await r.json();
-    if (!j) return;
-    renderNews(j.news);
-    renderVideos(j.videos);
-    renderGames(j.games);
-    renderYoutube(j.youtube);
-    renderGithub(j.github);
-    if (j.updatedAt) {
-      $("updated").textContent = "更新于 " + new Date(j.updatedAt).toLocaleString("zh-CN");
-    }
+    if (j) render(j);
   } catch (e) {
     $("updated").textContent = "加载失败：" + e.message;
   } finally {
@@ -173,9 +203,20 @@ async function load() {
   }
 }
 
+// 导航高亮（滚动监听）
+const links = [...document.querySelectorAll(".sidebar a")];
+const secs = links.map((a) => document.querySelector(a.getAttribute("href")));
+function spy() {
+  let cur = secs[0];
+  for (const s of secs) { if (s && s.getBoundingClientRect().top <= 80) cur = s; }
+  links.forEach((a) => a.classList.toggle("active", a.getAttribute("href") === "#" + cur.id));
+}
+window.addEventListener("scroll", spy, { passive: true });
+
 $("refresh").addEventListener("click", load);
 load();
-setInterval(load, 5 * 60 * 1000);
+spy();
+setInterval(load, 10 * 60 * 1000);
 </script>
 </body>
 </html>

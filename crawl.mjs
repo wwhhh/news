@@ -10,9 +10,9 @@ const UA = {
   "User-Agent":
     "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0 Safari/537.36",
 };
+const REDDIT_UA = "trend-dashboard/1.0 (personal ranking aggregator)";
 const TIMEOUT = 15000;
 
-// 热门游戏 appid -> 中文名（覆盖当前头部常驻游戏；未知的显示 App <id>）
 const NAME_MAP = {
   730: "CS2",
   570: "Dota 2",
@@ -55,30 +55,77 @@ async function getJson(url, headers = {}) {
   return resp.json();
 }
 
-// ---- 百度热搜（新闻） ----
-async function crawlBaidu() {
+// ---- 知乎热榜 ----
+async function crawlZhihu() {
   try {
     const j = await getJson(
-      "https://top.baidu.com/api/board?platform=wise&tab=realtime"
+      "https://api.zhihu.com/topstory/hot-lists/total?limit=50"
     );
-    const groups = j?.data?.cards?.[0]?.content || [];
-    const items = groups[0]?.content || [];
-    const list = items
-      .filter((it) => it.word)
-      .map((it, i) => ({
-        rank: it.index ?? (it.isTop ? 0 : i + 1),
-        title: it.word,
-        url: it.url || `https://www.baidu.com/s?wd=${encodeURIComponent(it.word)}`,
-        heat: it.hotTag ?? null,
-        isTop: !!it.isTop,
-      }));
-    return { news: list, ok: true };
+    const list = (j?.data || []).map((it, i) => {
+      const t = it.target || {};
+      return {
+        rank: i + 1,
+        title: t.title || "",
+        heat: it.detail_text || "",
+        url: (t.url || "").replace("api.zhihu.com", "www.zhihu.com"),
+      };
+    }).filter((x) => x.title);
+    return { list, ok: true };
   } catch (e) {
-    return { news: [], ok: false, err: String(e.message || e) };
+    return { list: [], ok: false, err: String(e.message || e) };
   }
 }
 
-// ---- B站热门（内容/资源） ----
+// ---- 抖音热榜 ----
+async function crawlDouyin() {
+  try {
+    const j = await getJson(
+      "https://www.douyin.com/aweme/v1/web/hot/search/list/?device_platform=webapp&aid=6383",
+      { Referer: "https://www.douyin.com/" }
+    );
+    const list = (j?.data?.word_list || []).map((it) => ({
+      rank: it.position || 0,
+      title: it.word || "",
+      heat: it.hot_value ?? null,
+      url: `https://www.douyin.com/search/${encodeURIComponent(it.word || "")}`,
+    })).filter((x) => x.title);
+    return { list, ok: true };
+  } catch (e) {
+    return { list: [], ok: false, err: String(e.message || e) };
+  }
+}
+
+// ---- 海外新闻（Reddit 热门 + 快速上升） ----
+async function crawlReddit() {
+  try {
+    const [hot, rising] = await Promise.all([
+      getJson("https://www.reddit.com/r/popular/hot.json?limit=12", {
+        "User-Agent": REDDIT_UA,
+      }),
+      getJson("https://www.reddit.com/r/all/rising.json?limit=12", {
+        "User-Agent": REDDIT_UA,
+      }),
+    ]);
+    const pick = (children, type) =>
+      (children || []).map((c, i) => ({
+        rank: i + 1,
+        title: c.data?.title || "",
+        sub: c.data?.subreddit || "",
+        heat: c.data?.ups ?? c.data?.score ?? 0,
+        rising: type === "rising",
+        url: c.data?.permalink
+          ? `https://www.reddit.com${c.data.permalink}`
+          : "",
+      })).filter((x) => x.title);
+    const top = pick(hot?.data?.children, "top").slice(0, 10);
+    const up = pick(rising?.data?.children, "rising").slice(0, 10);
+    return { list: { top, rising: up }, ok: true };
+  } catch (e) {
+    return { list: { top: [], rising: [] }, ok: false, err: String(e.message || e) };
+  }
+}
+
+// ---- B站热门 ----
 async function crawlBili() {
   try {
     const j = await getJson(
@@ -87,43 +134,37 @@ async function crawlBili() {
     const list = (j?.data?.list || []).map((it, i) => ({
       rank: i + 1,
       title: it.title,
-      tname: it.tname,
       owner: it.owner?.name || "",
-      view: it.stat?.view || 0,
-      like: it.stat?.like || 0,
+      heat: it.stat?.view || 0,
       url: it.bvid
         ? `https://www.bilibili.com/video/${it.bvid}`
         : `https://www.bilibili.com/video/av${it.aid}`,
-      cover: it.pic || "",
-      desc: (it.desc || "").slice(0, 80),
     }));
-    return { videos: list, ok: true };
+    return { list, ok: true };
   } catch (e) {
-    return { videos: [], ok: false, err: String(e.message || e) };
+    return { list: [], ok: false, err: String(e.message || e) };
   }
 }
 
-// ---- Steam 在线榜（热门游戏，全球同时在线） ----
+// ---- Steam 在线榜 ----
 async function crawlSteam() {
   try {
     const j = await getJson(
       "https://api.steampowered.com/ISteamChartsService/GetMostPlayedGames/v1/"
     );
-    const list = (j?.response?.ranks || []).slice(0, 30).map((r) => ({
+    const list = (j?.response?.ranks || []).slice(0, 20).map((r) => ({
       rank: r.rank,
-      appid: r.appid,
-      name: NAME_MAP[r.appid] || `App ${r.appid}`,
-      peak: r.peak_in_game,
-      image: `https://cdn.cloudflare.steamstatic.com/steam/apps/${r.appid}/capsule_231x87.jpg`,
+      title: NAME_MAP[r.appid] || `App ${r.appid}`,
+      heat: r.peak_in_game,
       url: `https://store.steampowered.com/app/${r.appid}/`,
     }));
-    return { games: list, ok: true };
+    return { list, ok: true };
   } catch (e) {
-    return { games: [], ok: false, err: String(e.message || e) };
+    return { list: [], ok: false, err: String(e.message || e) };
   }
 }
 
-// ---- YouTube 热门（Trending，无需 key） ----
+// ---- YouTube 热门 ----
 function* walk(obj) {
   if (Array.isArray(obj)) {
     for (const x of obj) yield* walk(x);
@@ -137,17 +178,10 @@ function* walk(obj) {
 
 async function crawlYoutube() {
   try {
-    const resp = await fetch(
-      "https://www.youtube.com/feed/trending?gl=US&hl=en",
-      {
-        headers: {
-          ...UA,
-          "Accept-Language": "en-US,en;q=0.9",
-          Cookie: "CONSENT=YES+",
-        },
-        signal: AbortSignal.timeout(TIMEOUT),
-      }
-    );
+    const resp = await fetch("https://www.youtube.com/feed/trending?gl=US&hl=en", {
+      headers: { ...UA, "Accept-Language": "en-US,en;q=0.9", Cookie: "CONSENT=YES+" },
+      signal: AbortSignal.timeout(TIMEOUT),
+    });
     if (!resp.ok) throw new Error(`HTTP ${resp.status}`);
     const html = await resp.text();
     const m = html.match(/var\s+ytInitialData\s*=\s*(\{.*?\});<\/script>/s);
@@ -157,23 +191,19 @@ async function crawlYoutube() {
     for (const v of walk(data)) {
       list.push({
         rank: list.length + 1,
-        videoId: v.videoId,
         title: v.title?.runs?.[0]?.text || "",
-        channel: v.ownerText?.runs?.[0]?.text || "",
-        viewText: v.viewCountText?.simpleText || "",
-        length: v.lengthText?.simpleText || "",
-        published: v.publishedTimeText?.simpleText || "",
-        thumb: v.thumbnail?.thumbnails?.slice(-1)[0]?.url || "",
+        owner: v.ownerText?.runs?.[0]?.text || "",
+        heat: v.viewCountText?.simpleText || "",
         url: `https://www.youtube.com/watch?v=${v.videoId}`,
       });
     }
-    return { youtube: list, ok: true };
+    return { list, ok: true };
   } catch (e) {
-    return { youtube: [], ok: false, err: String(e.message || e) };
+    return { list: [], ok: false, err: String(e.message || e) };
   }
 }
 
-// ---- GitHub 热门项目（trending，HTML 解析） ----
+// ---- GitHub 热门项目 ----
 const decodeEntities = (s) =>
   s
     .replace(/&amp;/g, "&")
@@ -190,38 +220,26 @@ async function crawlGithub() {
     });
     if (!resp.ok) throw new Error(`HTTP ${resp.status}`);
     const html = await resp.text();
-    const articles =
-      html.match(/<article class="Box-row">[\s\S]*?<\/article>/g) || [];
+    const articles = html.match(/<article class="Box-row">[\s\S]*?<\/article>/g) || [];
     const list = articles
       .map((a) => {
-        const repo = a.match(
-          /<h2[^>]*>[\s\S]*?<a[^>]*href="\/([^"]+)"[^>]*>/
-        )?.[1];
+        const repo = a.match(/<h2[^>]*>[\s\S]*?<a[^>]*href="\/([^"]+)"[^>]*>/)?.[1];
         const desc = decodeEntities(
-          (a.match(/<p[ >][^>]*>([\s\S]*?)<\/p>/) || [])[1]
-            ?.replace(/<[^>]+>/g, "")
-            .trim() || ""
+          (a.match(/<p[ >][^>]*>([\s\S]*?)<\/p>/) || [])[1]?.replace(/<[^>]+>/g, "").trim() || ""
         );
-        const lang = a.match(
-          /itemprop="programmingLanguage"[^>]*>([^<]+)</
-        )?.[1];
-        const stars = a.match(
-          /href="\/[^"]+\/stargazers"[^>]*>[\s\S]*?<\/svg>\s*([\d,]+)/
-        )?.[1];
+        const lang = a.match(/itemprop="programmingLanguage"[^>]*>([^<]+)</)?.[1];
+        const stars = a.match(/href="\/[^"]+\/stargazers"[^>]*>[\s\S]*?<\/svg>\s*([\d,]+)/)?.[1];
         const today = a.match(/([\d,]+)\s*stars?\s+today/)?.[1];
         return {
-          repo,
-          desc,
-          lang: lang?.trim() || "",
-          stars: stars || null,
-          today: today || null,
+          repo, desc, lang: lang?.trim() || "",
+          heat: stars || null, growth: today || null,
           url: repo ? `https://github.com/${repo}` : "",
         };
       })
       .filter((x) => x.repo);
-    return { github: list, ok: true };
+    return { list, ok: true };
   } catch (e) {
-    return { github: [], ok: false, err: String(e.message || e) };
+    return { list: [], ok: false, err: String(e.message || e) };
   }
 }
 
@@ -232,8 +250,10 @@ function stamp() {
 }
 
 async function run() {
-  const [baidu, bili, steam, youtube, github] = await Promise.all([
-    crawlBaidu(),
+  const [zhihu, douyin, reddit, bili, steam, youtube, github] = await Promise.all([
+    crawlZhihu(),
+    crawlDouyin(),
+    crawlReddit(),
     crawlBili(),
     crawlSteam(),
     crawlYoutube(),
@@ -243,38 +263,37 @@ async function run() {
   const out = {
     updatedAt: new Date().toISOString(),
     sources: {
-      baidu: baidu.ok ? "ok" : "error: " + baidu.err,
+      zhihu: zhihu.ok ? "ok" : "error: " + zhihu.err,
+      douyin: douyin.ok ? "ok" : "error: " + douyin.err,
+      reddit: reddit.ok ? "ok" : "error: " + reddit.err,
       bili: bili.ok ? "ok" : "error: " + bili.err,
       steam: steam.ok ? "ok" : "error: " + steam.err,
       youtube: youtube.ok ? "ok" : "error: " + youtube.err,
       github: github.ok ? "ok" : "error: " + github.err,
     },
-    news: baidu.news,
-    videos: bili.videos,
-    games: steam.games,
-    youtube: youtube.youtube,
-    github: github.github,
+    zhihu: zhihu.list,
+    douyin: douyin.list,
+    overseas: reddit.list,
+    bili: bili.list,
+    steam: steam.list,
+    youtube: youtube.list,
+    github: github.list,
   };
 
   await fs.mkdir(DATA, { recursive: true });
   if (process.env.NO_HISTORY !== "1") {
     await fs.mkdir(HISTORY, { recursive: true });
-    await fs.writeFile(
-      path.join(HISTORY, `${stamp()}.json`),
-      JSON.stringify(out, null, 2)
-    );
+    await fs.writeFile(path.join(HISTORY, `${stamp()}.json`), JSON.stringify(out, null, 2));
   }
   await fs.writeFile(path.join(DATA, "latest.json"), JSON.stringify(out, null, 2));
   return out;
 }
 
-const isMain =
-  process.argv[1] &&
-  fileURLToPath(import.meta.url) === path.resolve(process.argv[1]);
+const isMain = process.argv[1] && fileURLToPath(import.meta.url) === path.resolve(process.argv[1]);
 if (isMain) {
   const out = await run();
   console.log(
-    `[crawl] 新闻 ${out.news.length} | 内容 ${out.videos.length} | 游戏 ${out.games.length} | YouTube ${out.youtube.length} | GitHub ${out.github.length}`
+    `[crawl] 知乎 ${out.zhihu.length} | 抖音 ${out.douyin.length} | 海外 ${out.overseas.top.length}+${out.overseas.rising.length} | B站 ${out.bili.length} | Steam ${out.steam.length} | YouTube ${out.youtube.length} | GitHub ${out.github.length}`
   );
   if (Object.values(out.sources).some((s) => s.startsWith("error"))) {
     console.log("[crawl] 部分源失败:", JSON.stringify(out.sources, null, 2));
