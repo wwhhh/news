@@ -10,7 +10,6 @@ const UA = {
   "User-Agent":
     "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0 Safari/537.36",
 };
-const REDDIT_UA = "trend-dashboard/1.0 (personal ranking aggregator)";
 const TIMEOUT = 15000;
 
 const NAME_MAP = {
@@ -55,164 +54,77 @@ async function getJson(url, headers = {}) {
   return resp.json();
 }
 
-// ---- 知乎热榜 ----
-async function crawlZhihu() {
-  try {
-    const j = await getJson(
-      "https://api.zhihu.com/topstory/hot-lists/total?limit=50"
-    );
-    const list = (j?.data || []).map((it, i) => {
-      const t = it.target || {};
-      return {
-        rank: i + 1,
-        title: t.title || "",
-        heat: it.detail_text || "",
-        url: (t.url || "").replace("api.zhihu.com", "www.zhihu.com"),
-      };
-    }).filter((x) => x.title);
-    return { list, ok: true };
-  } catch (e) {
-    return { list: [], ok: false, err: String(e.message || e) };
-  }
-}
-
-// ---- 抖音热榜 ----
-async function crawlDouyin() {
-  try {
-    const j = await getJson(
-      "https://www.douyin.com/aweme/v1/web/hot/search/list/?device_platform=webapp&aid=6383",
-      { Referer: "https://www.douyin.com/" }
-    );
-    const list = (j?.data?.word_list || []).map((it) => ({
-      rank: it.position || 0,
-      title: it.word || "",
-      heat: it.hot_value ?? null,
-      url: `https://www.douyin.com/search/${encodeURIComponent(it.word || "")}`,
-    })).filter((x) => x.title);
-    return { list, ok: true };
-  } catch (e) {
-    return { list: [], ok: false, err: String(e.message || e) };
-  }
-}
-
-// ---- 海外新闻（Reddit 热门 + 快速上升） ----
-async function crawlReddit() {
-  try {
-    const [hot, rising] = await Promise.all([
-      getJson("https://www.reddit.com/r/popular/hot.json?limit=12", {
-        "User-Agent": REDDIT_UA,
-      }),
-      getJson("https://www.reddit.com/r/all/rising.json?limit=12", {
-        "User-Agent": REDDIT_UA,
-      }),
-    ]);
-    const pick = (children, type) =>
-      (children || []).map((c, i) => ({
-        rank: i + 1,
-        title: c.data?.title || "",
-        sub: c.data?.subreddit || "",
-        heat: c.data?.ups ?? c.data?.score ?? 0,
-        rising: type === "rising",
-        url: c.data?.permalink
-          ? `https://www.reddit.com${c.data.permalink}`
-          : "",
-      })).filter((x) => x.title);
-    const top = pick(hot?.data?.children, "top").slice(0, 10);
-    const up = pick(rising?.data?.children, "rising").slice(0, 10);
-    return { list: { top, rising: up }, ok: true };
-  } catch (e) {
-    return { list: { top: [], rising: [] }, ok: false, err: String(e.message || e) };
-  }
-}
-
-// ---- B站热门 ----
-async function crawlBili() {
-  try {
-    const j = await getJson(
-      "https://api.bilibili.com/x/web-interface/popular?ps=40&pn=1"
-    );
-    const list = (j?.data?.list || []).map((it, i) => ({
+// ---- 游戏：App Store 排行榜 ----
+async function appstoreList(country, feed, label) {
+  const url = `https://itunes.apple.com/${country}/rss/${feed}/limit=20/genre=6014/json`;
+  const j = await getJson(url);
+  const list = (j?.feed?.entry || []).map((e, i) => {
+    const id = e.id?.attributes?.["im:id"];
+    const amount = e["im:price"]?.attributes?.amount;
+    return {
       rank: i + 1,
-      title: it.title,
-      owner: it.owner?.name || "",
-      heat: it.stat?.view || 0,
-      url: it.bvid
-        ? `https://www.bilibili.com/video/${it.bvid}`
-        : `https://www.bilibili.com/video/av${it.aid}`,
-    }));
-    return { list, ok: true };
-  } catch (e) {
-    return { list: [], ok: false, err: String(e.message || e) };
-  }
+      name: e["im:name"]?.label || "",
+      developer: e["im:artist"]?.label || "",
+      category: e.category?.attributes?.label || "",
+      price: amount === "0.00" || amount === "0" ? "免费" : `¥${amount}`,
+      icon: e["im:image"]?.[0]?.label || "",
+      url: id ? `https://apps.apple.com/${country}/app/id${id}` : "",
+    };
+  });
+  return { [label]: list };
 }
 
-// ---- Steam 在线榜 ----
-async function crawlSteam() {
+async function crawlGame() {
+  const out = { appstore: {}, steam: [] };
+  const errors = [];
+  try {
+    const [cnFree, cnGross, usFree] = await Promise.allSettled([
+      appstoreList("cn", "topfreeapplications", "cn_free"),
+      appstoreList("cn", "topgrossingapplications", "cn_grossing"),
+      appstoreList("us", "topfreeapplications", "us_free"),
+    ]);
+    for (const r of [cnFree, cnGross, usFree]) {
+      if (r.status === "fulfilled") Object.assign(out.appstore, r.value);
+      else errors.push(r.reason?.message || "appstore error");
+    }
+  } catch (e) {
+    errors.push(String(e.message || e));
+  }
+  // Steam 在线
   try {
     const j = await getJson(
       "https://api.steampowered.com/ISteamChartsService/GetMostPlayedGames/v1/"
     );
-    const list = (j?.response?.ranks || []).slice(0, 20).map((r) => ({
+    out.steam = (j?.response?.ranks || []).slice(0, 20).map((r) => ({
       rank: r.rank,
-      title: NAME_MAP[r.appid] || `App ${r.appid}`,
-      heat: r.peak_in_game,
+      name: NAME_MAP[r.appid] || `App ${r.appid}`,
+      peak: r.peak_in_game,
       url: `https://store.steampowered.com/app/${r.appid}/`,
     }));
-    return { list, ok: true };
   } catch (e) {
-    return { list: [], ok: false, err: String(e.message || e) };
+    errors.push("steam: " + (e.message || e));
   }
+  return { list: out, ok: errors.length === 0, err: errors.join("; ") };
 }
 
-// ---- YouTube 热门 ----
-function* walk(obj) {
-  if (Array.isArray(obj)) {
-    for (const x of obj) yield* walk(x);
-  } else if (obj && typeof obj === "object") {
-    for (const [k, v] of Object.entries(obj)) {
-      if (k === "videoRenderer" && v && v.videoId) yield v;
-      else yield* walk(v);
-    }
-  }
-}
-
-async function crawlYoutube() {
+// ---- 科技：Hacker News + GitHub ----
+async function crawlTech() {
+  const out = { hackernews: [], github: [] };
+  const errors = [];
   try {
-    const resp = await fetch("https://www.youtube.com/feed/trending?gl=US&hl=en", {
-      headers: { ...UA, "Accept-Language": "en-US,en;q=0.9", Cookie: "CONSENT=YES+" },
-      signal: AbortSignal.timeout(TIMEOUT),
-    });
-    if (!resp.ok) throw new Error(`HTTP ${resp.status}`);
-    const html = await resp.text();
-    const m = html.match(/var\s+ytInitialData\s*=\s*(\{.*?\});<\/script>/s);
-    if (!m) throw new Error("no ytInitialData");
-    const data = JSON.parse(m[1]);
-    const list = [];
-    for (const v of walk(data)) {
-      list.push({
-        rank: list.length + 1,
-        title: v.title?.runs?.[0]?.text || "",
-        owner: v.ownerText?.runs?.[0]?.text || "",
-        heat: v.viewCountText?.simpleText || "",
-        url: `https://www.youtube.com/watch?v=${v.videoId}`,
-      });
-    }
-    return { list, ok: true };
+    const j = await getJson(
+      "https://hn.algolia.com/api/v1/search?tags=front_page&hitsPerPage=20"
+    );
+    out.hackernews = (j?.hits || []).map((h, i) => ({
+      rank: i + 1,
+      title: h.title || h.story_title || "",
+      points: h.points ?? 0,
+      comments: h.num_comments ?? 0,
+      url: h.url || `https://news.ycombinator.com/item?id=${h.objectID}`,
+    })).filter((x) => x.title);
   } catch (e) {
-    return { list: [], ok: false, err: String(e.message || e) };
+    errors.push("hn: " + (e.message || e));
   }
-}
-
-// ---- GitHub 热门项目 ----
-const decodeEntities = (s) =>
-  s
-    .replace(/&amp;/g, "&")
-    .replace(/&lt;/g, "<")
-    .replace(/&gt;/g, ">")
-    .replace(/&quot;/g, '"')
-    .replace(/&#39;/g, "'");
-
-async function crawlGithub() {
   try {
     const resp = await fetch("https://github.com/trending?since=daily", {
       headers: { ...UA, Accept: "text/html" },
@@ -221,22 +133,40 @@ async function crawlGithub() {
     if (!resp.ok) throw new Error(`HTTP ${resp.status}`);
     const html = await resp.text();
     const articles = html.match(/<article class="Box-row">[\s\S]*?<\/article>/g) || [];
-    const list = articles
+    out.github = articles
       .map((a) => {
         const repo = a.match(/<h2[^>]*>[\s\S]*?<a[^>]*href="\/([^"]+)"[^>]*>/)?.[1];
-        const desc = decodeEntities(
-          (a.match(/<p[ >][^>]*>([\s\S]*?)<\/p>/) || [])[1]?.replace(/<[^>]+>/g, "").trim() || ""
-        );
+        const desc = (a.match(/<p[ >][^>]*>([\s\S]*?)<\/p>/) || [])[1]
+          ?.replace(/<[^>]+>/g, "").trim() || "";
         const lang = a.match(/itemprop="programmingLanguage"[^>]*>([^<]+)</)?.[1];
         const stars = a.match(/href="\/[^"]+\/stargazers"[^>]*>[\s\S]*?<\/svg>\s*([\d,]+)/)?.[1];
         const today = a.match(/([\d,]+)\s*stars?\s+today/)?.[1];
         return {
-          repo, desc, lang: lang?.trim() || "",
-          heat: stars || null, growth: today || null,
+          repo, desc: desc.replace(/&amp;/g, "&"), lang: lang?.trim() || "",
+          stars: stars || null, today: today || null,
           url: repo ? `https://github.com/${repo}` : "",
         };
       })
       .filter((x) => x.repo);
+  } catch (e) {
+    errors.push("github: " + (e.message || e));
+  }
+  return { list: out, ok: errors.length === 0, err: errors.join("; ") };
+}
+
+// ---- 财经：东方财富快讯 ----
+async function crawlFinance() {
+  try {
+    const j = await getJson(
+      "https://np-listapi.eastmoney.com/comm/web/getFastNewsList?client=web&biz=web_724&fastColumn=102&sortEnd=&pageSize=30&req_trace=1"
+    );
+    const list = (j?.data?.fastNewsList || []).map((it, i) => ({
+      rank: i + 1,
+      title: it.title || "",
+      summary: (it.summary || "").slice(0, 120),
+      time: (it.showTime || "").slice(11, 16),
+      url: it.code ? `https://finance.eastmoney.com/a/${it.code}.html` : "",
+    })).filter((x) => x.title);
     return { list, ok: true };
   } catch (e) {
     return { list: [], ok: false, err: String(e.message || e) };
@@ -250,34 +180,22 @@ function stamp() {
 }
 
 async function run() {
-  const [zhihu, douyin, reddit, bili, steam, youtube, github] = await Promise.all([
-    crawlZhihu(),
-    crawlDouyin(),
-    crawlReddit(),
-    crawlBili(),
-    crawlSteam(),
-    crawlYoutube(),
-    crawlGithub(),
+  const [game, tech, finance] = await Promise.all([
+    crawlGame(),
+    crawlTech(),
+    crawlFinance(),
   ]);
 
   const out = {
     updatedAt: new Date().toISOString(),
     sources: {
-      zhihu: zhihu.ok ? "ok" : "error: " + zhihu.err,
-      douyin: douyin.ok ? "ok" : "error: " + douyin.err,
-      reddit: reddit.ok ? "ok" : "error: " + reddit.err,
-      bili: bili.ok ? "ok" : "error: " + bili.err,
-      steam: steam.ok ? "ok" : "error: " + steam.err,
-      youtube: youtube.ok ? "ok" : "error: " + youtube.err,
-      github: github.ok ? "ok" : "error: " + github.err,
+      game: game.ok ? "ok" : "error: " + game.err,
+      tech: tech.ok ? "ok" : "error: " + tech.err,
+      finance: finance.ok ? "ok" : "error: " + finance.err,
     },
-    zhihu: zhihu.list,
-    douyin: douyin.list,
-    overseas: reddit.list,
-    bili: bili.list,
-    steam: steam.list,
-    youtube: youtube.list,
-    github: github.list,
+    game: game.list,
+    tech: tech.list,
+    finance: finance.list,
   };
 
   await fs.mkdir(DATA, { recursive: true });
@@ -292,8 +210,9 @@ async function run() {
 const isMain = process.argv[1] && fileURLToPath(import.meta.url) === path.resolve(process.argv[1]);
 if (isMain) {
   const out = await run();
+  const a = out.game.appstore;
   console.log(
-    `[crawl] 知乎 ${out.zhihu.length} | 抖音 ${out.douyin.length} | 海外 ${out.overseas.top.length}+${out.overseas.rising.length} | B站 ${out.bili.length} | Steam ${out.steam.length} | YouTube ${out.youtube.length} | GitHub ${out.github.length}`
+    `[crawl] 游戏: AppStore ${Object.values(a).filter((x) => x.length).length}/3 榜 + Steam ${out.game.steam.length} | 科技: HN ${out.tech.hackernews.length} + GitHub ${out.tech.github.length} | 财经: 快讯 ${out.finance.length}`
   );
   if (Object.values(out.sources).some((s) => s.startsWith("error"))) {
     console.log("[crawl] 部分源失败:", JSON.stringify(out.sources, null, 2));

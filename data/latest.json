@@ -1,1033 +1,1037 @@
 {
-  "updatedAt": "2026-12-25T04:31:07.992Z",
+  "updatedAt": "2026-12-25T07:54:26.366Z",
   "sources": {
-    "zhihu": "ok",
-    "douyin": "ok",
-    "reddit": "error: fetch failed",
-    "bili": "ok",
-    "steam": "ok",
-    "youtube": "error: fetch failed",
-    "github": "ok"
+    "game": "ok",
+    "tech": "error: github: The operation was aborted.",
+    "finance": "ok"
   },
-  "zhihu": [
-    {
-      "rank": 1,
-      "title": "杭州小伙花几十元「罩住自己过冬」，用金属架子和透明塑料薄膜自制「保暖房」，保暖性如何？会有安全隐患吗？",
-      "heat": "574 万热度",
-      "url": "https://www.zhihu.com/questions/2115823133701821559"
-    },
-    {
-      "rank": 2,
-      "title": "特朗普称不会否决芯片管制法案，此前他表示该法案会引发大规模贸易战，原因有哪些？还可能有什么影响？",
-      "heat": "403 万热度",
-      "url": "https://www.zhihu.com/questions/2119701216980759875"
-    },
-    {
-      "rank": 3,
-      "title": "如何看待Deepseek拿着最少的卡却被抱着最大的期望？",
-      "heat": "278 万热度",
-      "url": "https://www.zhihu.com/questions/2119460478824996971"
-    },
-    {
-      "rank": 4,
-      "title": "机车返厂维修 14 天未解决，张雪当场开除技师，如何看待这一管理方式？",
-      "heat": "247 万热度",
-      "url": "https://www.zhihu.com/questions/2119451837795455154"
-    },
-    {
-      "rank": 5,
-      "title": "男子订婚后因是试管婴儿遭退婚，试管婴儿会对生育有影响吗？我国法律对婚前需告知的重大疾病是如何界定的？",
-      "heat": "231 万热度",
-      "url": "https://www.zhihu.com/questions/2117402614484689820"
-    },
-    {
-      "rank": 6,
-      "title": "钱塘区成立工作组进驻娃哈哈下沙基地进行协调，最终可能会怎样收场？",
-      "heat": "215 万热度",
-      "url": "https://www.zhihu.com/questions/2119539493283946746"
-    },
-    {
-      "rank": 7,
-      "title": "如今消费者还在购买5～6年前的12代、锐龙5000系CPU以及30系显卡，是因为消费级科技停滞了么？",
-      "heat": "215 万热度",
-      "url": "https://www.zhihu.com/questions/2104309111752021396"
-    },
-    {
-      "rank": 8,
-      "title": "港中深经管学院一校招生去世，疑似在实习中遭遇职场霸凌后跳楼身亡，具体是怎么回事？",
-      "heat": "214 万热度",
-      "url": "https://www.zhihu.com/questions/2119601385452868540"
-    },
-    {
-      "rank": 9,
-      "title": "为什么现在几乎很少听到斜杠青年、交叉学科、复合型人才等话题？",
-      "heat": "214 万热度",
-      "url": "https://www.zhihu.com/questions/2117318878103597724"
-    },
-    {
-      "rank": 10,
-      "title": "你有没有那种把自己「吹过的牛」实现了的经历?",
-      "heat": "214 万热度",
-      "url": "https://www.zhihu.com/questions/444901263"
-    },
-    {
-      "rank": 11,
-      "title": "男子收1300万拆迁款后被抓，羁押 541 天终判无罪，法院瞒着他到村委会宣读道歉公告，该做法合理吗？",
-      "heat": "214 万热度",
-      "url": "https://www.zhihu.com/questions/2117651947624850518"
-    },
-    {
-      "rank": 12,
-      "title": "Claude 被曝对中文降智且官方暗改代码被抓现行，用户该怎么规避这类使用限制？",
-      "heat": "214 万热度",
-      "url": "https://www.zhihu.com/questions/2119102129004664519"
-    },
-    {
-      "rank": 13,
-      "title": "如何评价韩国几十所大学学生联名集会游行抗议韩国总统李在明对韩国大法院院长曹喜大的弹劾和停职处理？",
-      "heat": "214 万热度",
-      "url": "https://www.zhihu.com/questions/2119349876609774913"
-    },
-    {
-      "rank": 14,
-      "title": "为什么现在年轻人越来越反感公司团建？难道真的是大家不合群了吗？",
-      "heat": "214 万热度",
-      "url": "https://www.zhihu.com/questions/2077726829763475122"
-    },
-    {
-      "rank": 15,
-      "title": "为什么超级有钱人的衣服，看起来都不贵？",
-      "heat": "213 万热度",
-      "url": "https://www.zhihu.com/questions/597073163"
-    },
-    {
-      "rank": 16,
-      "title": "如何看待河北承德网友匿名举报后个人信息被泄露至被举报单位？",
-      "heat": "212 万热度",
-      "url": "https://www.zhihu.com/questions/2119444355740128850"
-    },
-    {
-      "rank": 17,
-      "title": "90 岁华尔街大鳄伊坎身家从 261 亿美元缩至不足 10 亿，其激进做空投资逻辑存在哪些问题？",
-      "heat": "212 万热度",
-      "url": "https://www.zhihu.com/questions/2118387975616778813"
-    },
-    {
-      "rank": 18,
-      "title": "为什么中国电影再也不会出现像张艺谋、陈凯歌那样能够在一定时期作为行业标杆的好导演了？",
-      "heat": "210 万热度",
-      "url": "https://www.zhihu.com/questions/1964228992249856126"
-    },
-    {
-      "rank": 19,
-      "title": "黄仁勋透露英伟达在制定接班人体系，曾称不需要接班人计划，为何发生了转变？这套体系会带来哪些影响？",
-      "heat": "208 万热度",
-      "url": "https://www.zhihu.com/questions/2119003438478640479"
-    },
-    {
-      "rank": 20,
-      "title": "如何评价新华社文章《让尊界事件成为中国汽车向上的一个“支点”》?",
-      "heat": "208 万热度",
-      "url": "https://www.zhihu.com/questions/2117583702360318682"
-    },
-    {
-      "rank": 21,
-      "title": "发改委明确虚拟货币「挖矿」活动释义并征求意见，会对相关产业链产生哪些影响？",
-      "heat": "207 万热度",
-      "url": "https://www.zhihu.com/questions/2119094082106680312"
-    },
-    {
-      "rank": 22,
-      "title": "天津一幼儿园被曝老师拿针扎小朋友虐待儿童，警方已立案，涉事者将承担哪些责任？为何此类事件屡禁不止？",
-      "heat": "165 万热度",
-      "url": "https://www.zhihu.com/questions/2119516648440980165"
-    },
-    {
-      "rank": 23,
-      "title": "哈利·波特和赫敏为何没有发展成恋人关系？",
-      "heat": "144 万热度",
-      "url": "https://www.zhihu.com/questions/2018300981130044310"
-    },
-    {
-      "rank": 24,
-      "title": "日本足协正考虑退出亚足联并探索加入其他区域足球组织，该操作可行性有多大？",
-      "heat": "139 万热度",
-      "url": "https://www.zhihu.com/questions/2119467833084137760"
-    },
-    {
-      "rank": 25,
-      "title": "比亚迪第三代秦 PLUS EV 上市 9.69 万元起，9 万级纯电家轿的价值标准是不是又被提高了？",
-      "heat": "124 万热度",
-      "url": "https://www.zhihu.com/questions/2119446991298106891"
-    },
-    {
-      "rank": 26,
-      "title": "如何看待论文第六作者韩辰洋连发三条推文质疑高悦团队的项目？",
-      "heat": "123 万热度",
-      "url": "https://www.zhihu.com/questions/2118988947980408472"
-    },
-    {
-      "rank": 27,
-      "title": "三国时期被认为是菜鸡互啄，是因为曹操的缘故吗？",
-      "heat": "120 万热度",
-      "url": "https://www.zhihu.com/questions/2090054077883343325"
-    },
-    {
-      "rank": 28,
-      "title": "不吃蛋白质真的无法合成肌肉吗？吃了米饭馒头不是一样有力气吗？",
-      "heat": "116 万热度",
-      "url": "https://www.zhihu.com/questions/2073728081160835821"
-    },
-    {
-      "rank": 29,
-      "title": "粤港澳大湾区低至十几元的跨城大巴走红，这种低价模式能长期运行吗？",
-      "heat": "112 万热度",
-      "url": "https://www.zhihu.com/questions/2115904471213536513"
-    },
-    {
-      "rank": 30,
-      "title": "如何评价一人之下第790话？",
-      "heat": "106 万热度",
-      "url": "https://www.zhihu.com/questions/2119589077922078930"
-    }
-  ],
-  "douyin": [
-    {
-      "rank": 1,
-      "title": "人民日报：“经济寒冬论”是流感病毒",
-      "heat": 11869368,
-      "url": "https://www.douyin.com/search/%E4%BA%BA%E6%B0%91%E6%97%A5%E6%8A%A5%EF%BC%9A%E2%80%9C%E7%BB%8F%E6%B5%8E%E5%AF%92%E5%86%AC%E8%AE%BA%E2%80%9D%E6%98%AF%E6%B5%81%E6%84%9F%E7%97%85%E6%AF%92"
-    },
-    {
-      "rank": 2,
-      "title": "燕云十六声二周年开启",
-      "heat": 11632206,
-      "url": "https://www.douyin.com/search/%E7%87%95%E4%BA%91%E5%8D%81%E5%85%AD%E5%A3%B0%E4%BA%8C%E5%91%A8%E5%B9%B4%E5%BC%80%E5%90%AF"
-    },
-    {
-      "rank": 3,
-      "title": "全国城市更新项目近4.8万个",
-      "heat": 11466033,
-      "url": "https://www.douyin.com/search/%E5%85%A8%E5%9B%BD%E5%9F%8E%E5%B8%82%E6%9B%B4%E6%96%B0%E9%A1%B9%E7%9B%AE%E8%BF%914.8%E4%B8%87%E4%B8%AA"
-    },
-    {
-      "rank": 4,
-      "title": "北民大四学生回应高速救火",
-      "heat": 11136360,
-      "url": "https://www.douyin.com/search/%E5%8C%97%E6%B0%91%E5%A4%A7%E5%9B%9B%E5%AD%A6%E7%94%9F%E5%9B%9E%E5%BA%94%E9%AB%98%E9%80%9F%E6%95%91%E7%81%AB"
-    },
-    {
-      "rank": 5,
-      "title": "浙BA苍南81:77再胜宁波晋级",
-      "heat": 10546741,
-      "url": "https://www.douyin.com/search/%E6%B5%99BA%E8%8B%8D%E5%8D%9781%3A77%E5%86%8D%E8%83%9C%E5%AE%81%E6%B3%A2%E6%99%8B%E7%BA%A7"
-    },
-    {
-      "rank": 6,
-      "title": "小奶酪甜品节爽吃测评",
-      "heat": 10535146,
-      "url": "https://www.douyin.com/search/%E5%B0%8F%E5%A5%B6%E9%85%AA%E7%94%9C%E5%93%81%E8%8A%82%E7%88%BD%E5%90%83%E6%B5%8B%E8%AF%84"
-    },
-    {
-      "rank": 7,
-      "title": "让AI给你写一封信",
-      "heat": 9367222,
-      "url": "https://www.douyin.com/search/%E8%AE%A9AI%E7%BB%99%E4%BD%A0%E5%86%99%E4%B8%80%E5%B0%81%E4%BF%A1"
-    },
-    {
-      "rank": 8,
-      "title": "我再也不愿见你在27年疲惫",
-      "heat": 9272882,
-      "url": "https://www.douyin.com/search/%E6%88%91%E5%86%8D%E4%B9%9F%E4%B8%8D%E6%84%BF%E8%A7%81%E4%BD%A0%E5%9C%A827%E5%B9%B4%E7%96%B2%E6%83%AB"
-    },
-    {
-      "rank": 9,
-      "title": "我的年度大小事",
-      "heat": 9265848,
-      "url": "https://www.douyin.com/search/%E6%88%91%E7%9A%84%E5%B9%B4%E5%BA%A6%E5%A4%A7%E5%B0%8F%E4%BA%8B"
-    },
-    {
-      "rank": 10,
-      "title": "鸣潮二创已经卷到做电影了",
-      "heat": 9157036,
-      "url": "https://www.douyin.com/search/%E9%B8%A3%E6%BD%AE%E4%BA%8C%E5%88%9B%E5%B7%B2%E7%BB%8F%E5%8D%B7%E5%88%B0%E5%81%9A%E7%94%B5%E5%BD%B1%E4%BA%86"
-    },
-    {
-      "rank": 11,
-      "title": "一颗赤子心去看更大的世界",
-      "heat": 9098136,
-      "url": "https://www.douyin.com/search/%E4%B8%80%E9%A2%97%E8%B5%A4%E5%AD%90%E5%BF%83%E5%8E%BB%E7%9C%8B%E6%9B%B4%E5%A4%A7%E7%9A%84%E4%B8%96%E7%95%8C"
-    },
-    {
-      "rank": 12,
-      "title": "虞书欣用天赋告别云初",
-      "heat": 8998739,
-      "url": "https://www.douyin.com/search/%E8%99%9E%E4%B9%A6%E6%AC%A3%E7%94%A8%E5%A4%A9%E8%B5%8B%E5%91%8A%E5%88%AB%E4%BA%91%E5%88%9D"
-    },
-    {
-      "rank": 13,
-      "title": "杰伦布朗签约安踏达成多年合作",
-      "heat": 8974537,
-      "url": "https://www.douyin.com/search/%E6%9D%B0%E4%BC%A6%E5%B8%83%E6%9C%97%E7%AD%BE%E7%BA%A6%E5%AE%89%E8%B8%8F%E8%BE%BE%E6%88%90%E5%A4%9A%E5%B9%B4%E5%90%88%E4%BD%9C"
-    },
-    {
-      "rank": 14,
-      "title": "孙悦喊你交年度答卷",
-      "heat": 8877512,
-      "url": "https://www.douyin.com/search/%E5%AD%99%E6%82%A6%E5%96%8A%E4%BD%A0%E4%BA%A4%E5%B9%B4%E5%BA%A6%E7%AD%94%E5%8D%B7"
-    },
-    {
-      "rank": 15,
-      "title": "我的年度美味结算画面",
-      "heat": 8804245,
-      "url": "https://www.douyin.com/search/%E6%88%91%E7%9A%84%E5%B9%B4%E5%BA%A6%E7%BE%8E%E5%91%B3%E7%BB%93%E7%AE%97%E7%94%BB%E9%9D%A2"
-    },
-    {
-      "rank": 16,
-      "title": "你一定觉得我坏",
-      "heat": 8698637,
-      "url": "https://www.douyin.com/search/%E4%BD%A0%E4%B8%80%E5%AE%9A%E8%A7%89%E5%BE%97%E6%88%91%E5%9D%8F"
-    },
-    {
-      "rank": 17,
-      "title": "德罗赞将暂时离开掘金",
-      "heat": 8645884,
-      "url": "https://www.douyin.com/search/%E5%BE%B7%E7%BD%97%E8%B5%9E%E5%B0%86%E6%9A%82%E6%97%B6%E7%A6%BB%E5%BC%80%E6%8E%98%E9%87%91"
-    },
-    {
-      "rank": 18,
-      "title": "抖梗也有自己的年终总结",
-      "heat": 8473010,
-      "url": "https://www.douyin.com/search/%E6%8A%96%E6%A2%97%E4%B9%9F%E6%9C%89%E8%87%AA%E5%B7%B1%E7%9A%84%E5%B9%B4%E7%BB%88%E6%80%BB%E7%BB%93"
-    },
-    {
-      "rank": 19,
-      "title": "吕德华又来帮天蚕土豆王者冲分",
-      "heat": 8297584,
-      "url": "https://www.douyin.com/search/%E5%90%95%E5%BE%B7%E5%8D%8E%E5%8F%88%E6%9D%A5%E5%B8%AE%E5%A4%A9%E8%9A%95%E5%9C%9F%E8%B1%86%E7%8E%8B%E8%80%85%E5%86%B2%E5%88%86"
-    },
-    {
-      "rank": 20,
-      "title": "大主宰年番3开播",
-      "heat": 8296632,
-      "url": "https://www.douyin.com/search/%E5%A4%A7%E4%B8%BB%E5%AE%B0%E5%B9%B4%E7%95%AA3%E5%BC%80%E6%92%AD"
-    },
-    {
-      "rank": 21,
-      "title": "陈奕恒kisskiss",
-      "heat": 8265501,
-      "url": "https://www.douyin.com/search/%E9%99%88%E5%A5%95%E6%81%92kisskiss"
-    },
-    {
-      "rank": 22,
-      "title": "紫色大丽花多角关系太刺激",
-      "heat": 8250628,
-      "url": "https://www.douyin.com/search/%E7%B4%AB%E8%89%B2%E5%A4%A7%E4%B8%BD%E8%8A%B1%E5%A4%9A%E8%A7%92%E5%85%B3%E7%B3%BB%E5%A4%AA%E5%88%BA%E6%BF%80"
-    },
-    {
-      "rank": 23,
-      "title": "再见了离去的2026",
-      "heat": 8183673,
-      "url": "https://www.douyin.com/search/%E5%86%8D%E8%A7%81%E4%BA%86%E7%A6%BB%E5%8E%BB%E7%9A%842026"
-    },
-    {
-      "rank": 24,
-      "title": "复刻李宇春辛芷蕾乒乓社交",
-      "heat": 8172661,
-      "url": "https://www.douyin.com/search/%E5%A4%8D%E5%88%BB%E6%9D%8E%E5%AE%87%E6%98%A5%E8%BE%9B%E8%8A%B7%E8%95%BE%E4%B9%92%E4%B9%93%E7%A4%BE%E4%BA%A4"
-    },
-    {
-      "rank": 25,
-      "title": "全网都在找豆包做年度总结",
-      "heat": 7851308,
-      "url": "https://www.douyin.com/search/%E5%85%A8%E7%BD%91%E9%83%BD%E5%9C%A8%E6%89%BE%E8%B1%86%E5%8C%85%E5%81%9A%E5%B9%B4%E5%BA%A6%E6%80%BB%E7%BB%93"
-    },
-    {
-      "rank": 26,
-      "title": "所有人听到易立竞来了的反应",
-      "heat": 7842725,
-      "url": "https://www.douyin.com/search/%E6%89%80%E6%9C%89%E4%BA%BA%E5%90%AC%E5%88%B0%E6%98%93%E7%AB%8B%E7%AB%9E%E6%9D%A5%E4%BA%86%E7%9A%84%E5%8F%8D%E5%BA%94"
-    },
-    {
-      "rank": 27,
-      "title": "美顺与长生千禧年婚礼",
-      "heat": 7804367,
-      "url": "https://www.douyin.com/search/%E7%BE%8E%E9%A1%BA%E4%B8%8E%E9%95%BF%E7%94%9F%E5%8D%83%E7%A6%A7%E5%B9%B4%E5%A9%9A%E7%A4%BC"
-    },
-    {
-      "rank": 28,
-      "title": "谁家的小狗在拦路",
-      "heat": 7792492,
-      "url": "https://www.douyin.com/search/%E8%B0%81%E5%AE%B6%E7%9A%84%E5%B0%8F%E7%8B%97%E5%9C%A8%E6%8B%A6%E8%B7%AF"
-    },
-    {
-      "rank": 29,
-      "title": "临时停火前夕俄乌多线激战",
-      "heat": 7750151,
-      "url": "https://www.douyin.com/search/%E4%B8%B4%E6%97%B6%E5%81%9C%E7%81%AB%E5%89%8D%E5%A4%95%E4%BF%84%E4%B9%8C%E5%A4%9A%E7%BA%BF%E6%BF%80%E6%88%98"
-    },
-    {
-      "rank": 30,
-      "title": "AI短剧和公益的适配度",
-      "heat": 7748751,
-      "url": "https://www.douyin.com/search/AI%E7%9F%AD%E5%89%A7%E5%92%8C%E5%85%AC%E7%9B%8A%E7%9A%84%E9%80%82%E9%85%8D%E5%BA%A6"
-    },
-    {
-      "rank": 31,
-      "title": "让你模仿emoji没让你超越它",
-      "heat": 7739652,
-      "url": "https://www.douyin.com/search/%E8%AE%A9%E4%BD%A0%E6%A8%A1%E4%BB%BFemoji%E6%B2%A1%E8%AE%A9%E4%BD%A0%E8%B6%85%E8%B6%8A%E5%AE%83"
-    },
-    {
-      "rank": 32,
-      "title": "王嘉尔给老板们交工作日报了",
-      "heat": 7738116,
-      "url": "https://www.douyin.com/search/%E7%8E%8B%E5%98%89%E5%B0%94%E7%BB%99%E8%80%81%E6%9D%BF%E4%BB%AC%E4%BA%A4%E5%B7%A5%E4%BD%9C%E6%97%A5%E6%8A%A5%E4%BA%86"
-    },
-    {
-      "rank": 33,
-      "title": "咖啡拉花特效挑战",
-      "heat": 7726666,
-      "url": "https://www.douyin.com/search/%E5%92%96%E5%95%A1%E6%8B%89%E8%8A%B1%E7%89%B9%E6%95%88%E6%8C%91%E6%88%98"
-    },
-    {
-      "rank": 34,
-      "title": "买束花送给自己",
-      "heat": 7724490,
-      "url": "https://www.douyin.com/search/%E4%B9%B0%E6%9D%9F%E8%8A%B1%E9%80%81%E7%BB%99%E8%87%AA%E5%B7%B1"
-    },
-    {
-      "rank": 35,
-      "title": "天塌下来有我的穿搭顶着",
-      "heat": 7717287,
-      "url": "https://www.douyin.com/search/%E5%A4%A9%E5%A1%8C%E4%B8%8B%E6%9D%A5%E6%9C%89%E6%88%91%E7%9A%84%E7%A9%BF%E6%90%AD%E9%A1%B6%E7%9D%80"
-    },
-    {
-      "rank": 36,
-      "title": "刘浩存新剧为黄轩撑腰",
-      "heat": 7716674,
-      "url": "https://www.douyin.com/search/%E5%88%98%E6%B5%A9%E5%AD%98%E6%96%B0%E5%89%A7%E4%B8%BA%E9%BB%84%E8%BD%A9%E6%92%91%E8%85%B0"
-    },
-    {
-      "rank": 37,
-      "title": "Meta首席AI官回顾Muse如何诞生",
-      "heat": 7714130,
-      "url": "https://www.douyin.com/search/Meta%E9%A6%96%E5%B8%ADAI%E5%AE%98%E5%9B%9E%E9%A1%BEMuse%E5%A6%82%E4%BD%95%E8%AF%9E%E7%94%9F"
-    },
-    {
-      "rank": 38,
-      "title": "村驴白菜酥锅交作业了",
-      "heat": 7714038,
-      "url": "https://www.douyin.com/search/%E6%9D%91%E9%A9%B4%E7%99%BD%E8%8F%9C%E9%85%A5%E9%94%85%E4%BA%A4%E4%BD%9C%E4%B8%9A%E4%BA%86"
-    },
-    {
-      "rank": 39,
-      "title": "洛洛历险记导演在抖音有问必答",
-      "heat": 7708895,
-      "url": "https://www.douyin.com/search/%E6%B4%9B%E6%B4%9B%E5%8E%86%E9%99%A9%E8%AE%B0%E5%AF%BC%E6%BC%94%E5%9C%A8%E6%8A%96%E9%9F%B3%E6%9C%89%E9%97%AE%E5%BF%85%E7%AD%94"
-    },
-    {
-      "rank": 40,
-      "title": "中华郡浪浪西游后劲太大",
-      "heat": 7708690,
-      "url": "https://www.douyin.com/search/%E4%B8%AD%E5%8D%8E%E9%83%A1%E6%B5%AA%E6%B5%AA%E8%A5%BF%E6%B8%B8%E5%90%8E%E5%8A%B2%E5%A4%AA%E5%A4%A7"
-    },
-    {
-      "rank": 41,
-      "title": "雪中动画老黄辞别徐凤年",
-      "heat": 7707382,
-      "url": "https://www.douyin.com/search/%E9%9B%AA%E4%B8%AD%E5%8A%A8%E7%94%BB%E8%80%81%E9%BB%84%E8%BE%9E%E5%88%AB%E5%BE%90%E5%87%A4%E5%B9%B4"
-    },
-    {
-      "rank": 42,
-      "title": "爱上古灵精怪的我",
-      "heat": 7700130,
-      "url": "https://www.douyin.com/search/%E7%88%B1%E4%B8%8A%E5%8F%A4%E7%81%B5%E7%B2%BE%E6%80%AA%E7%9A%84%E6%88%91"
-    },
-    {
-      "rank": 43,
-      "title": "明日乐园末世无限流好爽",
-      "heat": 7699705,
-      "url": "https://www.douyin.com/search/%E6%98%8E%E6%97%A5%E4%B9%90%E5%9B%AD%E6%9C%AB%E4%B8%96%E6%97%A0%E9%99%90%E6%B5%81%E5%A5%BD%E7%88%BD"
-    },
-    {
-      "rank": 44,
-      "title": "一年一度笑声大会爆笑开播",
-      "heat": 7699644,
-      "url": "https://www.douyin.com/search/%E4%B8%80%E5%B9%B4%E4%B8%80%E5%BA%A6%E7%AC%91%E5%A3%B0%E5%A4%A7%E4%BC%9A%E7%88%86%E7%AC%91%E5%BC%80%E6%92%AD"
-    },
-    {
-      "rank": 45,
-      "title": "闭着眼睛都能打的键盘挑战",
-      "heat": 7686659,
-      "url": "https://www.douyin.com/search/%E9%97%AD%E7%9D%80%E7%9C%BC%E7%9D%9B%E9%83%BD%E8%83%BD%E6%89%93%E7%9A%84%E9%94%AE%E7%9B%98%E6%8C%91%E6%88%98"
-    },
-    {
-      "rank": 46,
-      "title": "冬天的牛羊肉火锅馋很久了",
-      "heat": 7682848,
-      "url": "https://www.douyin.com/search/%E5%86%AC%E5%A4%A9%E7%9A%84%E7%89%9B%E7%BE%8A%E8%82%89%E7%81%AB%E9%94%85%E9%A6%8B%E5%BE%88%E4%B9%85%E4%BA%86"
-    },
-    {
-      "rank": 47,
-      "title": "新聊斋师徒默契直线升温",
-      "heat": 7682782,
-      "url": "https://www.douyin.com/search/%E6%96%B0%E8%81%8A%E6%96%8B%E5%B8%88%E5%BE%92%E9%BB%98%E5%A5%91%E7%9B%B4%E7%BA%BF%E5%8D%87%E6%B8%A9"
-    }
-  ],
-  "overseas": {
-    "top": [],
-    "rising": []
+  "game": {
+    "appstore": {
+      "cn_free": [
+        {
+          "rank": 1,
+          "name": "异人之下",
+          "developer": "Shenzhen Tencent Tianyou Technology Ltd",
+          "category": "游戏",
+          "price": "免费",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/b6/ca/66/b6ca6680-a2ae-5524-37ad-b0e8fb1053ff/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/53x53bb.png",
+          "url": "https://apps.apple.com/cn/app/id6754126913"
+        },
+        {
+          "rank": 2,
+          "name": "三国志：王道天下",
+          "developer": "Shanghai Hode Information Technology Co.,Ltd.",
+          "category": "游戏",
+          "price": "免费",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/7a/20/11/7a201198-2494-1190-e448-c141da8cd741/AppIcon-0-0-1x_U007emarketing-0-11-0-85-220.png/53x53bb.png",
+          "url": "https://apps.apple.com/cn/app/id6758007435"
+        },
+        {
+          "rank": 3,
+          "name": "房东模拟器",
+          "developer": "Shimmer Games Co., Ltd.",
+          "category": "游戏",
+          "price": "免费",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/d8/50/1a/d8501a03-65c5-56a1-b941-35f39af97cce/AppIcon-1x_U007emarketing-0-8-0-85-220-0.png/53x53bb.png",
+          "url": "https://apps.apple.com/cn/app/id6443746197"
+        },
+        {
+          "rank": 4,
+          "name": "王者荣耀",
+          "developer": "Shenzhen Tencent Tianyou Technology Ltd",
+          "category": "游戏",
+          "price": "免费",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/a5/d8/d4/a5d8d4ce-fc8d-bb69-4e8c-e5d9567d4591/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/53x53bb.png",
+          "url": "https://apps.apple.com/cn/app/id989673964"
+        },
+        {
+          "rank": 5,
+          "name": "和平精英",
+          "developer": "Shenzhen Tencent Tianyou Technology Ltd",
+          "category": "游戏",
+          "price": "免费",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/22/aa/3d/22aa3d2e-ff69-b285-3eeb-570018bc6ea4/AppIcon-1x_U007emarketing-0-10-0-85-220-0.png/53x53bb.png",
+          "url": "https://apps.apple.com/cn/app/id1321803705"
+        },
+        {
+          "rank": 6,
+          "name": "燕云十六声",
+          "developer": "网易移动游戏",
+          "category": "游戏",
+          "price": "免费",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/5f/26/c6/5f26c6bc-1ebf-9558-78cd-c63cf2b4d0d3/AppIcon-0-0-1x_U007emarketing-0-11-0-85-220.png/53x53bb.png",
+          "url": "https://apps.apple.com/cn/app/id6475668638"
+        },
+        {
+          "rank": 7,
+          "name": "开心消消乐",
+          "developer": "乐元素",
+          "category": "游戏",
+          "price": "免费",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/c0/c2/cb/c0c2cba6-8993-72d3-c76c-806b131e9cee/AppIcon-0-0-1x_U007epad-0-1-0-85-220.png/53x53bb.png",
+          "url": "https://apps.apple.com/cn/app/id791532221"
+        },
+        {
+          "rank": 8,
+          "name": "三角洲行动",
+          "developer": "Shenzhen Tencent Tianyou Technology Ltd",
+          "category": "游戏",
+          "price": "免费",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/62/1d/af/621dafcb-fc87-4c2a-0f78-e2a89843e08d/AppIcon-1x_U007emarketing-0-8-0-85-220-0.png/53x53bb.png",
+          "url": "https://apps.apple.com/cn/app/id1642894547"
+        },
+        {
+          "rank": 9,
+          "name": "蛋仔派对",
+          "developer": "网易移动游戏",
+          "category": "游戏",
+          "price": "免费",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/a4/3d/76/a43d7646-d82b-d5b5-da6e-817a27da0ffb/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/53x53bb.png",
+          "url": "https://apps.apple.com/cn/app/id1544884479"
+        },
+        {
+          "rank": 10,
+          "name": "无畏契约：源能行动",
+          "developer": "Shenzhen Tencent Tianyou Technology Ltd",
+          "category": "游戏",
+          "price": "免费",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/62/6f/40/626f4024-cd25-60b4-4bb2-490d02aea07b/AppIcon-1x_U007emarketing-0-8-0-85-220-0.png/53x53bb.png",
+          "url": "https://apps.apple.com/cn/app/id6535673811"
+        },
+        {
+          "rank": 11,
+          "name": "超级整理师 - 找一找隐藏的物品",
+          "developer": "AkerSun Technology Co.,Ltd.",
+          "category": "游戏",
+          "price": "免费",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/b5/66/e0/b566e00e-51fb-b9cb-6543-0243212d6c2f/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/53x53bb.png",
+          "url": "https://apps.apple.com/cn/app/id6824357074"
+        },
+        {
+          "rank": 12,
+          "name": "金铲铲之战",
+          "developer": "Shenzhen Tencent Tianyou Technology Ltd",
+          "category": "游戏",
+          "price": "免费",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/0f/ad/db/0faddb2e-ef4b-6998-4c43-7ddf2c0db755/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/53x53bb.png",
+          "url": "https://apps.apple.com/cn/app/id1478101301"
+        },
+        {
+          "rank": 13,
+          "name": "腾讯欢乐斗地主",
+          "developer": "Shenzhen Tencent Tianyou Technology Ltd",
+          "category": "游戏",
+          "price": "免费",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/8e/46/6f/8e466f37-4120-88af-7c0c-132f30ee8a96/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/53x53bb.png",
+          "url": "https://apps.apple.com/cn/app/id446324234"
+        },
+        {
+          "rank": 14,
+          "name": "地铁跑酷 - 冬日奇缘",
+          "developer": "iDreamSky Technology Limited",
+          "category": "游戏",
+          "price": "免费",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/56/80/bf/5680bff4-b7b4-f908-e8ad-b64584f848ed/AppIcon-1x_U007emarketing-0-8-0-85-220-0.png/53x53bb.png",
+          "url": "https://apps.apple.com/cn/app/id995122577"
+        },
+        {
+          "rank": 15,
+          "name": "Dream Road: Online",
+          "developer": "Bellum Games LLC",
+          "category": "游戏",
+          "price": "免费",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/0c/21/22/0c2122a8-c275-01a0-3d9d-ad6131895d60/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/53x53bb.png",
+          "url": "https://apps.apple.com/cn/app/id6741928115"
+        },
+        {
+          "rank": 16,
+          "name": "QQ飞车",
+          "developer": "Shenzhen Tencent Tianyou Technology Ltd",
+          "category": "游戏",
+          "price": "免费",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/a9/80/71/a9807128-2f0e-d542-d1e7-0d328295f8e9/AppIcon-1x_U007emarketing-0-8-0-85-220-0.png/53x53bb.png",
+          "url": "https://apps.apple.com/cn/app/id1235504705"
+        },
+        {
+          "rank": 17,
+          "name": "奇迹：新纪元",
+          "developer": "Guangzhou Zhongxu Shuke Information Technology Co., Ltd",
+          "category": "游戏",
+          "price": "免费",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/e8/3b/7e/e83b7e18-b642-709d-3342-de43fe24d841/AppIcon-0-0-1x_U007epad-0-1-85-220.png/53x53bb.png",
+          "url": "https://apps.apple.com/cn/app/id6785404803"
+        },
+        {
+          "rank": 18,
+          "name": "Curfew: 多人联机恐怖游戏",
+          "developer": "Shreyan Narula",
+          "category": "游戏",
+          "price": "免费",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/f2/ef/19/f2ef1975-7440-03be-49de-367089d98554/AppIcon-0-0-1x_U007epad-0-1-85-220.png/53x53bb.png",
+          "url": "https://apps.apple.com/cn/app/id6827351694"
+        },
+        {
+          "rank": 19,
+          "name": "火影忍者",
+          "developer": "Shenzhen Tencent Tianyou Technology Ltd",
+          "category": "游戏",
+          "price": "免费",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/f2/da/84/f2da845c-6a58-a983-28fa-4b3501f58380/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/53x53bb.png",
+          "url": "https://apps.apple.com/cn/app/id955396648"
+        },
+        {
+          "rank": 20,
+          "name": "我的世界：移动版",
+          "developer": "网易移动游戏(MC)",
+          "category": "游戏",
+          "price": "免费",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/ec/c1/c6/ecc1c6e1-da06-172b-593f-3fffb9f3efcb/AppIcon-0-0-1x_U007emarketing-0-11-0-85-220.png/53x53bb.png",
+          "url": "https://apps.apple.com/cn/app/id1243986797"
+        }
+      ],
+      "cn_grossing": [
+        {
+          "rank": 1,
+          "name": "王者荣耀",
+          "developer": "Shenzhen Tencent Tianyou Technology Ltd",
+          "category": "游戏",
+          "price": "免费",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/a5/d8/d4/a5d8d4ce-fc8d-bb69-4e8c-e5d9567d4591/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/53x53bb.png",
+          "url": "https://apps.apple.com/cn/app/id989673964"
+        },
+        {
+          "rank": 2,
+          "name": "无尽冬日",
+          "developer": "Shanghai Qingdi Technology Company Limited",
+          "category": "游戏",
+          "price": "免费",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/c8/ca/37/c8ca378e-b14b-c94b-c923-c1209a47168c/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/53x53bb.png",
+          "url": "https://apps.apple.com/cn/app/id6478492012"
+        },
+        {
+          "rank": 3,
+          "name": "三国志：王道天下",
+          "developer": "Shanghai Hode Information Technology Co.,Ltd.",
+          "category": "游戏",
+          "price": "免费",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/7a/20/11/7a201198-2494-1190-e448-c141da8cd741/AppIcon-0-0-1x_U007emarketing-0-11-0-85-220.png/53x53bb.png",
+          "url": "https://apps.apple.com/cn/app/id6758007435"
+        },
+        {
+          "rank": 4,
+          "name": "和平精英",
+          "developer": "Shenzhen Tencent Tianyou Technology Ltd",
+          "category": "游戏",
+          "price": "免费",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/22/aa/3d/22aa3d2e-ff69-b285-3eeb-570018bc6ea4/AppIcon-1x_U007emarketing-0-10-0-85-220-0.png/53x53bb.png",
+          "url": "https://apps.apple.com/cn/app/id1321803705"
+        },
+        {
+          "rank": 5,
+          "name": "三角洲行动",
+          "developer": "Shenzhen Tencent Tianyou Technology Ltd",
+          "category": "游戏",
+          "price": "免费",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/62/1d/af/621dafcb-fc87-4c2a-0f78-e2a89843e08d/AppIcon-1x_U007emarketing-0-8-0-85-220-0.png/53x53bb.png",
+          "url": "https://apps.apple.com/cn/app/id1642894547"
+        },
+        {
+          "rank": 6,
+          "name": "无畏契约：源能行动",
+          "developer": "Shenzhen Tencent Tianyou Technology Ltd",
+          "category": "游戏",
+          "price": "免费",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/62/6f/40/626f4024-cd25-60b4-4bb2-490d02aea07b/AppIcon-1x_U007emarketing-0-8-0-85-220-0.png/53x53bb.png",
+          "url": "https://apps.apple.com/cn/app/id6535673811"
+        },
+        {
+          "rank": 7,
+          "name": "开心消消乐",
+          "developer": "乐元素",
+          "category": "游戏",
+          "price": "免费",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/c0/c2/cb/c0c2cba6-8993-72d3-c76c-806b131e9cee/AppIcon-0-0-1x_U007epad-0-1-0-85-220.png/53x53bb.png",
+          "url": "https://apps.apple.com/cn/app/id791532221"
+        },
+        {
+          "rank": 8,
+          "name": "原神",
+          "developer": "miHoYo Games",
+          "category": "游戏",
+          "price": "免费",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/50/7c/9b/507c9b46-ac86-b078-ac1c-13f6ed66f01a/AppIcon-0-0-1x_U007epad-0-1-85-220.png/53x53bb.png",
+          "url": "https://apps.apple.com/cn/app/id1467190251"
+        },
+        {
+          "rank": 9,
+          "name": "梦幻西游",
+          "developer": "网易移动游戏",
+          "category": "游戏",
+          "price": "免费",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/17/29/8c/17298c96-8e9b-0151-bf9e-216efd0082bc/AppIcon-0-0-1x_U007emarketing-0-10-0-85-220.png/53x53bb.png",
+          "url": "https://apps.apple.com/cn/app/id940547441"
+        },
+        {
+          "rank": 10,
+          "name": "火影忍者",
+          "developer": "Shenzhen Tencent Tianyou Technology Ltd",
+          "category": "游戏",
+          "price": "免费",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/f2/da/84/f2da845c-6a58-a983-28fa-4b3501f58380/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/53x53bb.png",
+          "url": "https://apps.apple.com/cn/app/id955396648"
+        },
+        {
+          "rank": 11,
+          "name": "率土之滨",
+          "developer": "网易移动游戏",
+          "category": "游戏",
+          "price": "免费",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/37/13/1e/37131edc-d3e3-4a7e-373c-611b139c0c62/AppIcon-0-0-1x_U007emarketing-0-11-0-85-220.png/53x53bb.png",
+          "url": "https://apps.apple.com/cn/app/id909211092"
+        },
+        {
+          "rank": 12,
+          "name": "向僵尸开炮-尸潮来袭",
+          "developer": "Hainan Shengchang Network Technology Co., Ltd.",
+          "category": "游戏",
+          "price": "免费",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/67/7c/a9/677ca9e9-bab5-5931-5c61-1262e918e33a/AppIcon-1x_U007epad-0-11-0-85-220-0.png/53x53bb.png",
+          "url": "https://apps.apple.com/cn/app/id6474293468"
+        },
+        {
+          "rank": 13,
+          "name": "异人之下",
+          "developer": "Shenzhen Tencent Tianyou Technology Ltd",
+          "category": "游戏",
+          "price": "免费",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/b6/ca/66/b6ca6680-a2ae-5524-37ad-b0e8fb1053ff/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/53x53bb.png",
+          "url": "https://apps.apple.com/cn/app/id6754126913"
+        },
+        {
+          "rank": 14,
+          "name": "捕鱼大作战-街机打鱼游戏王者",
+          "developer": "Tuyoo Online HK Limited",
+          "category": "游戏",
+          "price": "免费",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/06/af/06/06af0605-bba9-f1a5-3e6d-88919fbf6d5d/AppIcon-1x_U007emarketing-0-8-0-85-220-0.png/53x53bb.png",
+          "url": "https://apps.apple.com/cn/app/id1525863146"
+        },
+        {
+          "rank": 15,
+          "name": "我的花园世界",
+          "developer": "厦门麟贝互娱科技有限公司",
+          "category": "游戏",
+          "price": "免费",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/21/ca/76/21ca7633-cc46-8f3e-aa56-d827a16436cf/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/53x53bb.png",
+          "url": "https://apps.apple.com/cn/app/id6746321359"
+        },
+        {
+          "rank": 16,
+          "name": "幻唐志：逍遥外传",
+          "developer": "Guangzhou Duoyi Network Co., Ltd.",
+          "category": "游戏",
+          "price": "免费",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/f5/cc/f7/f5ccf71c-c565-b07e-86a3-8a1f6f662890/AppIcon-0-0-1x_U007epad-0-11-0-85-220.png/53x53bb.png",
+          "url": "https://apps.apple.com/cn/app/id1282917929"
+        },
+        {
+          "rank": 17,
+          "name": "三国：冰河时代",
+          "developer": "EVISTA PTE. LTD.",
+          "category": "游戏",
+          "price": "免费",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/26/eb/49/26eb49d0-c8c4-8031-4565-059c2c134b12/AppIcon-0-0-1x_U007emarketing-0-11-0-85-220.png/53x53bb.png",
+          "url": "https://apps.apple.com/cn/app/id6503432459"
+        },
+        {
+          "rank": 18,
+          "name": "指尖四川麻将",
+          "developer": "Shenzhen Zen-Game Technology CO.,LTD",
+          "category": "游戏",
+          "price": "免费",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/e8/f2/0c/e8f20c56-1962-c522-c3b6-4834585189c9/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/53x53bb.png",
+          "url": "https://apps.apple.com/cn/app/id891616303"
+        },
+        {
+          "rank": 19,
+          "name": "穿越火线-枪战王者",
+          "developer": "Shenzhen Tencent Tianyou Technology Ltd",
+          "category": "游戏",
+          "price": "免费",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/99/79/85/99798503-97d3-9e8a-36f4-733eef786871/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/53x53bb.png",
+          "url": "https://apps.apple.com/cn/app/id1042545880"
+        },
+        {
+          "rank": 20,
+          "name": "逆水寒",
+          "developer": "网易移动游戏",
+          "category": "游戏",
+          "price": "免费",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/d1/05/8a/d1058a3e-9d50-5681-daf1-67b92b4b4390/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/53x53bb.png",
+          "url": "https://apps.apple.com/cn/app/id1541570980"
+        }
+      ],
+      "us_free": [
+        {
+          "rank": 1,
+          "name": "Tidy Room!",
+          "developer": "Circle Games",
+          "category": "Games",
+          "price": "免费",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/13/00/82/130082ce-f6e1-7f34-5dee-0a41784d39c0/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/53x53bb.png",
+          "url": "https://apps.apple.com/us/app/id6831317859"
+        },
+        {
+          "rank": 2,
+          "name": "Meowdoku!",
+          "developer": "Oakever Games",
+          "category": "Games",
+          "price": "免费",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/0c/0d/01/0c0d014c-752e-65b4-27b7-c2d9b324dce6/AppIcon-0-0-1x_U007epad-0-11-0-85-220.png/53x53bb.png",
+          "url": "https://apps.apple.com/us/app/id6761760135"
+        },
+        {
+          "rank": 3,
+          "name": "Chess.com - Play and Learn",
+          "developer": "Chess.com",
+          "category": "Games",
+          "price": "免费",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/ec/b1/60/ecb1601a-78f4-6fee-b8a4-861da7490450/AppIcon-0-0-1x_U007epad-0-1-0-0-85-220.png/53x53bb.png",
+          "url": "https://apps.apple.com/us/app/id329218549"
+        },
+        {
+          "rank": 4,
+          "name": "Roblox",
+          "developer": "Roblox Corporation",
+          "category": "Games",
+          "price": "免费",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/02/c1/fd/02c1fd54-5fed-f825-0c62-6a5095301157/AppIcon-0-0-1x_U007epad-0-1-0-85-220.png/53x53bb.png",
+          "url": "https://apps.apple.com/us/app/id431946152"
+        },
+        {
+          "rank": 5,
+          "name": "Tidy House: Clean Room Sort",
+          "developer": "Shycheese",
+          "category": "Games",
+          "price": "免费",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/23/12/5b/23125b9d-2686-a983-a151-a85b5af79563/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/53x53bb.png",
+          "url": "https://apps.apple.com/us/app/id6829605223"
+        },
+        {
+          "rank": 6,
+          "name": "Meta Horizon",
+          "developer": "Meta Platforms, Inc.",
+          "category": "Games",
+          "price": "免费",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/22/16/3e/22163ebc-422b-d353-2e54-0dd84db8d3df/AppIcon-MetaHorizon-0-0-1x_U007emarketing-0-8-0-85-220.png/53x53bb.png",
+          "url": "https://apps.apple.com/us/app/id1366478176"
+        },
+        {
+          "rank": 7,
+          "name": "Base Demolish",
+          "developer": "Voodoo",
+          "category": "Games",
+          "price": "免费",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/ad/ed/6d/aded6d12-1b53-66d8-4110-7d560cc39fb0/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/53x53bb.png",
+          "url": "https://apps.apple.com/us/app/id6797715356"
+        },
+        {
+          "rank": 8,
+          "name": "Magic Sort!",
+          "developer": "Grand Games A.Ş.",
+          "category": "Games",
+          "price": "免费",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/a6/90/1d/a6901d04-e436-5202-a1f5-d48e134f2070/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/53x53bb.png",
+          "url": "https://apps.apple.com/us/app/id6499209744"
+        },
+        {
+          "rank": 9,
+          "name": "Charades Guess Game · Guessly",
+          "developer": "smak apps",
+          "category": "Games",
+          "price": "免费",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/ec/9d/b7/ec9db724-6b62-5652-acbd-ca6aae4f7980/AppIcon-0-0-1x_U007epad-0-1-85-220.png/53x53bb.png",
+          "url": "https://apps.apple.com/us/app/id6473058122"
+        },
+        {
+          "rank": 10,
+          "name": "Sort Streak: Color Puzzle",
+          "developer": "Oakever Games",
+          "category": "Games",
+          "price": "免费",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/36/ad/61/36ad61f8-2125-16ca-0008-1eb0fbfa6d84/AppIcon-0-0-1x_U007epad-0-11-0-85-220.png/53x53bb.png",
+          "url": "https://apps.apple.com/us/app/id6812166638"
+        },
+        {
+          "rank": 11,
+          "name": "Vita Mahjong",
+          "developer": "Vita Studio",
+          "category": "Games",
+          "price": "免费",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/64/27/e8/6427e82e-96e5-8601-8ba2-66e668da00da/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/53x53bb.png",
+          "url": "https://apps.apple.com/us/app/id6468921495"
+        },
+        {
+          "rank": 12,
+          "name": "Imposter Game - Party Edition",
+          "developer": "Sven Vucak",
+          "category": "Games",
+          "price": "免费",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/68/46/f4/6846f45a-611e-9ec4-d137-80e88f9b1b0f/AppIcon-0-0-1x_U007emarketing-0-11-0-85-220.png/53x53bb.png",
+          "url": "https://apps.apple.com/us/app/id6745120053"
+        },
+        {
+          "rank": 13,
+          "name": "Sled Surfers",
+          "developer": "Crazy Labs",
+          "category": "Games",
+          "price": "免费",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/79/71/fb/7971fbb7-fd91-b674-0ad4-e165b1346a59/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/53x53bb.png",
+          "url": "https://apps.apple.com/us/app/id6744975195"
+        },
+        {
+          "rank": 14,
+          "name": "Block Out! - Color Sort Puzzle",
+          "developer": "Grand Games A.Ş.",
+          "category": "Games",
+          "price": "免费",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/1f/22/cf/1f22cfd3-f31e-8a5b-5913-c44df3c1338d/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/53x53bb.png",
+          "url": "https://apps.apple.com/us/app/id6752672568"
+        },
+        {
+          "rank": 15,
+          "name": "Bus Fever Party!",
+          "developer": "Lumi Games",
+          "category": "Games",
+          "price": "免费",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/83/cd/27/83cd2789-dde0-e7f1-d134-b128d8c697cb/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/53x53bb.png",
+          "url": "https://apps.apple.com/us/app/id6746743297"
+        },
+        {
+          "rank": 16,
+          "name": "Block Blast！",
+          "developer": "Hungry Studio",
+          "category": "Games",
+          "price": "免费",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/26/c4/50/26c450cf-41a3-3132-2097-cfb8f864140e/AppIcon-0-0-1x_U007emarketing-0-11-0-sRGB-85-220.png/53x53bb.png",
+          "url": "https://apps.apple.com/us/app/id1617391485"
+        },
+        {
+          "rank": 17,
+          "name": "Slice Away! - Physics Puzzle",
+          "developer": "Pickcel Games",
+          "category": "Games",
+          "price": "免费",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/5b/68/41/5b68410b-ec47-a00b-f762-bc6535905e13/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/53x53bb.png",
+          "url": "https://apps.apple.com/us/app/id6818054527"
+        },
+        {
+          "rank": 18,
+          "name": "Paper.io 2",
+          "developer": "Voodoo",
+          "category": "Games",
+          "price": "免费",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/a1/27/5e/a1275efb-3217-0fb4-d71a-0b1da66cdfeb/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/53x53bb.png",
+          "url": "https://apps.apple.com/us/app/id1423046460"
+        },
+        {
+          "rank": 19,
+          "name": "Fortnite",
+          "developer": "Epic Games Inc.",
+          "category": "Games",
+          "price": "免费",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/1d/b5/2f/1db52f02-53d4-722e-daa9-e5a80903f333/AppIcon-0-0-1x_U007epad-0-1-85-220.png/53x53bb.png",
+          "url": "https://apps.apple.com/us/app/id6483539426"
+        },
+        {
+          "rank": 20,
+          "name": "Magic Tiles 3™: Piano Game",
+          "developer": "Amanotes Pte. Ltd.",
+          "category": "Games",
+          "price": "免费",
+          "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/5b/02/18/5b0218e5-8caa-f9c9-0d94-b9e9b92a4ad4/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/53x53bb.png",
+          "url": "https://apps.apple.com/us/app/id1443446174"
+        }
+      ]
+    },
+    "steam": [
+      {
+        "rank": 1,
+        "name": "CS2",
+        "peak": 1255940,
+        "url": "https://store.steampowered.com/app/730/"
+      },
+      {
+        "rank": 2,
+        "name": "Dota 2",
+        "peak": 774351,
+        "url": "https://store.steampowered.com/app/570/"
+      },
+      {
+        "rank": 3,
+        "name": "绝地求生 PUBG",
+        "peak": 891468,
+        "url": "https://store.steampowered.com/app/578080/"
+      },
+      {
+        "rank": 4,
+        "name": "Wallpaper Engine 壁纸引擎",
+        "peak": 112194,
+        "url": "https://store.steampowered.com/app/431960/"
+      },
+      {
+        "rank": 5,
+        "name": "流放之路2",
+        "peak": 425430,
+        "url": "https://store.steampowered.com/app/2694490/"
+      },
+      {
+        "rank": 6,
+        "name": "ROB RUN",
+        "peak": 324095,
+        "url": "https://store.steampowered.com/app/4262460/"
+      },
+      {
+        "rank": 7,
+        "name": "Deadlock",
+        "peak": 182586,
+        "url": "https://store.steampowered.com/app/1422450/"
+      },
+      {
+        "rank": 8,
+        "name": "Apex 英雄",
+        "peak": 200389,
+        "url": "https://store.steampowered.com/app/1172470/"
+      },
+      {
+        "rank": 9,
+        "name": "杀戮尖塔2",
+        "peak": 119800,
+        "url": "https://store.steampowered.com/app/2868840/"
+      },
+      {
+        "rank": 10,
+        "name": "战争雷霆",
+        "peak": 112240,
+        "url": "https://store.steampowered.com/app/236390/"
+      },
+      {
+        "rank": 11,
+        "name": "彩虹六号：围攻",
+        "peak": 84656,
+        "url": "https://store.steampowered.com/app/359550/"
+      },
+      {
+        "rank": 12,
+        "name": "漫威争锋",
+        "peak": 78842,
+        "url": "https://store.steampowered.com/app/2767030/"
+      },
+      {
+        "rank": 13,
+        "name": "App 1938090",
+        "peak": 74802,
+        "url": "https://store.steampowered.com/app/1938090/"
+      },
+      {
+        "rank": 14,
+        "name": "黎明杀机",
+        "peak": 56530,
+        "url": "https://store.steampowered.com/app/381210/"
+      },
+      {
+        "rank": 15,
+        "name": "App 1973530",
+        "peak": 80061,
+        "url": "https://store.steampowered.com/app/1973530/"
+      },
+      {
+        "rank": 16,
+        "name": "几何冲刺",
+        "peak": 53845,
+        "url": "https://store.steampowered.com/app/322170/"
+      },
+      {
+        "rank": 17,
+        "name": "星露谷物语",
+        "peak": 103294,
+        "url": "https://store.steampowered.com/app/413150/"
+      },
+      {
+        "rank": 18,
+        "name": "星际战甲",
+        "peak": 79300,
+        "url": "https://store.steampowered.com/app/230410/"
+      },
+      {
+        "rank": 19,
+        "name": "腐蚀 Rust",
+        "peak": 116043,
+        "url": "https://store.steampowered.com/app/252490/"
+      },
+      {
+        "rank": 20,
+        "name": "泰拉瑞亚",
+        "peak": 46801,
+        "url": "https://store.steampowered.com/app/105600/"
+      }
+    ]
   },
-  "bili": [
+  "tech": {
+    "hackernews": [
+      {
+        "rank": 1,
+        "title": "Open-source AI backers are organizing for a Washington fight",
+        "points": 1439,
+        "comments": 502,
+        "url": "https://www.semafor.com/article/12/23/2026/open-source-ai-backers-are-organizing-for-a-washington-fight"
+      },
+      {
+        "rank": 2,
+        "title": "Shellvetica",
+        "points": 1376,
+        "comments": 166,
+        "url": "https://eieio.games/shellvetica/"
+      },
+      {
+        "rank": 3,
+        "title": "Tell HN: Merry Christmas",
+        "points": 1222,
+        "comments": 375,
+        "url": "https://news.ycombinator.com/item?id=51039205"
+      },
+      {
+        "rank": 4,
+        "title": "Jensen Huang says Nvidia will now be a frontier AI model company",
+        "points": 1179,
+        "comments": 717,
+        "url": "https://vectorwire.ai/article/jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-company-9abdda"
+      },
+      {
+        "rank": 5,
+        "title": "Getting Started with Open Models",
+        "points": 961,
+        "comments": 138,
+        "url": "https://gist.github.com/abalashov/8d0dcc9f036381b235c0e229541b78c0"
+      },
+      {
+        "rank": 6,
+        "title": "Dutch court orders Meta to halt sales of smart glasses in the Netherlands",
+        "points": 789,
+        "comments": 1064,
+        "url": "https://www.reuters.com/world/dutch-court-orders-meta-halt-sales-smart-glasses-netherlands-2026-12-24/"
+      },
+      {
+        "rank": 7,
+        "title": "Backdoor in upstream anacron since Dec 2025",
+        "points": 493,
+        "comments": 142,
+        "url": "https://www.openwall.com/lists/oss-security/2026/12/24/12"
+      },
+      {
+        "rank": 8,
+        "title": "An Arm Hackintosh with a Metal driver for AMD RDNA3 GPUs",
+        "points": 486,
+        "comments": 219,
+        "url": "https://www.jeffgeerling.com/blog/2026/thelio-astra-hackintosh-with-amd-gpu/"
+      },
+      {
+        "rank": 9,
+        "title": "Opus had silently removed full protein sequences from our mutation SFT data",
+        "points": 294,
+        "comments": 83,
+        "url": "https://twitter.com/wufang40615703/status/2136311263143874671"
+      },
+      {
+        "rank": 10,
+        "title": "A full 0-click AirDrop chain from a TLS bug",
+        "points": 267,
+        "comments": 72,
+        "url": "https://calif.io/research/airdrop"
+      },
+      {
+        "rank": 11,
+        "title": "Show HN: I rebuilt 5.3 km of the Berlin Wall in 3D, with its 1984 graffiti",
+        "points": 257,
+        "comments": 91,
+        "url": "https://mackgrenfell.com/berlin-wall"
+      },
+      {
+        "rank": 12,
+        "title": "The hard problem of consciousness doesn't correlate with anything",
+        "points": 248,
+        "comments": 434,
+        "url": "https://www.astralcodexten.com/p/the-hard-problem-of-consciousness"
+      },
+      {
+        "rank": 13,
+        "title": "The CIA Station in Mexico: The Last JFK Assassination Records Secrets",
+        "points": 246,
+        "comments": 114,
+        "url": "https://nsarchive.gwu.edu/briefing-book/intelligence-mexico/2026-10-01/cia-station-mexico-last-jfk-assassination-records"
+      },
+      {
+        "rank": 14,
+        "title": "Show HN: Say Sans – see how English sounds",
+        "points": 216,
+        "comments": 109,
+        "url": "https://adam.am/saysans/"
+      },
+      {
+        "rank": 15,
+        "title": "For decades, he unclogged Mexico City's sewers. No one wants to replace him",
+        "points": 172,
+        "comments": 85,
+        "url": "https://www.nytimes.com/2026/12/23/world/americas/mexico-city-sewer-drains-diver.html"
+      },
+      {
+        "rank": 16,
+        "title": "The IBM mainframe: How it runs and why it survives (2023)",
+        "points": 165,
+        "comments": 79,
+        "url": "https://arstechnica.com/information-technology/2023/07/the-ibm-mainframe-how-it-runs-and-why-it-survives/"
+      },
+      {
+        "rank": 17,
+        "title": "I built a live commentator for my kids' table hockey game",
+        "points": 149,
+        "comments": 23,
+        "url": "https://simedw.com/2026/12/23/tinyrink-ice-hockey/"
+      },
+      {
+        "rank": 18,
+        "title": "I spent three months investigating Pangram's false positives",
+        "points": 145,
+        "comments": 79,
+        "url": "https://www.xda-developers.com/spent-three-months-investigating-pangram-building-own-ai-detector/"
+      },
+      {
+        "rank": 19,
+        "title": "Roc is sans-io",
+        "points": 127,
+        "comments": 25,
+        "url": "https://arjunbajaj.com/roc-is-sans-io/"
+      },
+      {
+        "rank": 20,
+        "title": "An Ode to Header Files (2025)",
+        "points": 123,
+        "comments": 91,
+        "url": "https://blog.reverberate.org/2025/01/27/an-ode-to-header-files.html"
+      }
+    ],
+    "github": []
+  },
+  "finance": [
     {
       "rank": 1,
-      "title": "2027春晚小品《心病》- 烂梗篇",
-      "owner": "正橘级",
-      "heat": 1035117,
-      "url": "https://www.bilibili.com/video/BV1ZfSszkEgj"
+      "title": "马斯克称明年AI将全方面超越人类",
+      "summary": "【马斯克称明年AI将全方面超越人类】特斯拉和SpaceX首席执行官马斯克25日在社交平台转发网友帖文，并评论：“到2027年，AI将在几乎所有方面超越人类。”他认为，人类实际上已经进入AI奇点时代，未来10至15年全球机器人数量可能达到数十",
+      "time": "15:49",
+      "url": "https://finance.eastmoney.com/a/202612253964332779.html"
     },
     {
       "rank": 2,
-      "title": "沈腾·斯内普与魁地奇比赛",
-      "owner": "岩罗Crv",
-      "heat": 1594730,
-      "url": "https://www.bilibili.com/video/BV1UnSxztE3B"
+      "title": "广州市番禺区市监局：对卡蓓诺运营方介入调查",
+      "summary": "【广州市番禺区市监局：对卡蓓诺运营方介入调查】12月25日，记者从广州市番禺区市场监督管理局了解到，该局已对广州市平辰贸易有限公司就卡蓓诺洗发水宣传内容等介入调查。据公开资料显示，广州市平辰贸易有限公司为卡蓓诺商标持有者及运营方。此前该品牌",
+      "time": "15:48",
+      "url": "https://finance.eastmoney.com/a/202612253964332650.html"
     },
     {
       "rank": 3,
-      "title": "【王昭君-梦江南】皮肤PV上线，邀请林俊杰为皮肤创作特别版《江南》！",
-      "owner": "王者荣耀",
-      "heat": 246414,
-      "url": "https://www.bilibili.com/video/BV11tStzhEpv"
+      "title": "一品红：全资子公司获盐酸丙卡特罗颗粒药品注册证书",
+      "summary": "【一品红：全资子公司获盐酸丙卡特罗颗粒药品注册证书】一品红(300723.SZ)公告称，公司全资子公司广州一品红制药近日收到国家药监局核准签发的盐酸丙卡特罗颗粒《药品注册证书》。该药品注册分类为化学药品3类，视同通过一致性评价，适应症为缓解",
+      "time": "15:48",
+      "url": "https://finance.eastmoney.com/a/202612253964332552.html"
     },
     {
       "rank": 4,
-      "title": "【纪录片】人生一串 第四季 08 扬名立万",
-      "owner": "哔哩哔哩纪录片",
-      "heat": 1139945,
-      "url": "https://www.bilibili.com/video/BV1VEUUzNERo"
+      "title": "晨星预计美六大科技巨头明年资本支出达1.2万亿美元 增速从87%骤降至约30%",
+      "summary": "【晨星预计美六大科技巨头明年资本支出达1.2万亿美元 增速从87%骤降至约30%】晨星公司预计，谷歌、微软、亚马逊、Meta、SpaceX和甲骨文这六家公司明年的合计资本支出将达到1.2万亿美元，高于今年预计的9000亿美元，但增速将从今年",
+      "time": "15:46",
+      "url": "https://finance.eastmoney.com/a/202612253964332211.html"
     },
     {
       "rank": 5,
-      "title": "宿傩！我从地狱回来了！咒术回战真结局漏出【年度动画巡礼】",
-      "owner": "特效小哥studio",
-      "heat": 1760171,
-      "url": "https://www.bilibili.com/video/BV1cSUDzQEVo"
+      "title": "海泰新光：光通信业务整体仍处于培育拓展阶段",
+      "summary": "【海泰新光：光通信业务整体仍处于培育拓展阶段】海泰新光(688677)12月25日在互动平台表示，光通信业务整体仍处于培育拓展阶段，新技术研发、客户验证及商业化落地均存在不确定性。",
+      "time": "15:44",
+      "url": "https://finance.eastmoney.com/a/202612253964328784.html"
     },
     {
       "rank": 6,
-      "title": "【景区TV】滚啊！你们到底从哪来的啊！",
-      "owner": "大乾乾是顾乾宇",
-      "heat": 720356,
-      "url": "https://www.bilibili.com/video/BV1ztSHzTEDM"
+      "title": "偷拍侵犯隐私 荷兰一法院裁决禁售Meta智能眼镜",
+      "summary": "【偷拍侵犯隐私 荷兰一法院裁决禁售Meta智能眼镜】荷兰阿姆斯特丹一家法院24日作出裁决，禁止美国元宇宙平台公司(Meta)的智能眼镜在荷兰境内销售，称该设备极易在他人不知情的情况下对其进行拍摄。Meta不认同法院裁决，并表示将提起上诉。",
+      "time": "15:43",
+      "url": "https://finance.eastmoney.com/a/202612253964328469.html"
     },
     {
       "rank": 7,
-      "title": "《假如你是一个破骨细胞》你身上有个细胞，专门啃老？",
-      "owner": "未知坐标-",
-      "heat": 2198295,
-      "url": "https://www.bilibili.com/video/BV1ypUSznEju"
+      "title": "江苏电力现货市场转入正式运行",
+      "summary": "【江苏电力现货市场转入正式运行】江苏电力现货市场正式转入运行，成为继山西、广东、山东、甘肃、蒙西、湖北、浙江、河北南网、安徽、陕西、福建、南方区域电力市场之后，第13个转入正式运行的地区，电力现货市场建设在长三角负荷中心再落一子。",
+      "time": "15:42",
+      "url": "https://finance.eastmoney.com/a/202612253964328384.html"
     },
     {
       "rank": 8,
-      "title": "也就是说...",
-      "owner": "Mythend",
-      "heat": 512450,
-      "url": "https://www.bilibili.com/video/BV1DgSWz4EEj"
+      "title": "杰富瑞：看好SpaceX达成2027新增10GW算力的目标",
+      "summary": "【杰富瑞：看好SpaceX达成2027新增10GW算力的目标】SpaceX计划2027年新增约10GW的AI算力容量，杰富瑞对该目标较有信心。该行分析师Julien Dumoulin-Smith 24日在给客户的报告中指出，若达标，Spac",
+      "time": "15:41",
+      "url": "https://finance.eastmoney.com/a/202612253964327870.html"
     },
     {
       "rank": 9,
-      "title": "《火之章》德爷差点冻死在火山上！睡火炕 吃叫花鸡 别太滋润了",
-      "owner": "沫子瞪片",
-      "heat": 81592,
-      "url": "https://www.bilibili.com/video/BV16kS8zfEXL"
+      "title": "英特尔披露多项进展 内存分层降本最高39%",
+      "summary": "【英特尔披露多项进展 内存分层降本最高39%】在2026年IEEE国际电子器件大会上，英特尔代工发表了多项研究成果，涉及面向数据中心和AI的内存优化、锗纳米带晶体管进展，以及先进逻辑晶体管微缩和3D架构的关键使能技术。英特尔代工的研究显示，",
+      "time": "15:41",
+      "url": "https://finance.eastmoney.com/a/202612253964327793.html"
     },
     {
       "rank": 10,
-      "title": "【独家】《第一序列 第二季》第3集 必须有人牺牲【12月国创】",
-      "owner": "哔哩哔哩国创",
-      "heat": 586197,
-      "url": "https://www.bilibili.com/video/BV1bgUSz8Ei6"
+      "title": "永杰新材：拟5000万元—1亿元回购公司股份",
+      "summary": "【永杰新材：拟5000万元—1亿元回购公司股份】永杰新材(603271)12月25日公告，公司拟以5000万元—1亿元回购股份，用于员工持股计划或股权激励，回购股份价格不超过45.41元/股。",
+      "time": "15:41",
+      "url": "https://finance.eastmoney.com/a/202612253964328647.html"
     },
     {
       "rank": 11,
-      "title": "这个技艺不能失手，会它的只剩一个70岁老人",
-      "owner": "江寻千",
-      "heat": 1241727,
-      "url": "https://www.bilibili.com/video/BV1uiSszbEDo"
+      "title": "华工科技：800G和1.6T光模块已批量交付",
+      "summary": "【华工科技：800G和1.6T光模块已批量交付】华工科技12月25日在互动平台表示，公司国内算力中心光模块客户覆盖头部互联网厂商和设备厂商，800G和1.6T光模块已批量交付。公司高度关注前沿技术发展情况，对于与主业相关的前沿技术会进行前瞻",
+      "time": "15:36",
+      "url": "https://finance.eastmoney.com/a/202612253964326245.html"
     },
     {
       "rank": 12,
-      "title": "《猫咪代码开源》",
-      "owner": "龙馍馍",
-      "heat": 3840515,
-      "url": "https://www.bilibili.com/video/BV1ZfUDzyEtU"
+      "title": "上海医药：子公司获得医疗器械注册证",
+      "summary": "【上海医药：子公司获得医疗器械注册证】上海医药(601607.SH)公告称，公司下属上药康鸽收到上海市药品监督管理局颁发的医疗器械注册证，产品为一次性使用输卵管组合导管，适用于子宫输卵管造影及选择性输卵管造影、疏通和治疗。该产品获批标志上药",
+      "time": "15:34",
+      "url": "https://finance.eastmoney.com/a/202612253964326146.html"
     },
     {
       "rank": 13,
-      "title": "搞政变为什么不能砍预算？【奇葩小国54】",
-      "owner": "小约翰可汗",
-      "heat": 1739696,
-      "url": "https://www.bilibili.com/video/BV1cmUUzLEoY"
+      "title": "康缘药业：获得六味苷糖片药品注册证书",
+      "summary": "【康缘药业：获得六味苷糖片药品注册证书】康缘药业(600557.SH)公告称，公司近日收到国家药品监督管理局签发的六味苷糖片《药品注册证书》。该药品为中药创新药1.1类，用于更年期综合征中医辨证属肾阴虚证，症见潮热汗出、眩晕、骨关节肌肉痛、",
+      "time": "15:34",
+      "url": "https://finance.eastmoney.com/a/202612253964326060.html"
     },
     {
       "rank": 14,
-      "title": "【独家】《三体短篇集：平行之境》第2集 火鸡科学家【12月国创】",
-      "owner": "哔哩哔哩国创",
-      "heat": 1525206,
-      "url": "https://www.bilibili.com/video/BV1ZfUrz9EsW"
+      "title": "韩国迎寒潮 首尔发布今冬首个寒潮预警",
+      "summary": "【韩国迎寒潮 首尔发布今冬首个寒潮预警】韩国行政安全部（行安部）25日将寒潮灾难危机预警上调到第二级别“注意”，首尔市也将于下午9时发布今冬首个寒潮预警。",
+      "time": "15:34",
+      "url": "https://finance.eastmoney.com/a/202612253964326443.html"
     },
     {
       "rank": 15,
-      "title": "雷神回应被毁灭博士反杀【AI整活放映厅】",
-      "owner": "啊Pro派",
-      "heat": 469870,
-      "url": "https://www.bilibili.com/video/BV1mcSszpEFa"
+      "title": "12月25日涨停复盘：29只股涨停 广东鸿图4连板",
+      "summary": "【12月25日涨停复盘：29只股涨停 广东鸿图4连板】涨停个股数量方面，今日共计29股涨停，另有22只个股盘中一度触及涨停，封板率56.86%。",
+      "time": "15:31",
+      "url": "https://finance.eastmoney.com/a/202612253964323791.html"
     },
     {
       "rank": 16,
-      "title": "“能不能喊我们几个一声爷们”",
-      "owner": "央视新闻",
-      "heat": 362188,
-      "url": "https://www.bilibili.com/video/BV1B6SxzyEqi"
+      "title": "超声电子：目前覆铜板业务订单充足 产能利用率良好",
+      "summary": "【超声电子：目前覆铜板业务订单充足 产能利用率良好】超声电子(000823)12月25日在互动平台表示，目前，公司覆铜板业务订单充足，产能利用率良好，公司将根据订单和市场需求情况合理安排生产，保障产品交付。公司是苹果公司合格供应商，基于商业",
+      "time": "15:31",
+      "url": "https://finance.eastmoney.com/a/202612253964324243.html"
     },
     {
       "rank": 17,
-      "title": "逃遍90后小时候最想看完的动画片，你都还记得吗？【AI整活放映厅】",
-      "owner": "我是日行一扇",
-      "heat": 774861,
-      "url": "https://www.bilibili.com/video/BV1hmUSzPEs2"
+      "title": "客户信息遭贩卖？招行辟谣：不存在客户信息泄露的情况",
+      "summary": "【客户信息遭贩卖？招行辟谣：不存在客户信息泄露的情况】12月25日，“招行辟谣”微信公众号发布声明表示，近日，个别账号在境外网络平台发布有人贩卖所谓招商银行客户信息的情况。经核查，网传信息与该行真实客户信息不符。",
+      "time": "15:25",
+      "url": "https://finance.eastmoney.com/a/202612253964322989.html"
     },
     {
       "rank": 18,
-      "title": "预祝各位干员新年快乐，感恩有大家的2026，新的一年，希望大家好好吃饭，天天开心！",
-      "owner": "老飞宇66",
-      "heat": 70986,
-      "url": "https://www.bilibili.com/video/BV11PUXzcESH"
+      "title": "MiniMax在腾讯上单日创建沙箱峰值超千万个",
+      "summary": "【MiniMax在腾讯上单日创建沙箱峰值超千万个】腾讯云通过官方公众号介绍与MiniMax在大模型研发领域的最新合作进展。腾讯云表示，过去一年，随着MiniMax从M2.5一路迭代至M4，其在腾讯云上单日创建的沙箱峰值已超千万个；同时，Ag",
+      "time": "15:23",
+      "url": "https://finance.eastmoney.com/a/202612253964323431.html"
     },
     {
       "rank": 19,
-      "title": "树 ？！",
-      "owner": "这是烟树嘞",
-      "heat": 586346,
-      "url": "https://www.bilibili.com/video/BV1ayUSzKE1b"
+      "title": "资管大佬称美联储或比预期更早转向 贵金属将迎重大利好",
+      "summary": "【资管大佬称美联储或比预期更早转向 贵金属将迎重大利好】Crescat Capital创始人兼首席执行官Kevin Smith最新表示，为应对迫在眉睫的经济衰退威胁，美联储将不得不比市场目前预期的更早改变其鹰派政策路线——这一转变将对贵金属",
+      "time": "15:20",
+      "url": "https://finance.eastmoney.com/a/202612253964319859.html"
     },
     {
       "rank": 20,
-      "title": "王者荣耀 x 林俊杰《江南》｜特别版MV首发",
-      "owner": "王者荣耀",
-      "heat": 131115,
-      "url": "https://www.bilibili.com/video/BV1cdS4zWEGk"
+      "title": "国债期货收盘全线下跌",
+      "summary": "【国债期货收盘全线下跌】30年期主力合约跌0.18%报119.260元，10年期主力合约跌0.06%报110.450元，5年期主力合约跌0.04%报107.050元，2年期主力合约跌0.03%报102.790元。",
+      "time": "15:19",
+      "url": "https://finance.eastmoney.com/a/202612253964320441.html"
     },
     {
       "rank": 21,
-      "title": "老中，你终于觉醒系统了！",
-      "owner": "星球研究所",
-      "heat": 1565269,
-      "url": "https://www.bilibili.com/video/BV1ErSNzWEgU"
+      "title": "外交部：中方已敦促美方不得推动芯片法案落地生效 否则中方必将坚决反制",
+      "summary": "【外交部：中方已敦促美方不得推动芯片法案落地生效 否则中方必将坚决反制】12月25日，外交部发言人郭嘉昆主持例行记者会。有记者提问，美国总统特朗普表示自己将签署芯片出口管制法案。中方已敦促美方不要将该法案变成法律，如果特朗普确实签署此项法案",
+      "time": "15:18",
+      "url": "https://finance.eastmoney.com/a/202612253964318387.html"
     },
     {
       "rank": 22,
-      "title": "女皇捡到了一只。。。",
-      "owner": "龙武仙",
-      "heat": 340115,
-      "url": "https://www.bilibili.com/video/BV1ziSWz6EbG"
+      "title": "马斯克称星链条款遭乌蓄意违反",
+      "summary": "【马斯克称星链条款遭乌蓄意违反】美国太空探索技术公司首席执行官马斯克12月24日在社交媒体发文称，民用系统并非用于进攻性军事行动，这一直是“星链”的服务条款。他称，相关条款遭到蓄意违反，并表示自己“无法尊重那些背弃承诺的人”。",
+      "time": "15:14",
+      "url": "https://finance.eastmoney.com/a/202612253964321257.html"
     },
     {
       "rank": 23,
-      "title": "【新宿决战】史上最菜 VS 现代最菜",
-      "owner": "乔亮乔小拿",
-      "heat": 553087,
-      "url": "https://www.bilibili.com/video/BV1MiSszbEzE"
+      "title": "花旗：如果美联储明年由鹰转鸽 科技股、黄金等有望迎来新机会",
+      "summary": "【花旗：如果美联储明年由鹰转鸽 科技股、黄金等有望迎来新机会】花旗银行在最新一份研究报告中指出，美联储很可能会在2027年年底前转向降息。花旗表示，政策利率已经达到可能放缓AI相关投资的水平，而AI投资正是美国经济增长的关键驱动力。如果美联",
+      "time": "15:12",
+      "url": "https://finance.eastmoney.com/a/202612253964315844.html"
     },
     {
       "rank": 24,
-      "title": "《钢铁侠4：白罐战甲》复联5片尾托尼到底是谁？假如我是漫威编剧 |  本作品由Seko生成",
-      "owner": "作弊者无夕",
-      "heat": 236659,
-      "url": "https://www.bilibili.com/video/BV1MzSsz4EbM"
+      "title": "国家统计局：2026年全国棉花产量658.4万吨 同比下降0.9%",
+      "summary": "【国家统计局：2026年全国棉花产量658.4万吨 同比下降0.9%】国家统计局公布的全国棉花产量数据显示，2026年全国棉花播种面积4528.0万亩，比上年增加59.3万亩，增长1.3%；单产145.4公斤/亩，比上年减少3.2公斤/亩，",
+      "time": "15:09",
+      "url": "https://finance.eastmoney.com/a/202612253964313934.html"
     },
     {
       "rank": 25,
-      "title": "微光原创寓言·古埃及系列｜学舌",
-      "owner": "微光丨Glimmer",
-      "heat": 371675,
-      "url": "https://www.bilibili.com/video/BV1xkSszsEmF"
+      "title": "ETF两市成交额4220.66亿 较上一交易日减少143.19亿",
+      "summary": "【ETF两市成交额4220.66亿 较上一交易日减少143.19亿】数据显示，今日收盘，ETF两市成交额报4220.66亿元，较上一交易日减少143.19亿元。分类型来看，股票型ETF成交额1496.64亿元，增加74.17亿元；债券型ET",
+      "time": "15:03",
+      "url": "https://finance.eastmoney.com/a/202612253964311090.html"
     },
     {
       "rank": 26,
-      "title": "数万年来，善恶标准是如何被人类定义的？",
-      "owner": "星团菌",
-      "heat": 433348,
-      "url": "https://www.bilibili.com/video/BV14ZSWzsE48"
+      "title": "科创50ETF广发成交近90亿创历史天量 较上一日激增超11.6倍",
+      "summary": "【科创50ETF广发成交近90亿创历史天量 较上一日激增超11.6倍】数据显示，2只宽基ETF成交爆量，科创50ETF广发（588060）全天成交近90亿，创历史天量，较上一日激增超11.6倍，全天换手率达99.8%；沪深300ETF华夏（",
+      "time": "15:03",
+      "url": "https://finance.eastmoney.com/a/202612253964311449.html"
     },
     {
       "rank": 27,
-      "title": "三国杀迷局！天意爷的大旱剧本！桓大司马的一生叹息！",
-      "owner": "渤海小吏",
-      "heat": 51094,
-      "url": "https://www.bilibili.com/video/BV1ZyStzSEtu"
+      "title": "市场监管总局发布消费提示：植物甾醇类保健产品不等于降脂药",
+      "summary": "【市场监管总局发布消费提示：植物甾醇类保健产品不等于降脂药】市场监管总局发布植物甾醇类保健食品消费提示。植物甾醇因结构与胆固醇相似、可在肠道内竞争性抑制胆固醇吸收，被广泛用于血脂健康相关产品。一些商家将其包装成“植物他汀”“吃油不伤血管”的",
+      "time": "15:02",
+      "url": "https://finance.eastmoney.com/a/202612253964310039.html"
     },
     {
       "rank": 28,
-      "title": "那个天生就不喜欢吵架的朋友：",
-      "owner": "锤子game",
-      "heat": 764749,
-      "url": "https://www.bilibili.com/video/BV1HGUXzRE5t"
+      "title": "A股三大指数收跌 成交额仅1.23万亿 稀土板块逆市大涨",
+      "summary": "【收盘播报】沪指跌0.72%，深证成指跌1.60%，创业板指跌2.18%。成交额超1.2万亿，稀土板块逆市大涨，影视院线、消费电子、广告营销、机器人、元件、传媒、半导体板块跌幅居前。",
+      "time": "15:00",
+      "url": "https://finance.eastmoney.com/a/202612253964307781.html"
     },
     {
       "rank": 29,
-      "title": "蓝可儿案｜一张截图传了十年，翻开27页法医报告，看看第15页到底划掉了什么",
-      "owner": "老更夫讲卷宗",
-      "heat": 777770,
-      "url": "https://www.bilibili.com/video/BV1zZUDzjEPe"
+      "title": "国内商品期货收盘 主力合约多数下跌",
+      "summary": "国内商品期货收盘，主力合约多数下跌。跌幅方面，欧线集运跌超6%，氢氧化锂跌近6%，低硫燃油、碳酸锂跌超5%，棉花跌超4%，棉纱跌近3%，沪镍、沪铝、苹果、铸造铝、焦煤跌超2%，烧碱跌近2%，豆二、生猪、焦炭、豆粕、红枣等跌超1%；涨幅方面，",
+      "time": "15:00",
+      "url": "https://finance.eastmoney.com/a/202612253964307647.html"
     },
     {
       "rank": 30,
-      "title": "史上最强青梅VS现代最强天降",
-      "owner": "果冻lui",
-      "heat": 211236,
-      "url": "https://www.bilibili.com/video/BV1QQSxzTEtU"
-    },
-    {
-      "rank": 31,
-      "title": "Opus5.6到底多离谱？大模型终局之战！",
-      "owner": "GenJi是真想教会你",
-      "heat": 327889,
-      "url": "https://www.bilibili.com/video/BV1mKSbzvE5M"
-    },
-    {
-      "rank": 32,
-      "title": "《琴吹䌷 新宿决战打宿傩》完。",
-      "owner": "Mo_n1",
-      "heat": 746441,
-      "url": "https://www.bilibili.com/video/BV1bRSWz4Ezo"
-    },
-    {
-      "rank": 33,
-      "title": "《命运扳机》法莉角色PV：Re Mi Fa",
-      "owner": "命运扳机",
-      "heat": 823053,
-      "url": "https://www.bilibili.com/video/BV1RTSxzTEz6"
-    },
-    {
-      "rank": 34,
-      "title": "不加一滴水的酥锅，罐头般的口感保姆级教程来袭！！",
-      "owner": "村驴",
-      "heat": 658506,
-      "url": "https://www.bilibili.com/video/BV1Y1USzvEz1"
-    },
-    {
-      "rank": 35,
-      "title": "我的枕头是荞麦做的 砸进去的眼泪 会在早春发芽!",
-      "owner": "廖浚杰Vlog",
-      "heat": 234603,
-      "url": "https://www.bilibili.com/video/BV1LnSszzEtv"
-    },
-    {
-      "rank": 36,
-      "title": "整蛊！趁女友熟睡连夜偷偷带她去1000公里外的海边…醒后再把她整破防！",
-      "owner": "盖里老哥",
-      "heat": 219980,
-      "url": "https://www.bilibili.com/video/BV1QoStzrEyB"
-    },
-    {
-      "rank": 37,
-      "title": "消失这么久我去复活仓鼠店了",
-      "owner": "百花街萌鼠屋",
-      "heat": 1566480,
-      "url": "https://www.bilibili.com/video/BV13YUXz3EQh"
-    },
-    {
-      "rank": 38,
-      "title": "又来到南通盘鱼塘，塘主说没有10000斤鱼不收钱，拉一网看看有多少鱼",
-      "owner": "李维刚的日常",
-      "heat": 442383,
-      "url": "https://www.bilibili.com/video/BV1pGS4zXEgv"
-    },
-    {
-      "rank": 39,
-      "title": "「玲珑心愿」特别纪念PV",
-      "owner": "明日方舟",
-      "heat": 2386240,
-      "url": "https://www.bilibili.com/video/BV11fUSzdEDQ"
-    },
-    {
-      "rank": 40,
-      "title": "嘿嘿 钓鱼真好玩～",
-      "owner": "钓什么鱼",
-      "heat": 320485,
-      "url": "https://www.bilibili.com/video/BV1tfSxzaExo"
-    }
-  ],
-  "steam": [
-    {
-      "rank": 1,
-      "title": "CS2",
-      "heat": 1255940,
-      "url": "https://store.steampowered.com/app/730/"
-    },
-    {
-      "rank": 2,
-      "title": "Dota 2",
-      "heat": 774351,
-      "url": "https://store.steampowered.com/app/570/"
-    },
-    {
-      "rank": 3,
-      "title": "绝地求生 PUBG",
-      "heat": 891468,
-      "url": "https://store.steampowered.com/app/578080/"
-    },
-    {
-      "rank": 4,
-      "title": "Wallpaper Engine 壁纸引擎",
-      "heat": 112194,
-      "url": "https://store.steampowered.com/app/431960/"
-    },
-    {
-      "rank": 5,
-      "title": "流放之路2",
-      "heat": 425430,
-      "url": "https://store.steampowered.com/app/2694490/"
-    },
-    {
-      "rank": 6,
-      "title": "ROB RUN",
-      "heat": 324095,
-      "url": "https://store.steampowered.com/app/4262460/"
-    },
-    {
-      "rank": 7,
-      "title": "Deadlock",
-      "heat": 182586,
-      "url": "https://store.steampowered.com/app/1422450/"
-    },
-    {
-      "rank": 8,
-      "title": "Apex 英雄",
-      "heat": 200389,
-      "url": "https://store.steampowered.com/app/1172470/"
-    },
-    {
-      "rank": 9,
-      "title": "杀戮尖塔2",
-      "heat": 119800,
-      "url": "https://store.steampowered.com/app/2868840/"
-    },
-    {
-      "rank": 10,
-      "title": "战争雷霆",
-      "heat": 112240,
-      "url": "https://store.steampowered.com/app/236390/"
-    },
-    {
-      "rank": 11,
-      "title": "彩虹六号：围攻",
-      "heat": 84656,
-      "url": "https://store.steampowered.com/app/359550/"
-    },
-    {
-      "rank": 12,
-      "title": "漫威争锋",
-      "heat": 78842,
-      "url": "https://store.steampowered.com/app/2767030/"
-    },
-    {
-      "rank": 13,
-      "title": "App 1938090",
-      "heat": 74802,
-      "url": "https://store.steampowered.com/app/1938090/"
-    },
-    {
-      "rank": 14,
-      "title": "黎明杀机",
-      "heat": 56530,
-      "url": "https://store.steampowered.com/app/381210/"
-    },
-    {
-      "rank": 15,
-      "title": "App 1973530",
-      "heat": 80061,
-      "url": "https://store.steampowered.com/app/1973530/"
-    },
-    {
-      "rank": 16,
-      "title": "几何冲刺",
-      "heat": 53845,
-      "url": "https://store.steampowered.com/app/322170/"
-    },
-    {
-      "rank": 17,
-      "title": "星露谷物语",
-      "heat": 103294,
-      "url": "https://store.steampowered.com/app/413150/"
-    },
-    {
-      "rank": 18,
-      "title": "星际战甲",
-      "heat": 79300,
-      "url": "https://store.steampowered.com/app/230410/"
-    },
-    {
-      "rank": 19,
-      "title": "腐蚀 Rust",
-      "heat": 116043,
-      "url": "https://store.steampowered.com/app/252490/"
-    },
-    {
-      "rank": 20,
-      "title": "泰拉瑞亚",
-      "heat": 46801,
-      "url": "https://store.steampowered.com/app/105600/"
-    }
-  ],
-  "youtube": [],
-  "github": [
-    {
-      "repo": "nextlevelbuilder/ui-ux-pro-max-skill",
-      "desc": "An AI skill that provides design intelligence for building professional UI/UX across multiple platforms.",
-      "lang": "Python",
-      "heat": "170,392",
-      "growth": "1,251",
-      "url": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill"
-    },
-    {
-      "repo": "google-gemini/demolab",
-      "desc": "Skills, prompts, and scripts used to build and reproduce Gemini model demos",
-      "lang": "JavaScript",
-      "heat": "9,551",
-      "growth": "560",
-      "url": "https://github.com/google-gemini/demolab"
-    },
-    {
-      "repo": "google/skills",
-      "desc": "Agent Skills for Google products and technologies",
-      "lang": "Python",
-      "heat": "27,517",
-      "growth": "267",
-      "url": "https://github.com/google/skills"
-    },
-    {
-      "repo": "NVIDIA/NOCA",
-      "desc": "NVIDIA Open Computer Agent (NOCA): a computer-use agent and CLI for desktop, browser, and terminal workflows on isolated target machines.",
-      "lang": "Python",
-      "heat": "12,467",
-      "growth": "1,669",
-      "url": "https://github.com/NVIDIA/NOCA"
-    },
-    {
-      "repo": "earendil-works/pi",
-      "desc": "AI agent toolkit: unified LLM API, agent loop, TUI, coding agent CLI",
-      "lang": "TypeScript",
-      "heat": "129,482",
-      "growth": "422",
-      "url": "https://github.com/earendil-works/pi"
-    },
-    {
-      "repo": "stablyai/orca",
-      "desc": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.",
-      "lang": "TypeScript",
-      "heat": "211,414",
-      "growth": "3,035",
-      "url": "https://github.com/stablyai/orca"
-    },
-    {
-      "repo": "kalil0321/reverse-api-engineer",
-      "desc": "Reverse engineer any website into a typed API client. Works with Claude Code, Codex, Cursor and OpenCode.",
-      "lang": "Python",
-      "heat": "10,295",
-      "growth": "986",
-      "url": "https://github.com/kalil0321/reverse-api-engineer"
-    },
-    {
-      "repo": "f/prompts.chat",
-      "desc": "f.k.a. Awesome ChatGPT Prompts. Share, discover, and collect prompts from the community. Free and open source — self-host for your organization with complete privacy.",
-      "lang": "MDX",
-      "heat": "181,256",
-      "growth": "127",
-      "url": "https://github.com/f/prompts.chat"
-    },
-    {
-      "repo": "hacksider/Deep-Live-Cam",
-      "desc": "real time face swap and one-click video deepfake with only a single image",
-      "lang": "Python",
-      "heat": "102,050",
-      "growth": "450",
-      "url": "https://github.com/hacksider/Deep-Live-Cam"
-    },
-    {
-      "repo": "alibaba/open-code-review",
-      "desc": "Secure, fast, efficient, battle-tested at Alibaba's scale. Hybrid architecture code review tool: deterministic pipelines + LLM Agent, precise line-level comments, built-in multi-language ruleset (NPE, thread-safety, XSS, SQL injection), OpenAI & Anthropic compatible.",
-      "lang": "Go",
-      "heat": "60,930",
-      "growth": "444",
-      "url": "https://github.com/alibaba/open-code-review"
-    },
-    {
-      "repo": "BerriAI/litellm",
-      "desc": "The fastest, litest AI Gateway. Rust core with Python SDK. Call 100+ LLM APIs in OpenAI (or native) format with cost tracking, guardrails, load balancing, and logging [Bedrock, Azure, OpenAI, Anthropic, OpenAI, VertexAI, vLLM, Nvidia NIM]",
-      "lang": "Python",
-      "heat": "65,827",
-      "growth": "75",
-      "url": "https://github.com/BerriAI/litellm"
-    },
-    {
-      "repo": "fastrepl/anarlog",
-      "desc": "Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK & native Rust/GPUI alternative to Granola.",
-      "lang": "Rust",
-      "heat": "14,253",
-      "growth": "373",
-      "url": "https://github.com/fastrepl/anarlog"
-    },
-    {
-      "repo": "anthropics/skills",
-      "desc": "Public repository for Agent Skills",
-      "lang": "Python",
-      "heat": "211,971",
-      "growth": "414",
-      "url": "https://github.com/anthropics/skills"
-    },
-    {
-      "repo": "pingdotgg/t3code",
-      "desc": "The best way to control Claude Code, Codex and more from any computer or phone",
-      "lang": "TypeScript",
-      "heat": "111,202",
-      "growth": "1,051",
-      "url": "https://github.com/pingdotgg/t3code"
-    },
-    {
-      "repo": "anthropics/sandbox-runtime",
-      "desc": "A lightweight sandboxing tool for enforcing filesystem and network restrictions on arbitrary processes at the OS level, without requiring a container.",
-      "lang": "TypeScript",
-      "heat": "8,449",
-      "growth": "435",
-      "url": "https://github.com/anthropics/sandbox-runtime"
-    },
-    {
-      "repo": "pydantic/monty",
-      "desc": "A secure Python sandbox, written in Rust, for code written by AI.",
-      "lang": "Rust",
-      "heat": "9,915",
-      "growth": "118",
-      "url": "https://github.com/pydantic/monty"
-    },
-    {
-      "repo": "Thysrael/Horizon",
-      "desc": "📡 Your own AI-powered news radar. Generates daily briefings in English & Chinese. | 用 AI 构建你专属的新闻雷达",
-      "lang": "Python",
-      "heat": "17,151",
-      "growth": "361",
-      "url": "https://github.com/Thysrael/Horizon"
-    },
-    {
-      "repo": "x119/OpenIHU",
-      "desc": "Take control of your Volvo.",
-      "lang": "Python",
-      "heat": "257",
-      "growth": "37",
-      "url": "https://github.com/x119/OpenIHU"
+      "title": "信息披露违规，万辰集团受到行政处罚！董事长王丽卿也辞职了",
+      "summary": "【信息披露违规，万辰集团受到行政处罚！董事长王丽卿也辞职了】12月24日，连锁量贩零食品牌“好想来”母公司万辰集团连发两个公告，宣布董事长王丽卿及财务总监兼副总经理蔡冬娜辞职，并透露因信息披露违规，公司及三名高管被证监会警告，并合计被罚款5",
+      "time": "14:58",
+      "url": "https://finance.eastmoney.com/a/202612253964305655.html"
     }
   ]
 }
