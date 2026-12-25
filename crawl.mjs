@@ -174,6 +174,61 @@ async function crawlFinance() {
   }
 }
 
+async function crawlZhihu() {
+  try {
+    const j = await getJson("https://api.zhihu.com/topstory/hot-lists/total?limit=50");
+    return (j?.data || [])
+      .map((it, i) => {
+        const t = it.target || {};
+        return {
+          rank: i + 1,
+          title: t.title || "",
+          heat: it.detail_text || "",
+          url: (t.url || "").replace("api.zhihu.com", "www.zhihu.com"),
+        };
+      })
+      .filter((x) => x.title);
+  } catch {
+    return null;
+  }
+}
+
+async function crawlDouyin() {
+  try {
+    const j = await getJson(
+      "https://www.douyin.com/aweme/v1/web/hot/search/list/?device_platform=webapp&aid=6383",
+      { Referer: "https://www.douyin.com/" }
+    );
+    return (j?.data?.word_list || [])
+      .map((it) => ({
+        rank: it.position || 0,
+        title: it.word || "",
+        heat: it.hot_value ?? null,
+        url: `https://www.douyin.com/search/${encodeURIComponent(it.word || "")}`,
+      }))
+      .filter((x) => x.title);
+  } catch {
+    return null;
+  }
+}
+
+async function crawlBili() {
+  try {
+    const j = await getJson("https://api.bilibili.com/x/web-interface/popular?ps=40&pn=1");
+    return (j?.data?.list || []).map((it, i) => ({
+      rank: i + 1,
+      title: it.title,
+      owner: it.owner?.name || "",
+      heat: it.stat?.view || 0,
+      url: it.bvid
+        ? `https://www.bilibili.com/video/${it.bvid}`
+        : `https://www.bilibili.com/video/av${it.aid}`,
+    }));
+  } catch {
+    return null;
+  }
+}
+
 function stamp() {
   const d = new Date();
   const p = (n) => String(n).padStart(2, "0");
@@ -188,12 +243,12 @@ function fallback(fresh, prevVal, name, failures) {
 }
 
 async function run() {
-  let prev = { game: { appstore: {} }, tech: {}, finance: [] };
+  let prev = { game: { appstore: {} }, tech: {}, finance: [], life: {} };
   try {
     prev = JSON.parse(await fs.readFile(path.join(DATA, "latest.json"), "utf8"));
   } catch {}
 
-  const [cnFree, cnGross, usFree, steam, hn, github, finance] = await Promise.all([
+  const [cnFree, cnGross, usFree, steam, hn, github, finance, zhihu, douyin, bili] = await Promise.all([
     crawlAppStore("cn", "topfreeapplications"),
     crawlAppStore("cn", "topgrossingapplications"),
     crawlAppStore("us", "topfreeapplications"),
@@ -201,6 +256,9 @@ async function run() {
     crawlHN(),
     crawlGithub(),
     crawlFinance(),
+    crawlZhihu(),
+    crawlDouyin(),
+    crawlBili(),
   ]);
 
   const failures = [];
@@ -214,6 +272,9 @@ async function run() {
       hackernews: hn ? "ok" : "stale",
       github: github ? "ok" : "stale",
       finance: finance ? "ok" : "stale",
+      zhihu: zhihu ? "ok" : "stale",
+      douyin: douyin ? "ok" : "stale",
+      bili: bili ? "ok" : "stale",
     },
     game: {
       appstore: {
@@ -228,6 +289,11 @@ async function run() {
       github: fallback(github, prev.tech?.github, "github", failures),
     },
     finance: fallback(finance, prev.finance, "finance", failures),
+    life: {
+      zhihu: fallback(zhihu, prev.life?.zhihu, "zhihu", failures),
+      douyin: fallback(douyin, prev.life?.douyin, "douyin", failures),
+      bili: fallback(bili, prev.life?.bili, "bili", failures),
+    },
   };
 
   await fs.mkdir(DATA, { recursive: true });
@@ -243,7 +309,7 @@ const isMain = process.argv[1] && fileURLToPath(import.meta.url) === path.resolv
 if (isMain) {
   const { out, failures } = await run();
   console.log(
-    `[crawl] AppStore ${out.game.appstore.cn_free.length}/${out.game.appstore.cn_grossing.length}/${out.game.appstore.us_free.length} | Steam ${out.game.steam.length} | HN ${out.tech.hackernews.length} | GitHub ${out.tech.github.length} | 财经 ${out.finance.length}`
+    `[crawl] AppStore ${out.game.appstore.cn_free.length}/${out.game.appstore.cn_grossing.length}/${out.game.appstore.us_free.length} | Steam ${out.game.steam.length} | HN ${out.tech.hackernews.length} | GitHub ${out.tech.github.length} | 财经 ${out.finance.length} | 知乎 ${out.life.zhihu.length} | 抖音 ${out.life.douyin.length} | B站 ${out.life.bili.length}`
   );
   if (failures.length) console.log("[crawl] 以下源失败，已用上一份数据:", failures.join(", "));
 }

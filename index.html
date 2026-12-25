@@ -76,6 +76,7 @@
   <a href="#game"><span class="dot"></span>游戏</a>
   <a href="#tech"><span class="dot"></span>科技</a>
   <a href="#finance"><span class="dot"></span>财经</a>
+  <a href="#life"><span class="dot"></span>生活</a>
 </nav>
 
 <main>
@@ -108,6 +109,15 @@
     <h2>📈 财经 <span class="tag">东方财富快讯</span></h2>
     <div class="cards">
       <div class="card full"><h3>财经快讯</h3><ol id="f-news"></ol></div>
+    </div>
+  </section>
+
+  <section class="vertical" id="life">
+    <h2>🏠 生活 <span class="tag">知乎 · 抖音 · B站</span></h2>
+    <div class="cards">
+      <div class="card"><h3>知乎热榜</h3><ol id="l-zhihu"></ol></div>
+      <div class="card"><h3>抖音热榜</h3><ol id="l-douyin"></ol></div>
+      <div class="card full"><h3>B站热门</h3><ol id="l-bili"></ol></div>
     </div>
   </section>
 </main>
@@ -184,6 +194,21 @@ function renderGithub(list) {
     </li>`).join("");
 }
 
+// 通用热榜（知乎/抖音/B站）
+function renderHot(id, list, { sub, heatRaw } = {}) {
+  const el = $(id);
+  if (!list || !list.length) { el.innerHTML = '<div class="m">暂无数据</div>'; return; }
+  el.innerHTML = list.map((it) => `
+    <li class="row">
+      <span class="${rc(it.rank)}">${it.rank}</span>
+      <div class="body">
+        <div class="t"><a href="${esc(it.url)}" target="_blank" rel="noopener">${esc(it.title)}</a></div>
+        ${sub ? `<div class="m">${esc(sub(it))}</div>` : ""}
+      </div>
+      <span class="heat">${heatRaw ? esc(heatRaw(it)) : fmt(it.heat)}</span>
+    </li>`).join("");
+}
+
 // 财经快讯
 function renderFinance(list) {
   const el = $("f-news");
@@ -208,6 +233,9 @@ function render(d) {
   renderHN(d.tech?.hackernews);
   renderGithub(d.tech?.github);
   renderFinance(d.finance);
+  renderHot("l-zhihu", d.life?.zhihu, { heatRaw: (it) => it.heat });
+  renderHot("l-douyin", d.life?.douyin);
+  renderHot("l-bili", d.life?.bili, { sub: (it) => it.owner });
   if (d.updatedAt) $("updated").textContent = "更新于 " + new Date(d.updatedAt).toLocaleString("zh-CN");
 }
 
