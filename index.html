@@ -133,7 +133,7 @@ function renderAppStore(id, list) {
       <span class="${rc(it.rank)}">${it.rank}</span>
       <img class="icon" src="${esc(it.icon)}" loading="lazy" onerror="this.style.visibility='hidden'" alt="" />
       <div class="body">
-        <div class="t">${esc(it.name)}</div>
+        <div class="t"><a href="${esc(it.url)}" target="_blank" rel="noopener">${esc(it.name)}</a></div>
         <div class="m">${esc(it.developer)}</div>
       </div>
       <span class="price">${esc(it.price)}</span>
@@ -159,7 +159,10 @@ function renderHN(list) {
   el.innerHTML = list.map((it) => `
     <li class="row">
       <span class="${rc(it.rank)}">${it.rank}</span>
-      <div class="body"><div class="t"><a href="${esc(it.url)}" target="_blank" rel="noopener">${esc(it.title)}</a></div></div>
+      <div class="body">
+        <div class="t"><a href="${esc(it.url)}" target="_blank" rel="noopener">${esc(it.titleZh || it.title)}</a></div>
+        ${it.titleZh ? `<div class="m">${esc(it.title)}</div>` : ""}
+      </div>
       <span class="heat">${it.points}pt</span>
       <span class="time">${it.comments}评</span>
     </li>`).join("");

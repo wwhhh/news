@@ -54,6 +54,14 @@ async function getJson(url, headers = {}) {
   return resp.json();
 }
 
+async function translate(text) {
+  const url =
+    "https://translate.googleapis.com/translate_a/single?client=gtx&sl=auto&tl=zh-CN&dt=t&q=" +
+    encodeURIComponent(text);
+  const j = await getJson(url);
+  return (j?.[0] || []).map((p) => p?.[0] || "").join("") || text;
+}
+
 // ---- 游戏：App Store 排行榜 ----
 async function appstoreList(country, feed, label) {
   const url = `https://itunes.apple.com/${country}/rss/${feed}/limit=20/genre=6014/json`;
@@ -115,13 +123,21 @@ async function crawlTech() {
     const j = await getJson(
       "https://hn.algolia.com/api/v1/search?tags=front_page&hitsPerPage=20"
     );
-    out.hackernews = (j?.hits || []).map((h, i) => ({
-      rank: i + 1,
-      title: h.title || h.story_title || "",
-      points: h.points ?? 0,
-      comments: h.num_comments ?? 0,
-      url: h.url || `https://news.ycombinator.com/item?id=${h.objectID}`,
-    })).filter((x) => x.title);
+    const items = (j?.hits || [])
+      .map((h, i) => ({
+        rank: i + 1,
+        title: h.title || h.story_title || "",
+        points: h.points ?? 0,
+        comments: h.num_comments ?? 0,
+        url: h.url || `https://news.ycombinator.com/item?id=${h.objectID}`,
+      }))
+      .filter((x) => x.title);
+    out.hackernews = await Promise.all(
+      items.map(async (it) => {
+        try { it.titleZh = await translate(it.title); } catch { it.titleZh = ""; }
+        return it;
+      })
+    );
   } catch (e) {
     errors.push("hn: " + (e.message || e));
   }
