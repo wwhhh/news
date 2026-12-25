@@ -67,7 +67,7 @@ async function translate(text) {
 async function crawlAppStore(country, feed) {
   try {
     const j = await getJson(
-      `https://itunes.apple.com/${country}/rss/${feed}/limit=20/genre=6014/json`
+      `https://itunes.apple.com/${country}/rss/${feed}/limit=200/genre=6014/json`
     );
     return (j?.feed?.entry || []).map((e, i) => {
       const id = e.id?.attributes?.["im:id"];
@@ -92,7 +92,7 @@ async function crawlSteam() {
     const j = await getJson(
       "https://api.steampowered.com/ISteamChartsService/GetMostPlayedGames/v1/"
     );
-    return (j?.response?.ranks || []).slice(0, 20).map((r) => ({
+    return (j?.response?.ranks || []).slice(0, 50).map((r) => ({
       rank: r.rank,
       name: NAME_MAP[r.appid] || `App ${r.appid}`,
       peak: r.peak_in_game,
@@ -106,7 +106,7 @@ async function crawlSteam() {
 async function crawlHN() {
   try {
     const j = await getJson(
-      "https://hn.algolia.com/api/v1/search?tags=front_page&hitsPerPage=20"
+      "https://hn.algolia.com/api/v1/search?tags=front_page&hitsPerPage=30"
     );
     const items = (j?.hits || [])
       .map((h, i) => ({
@@ -160,7 +160,7 @@ async function crawlGithub() {
 async function crawlFinance() {
   try {
     const j = await getJson(
-      "https://np-listapi.eastmoney.com/comm/web/getFastNewsList?client=web&biz=web_724&fastColumn=102&sortEnd=&pageSize=30&req_trace=1"
+      "https://np-listapi.eastmoney.com/comm/web/getFastNewsList?client=web&biz=web_724&fastColumn=102&sortEnd=&pageSize=50&req_trace=1"
     );
     return (j?.data?.fastNewsList || []).map((it, i) => ({
       rank: i + 1,
@@ -214,7 +214,7 @@ async function crawlDouyin() {
 
 async function crawlBili() {
   try {
-    const j = await getJson("https://api.bilibili.com/x/web-interface/popular?ps=40&pn=1");
+    const j = await getJson("https://api.bilibili.com/x/web-interface/popular?ps=50&pn=1");
     return (j?.data?.list || []).map((it, i) => ({
       rank: i + 1,
       title: it.title,

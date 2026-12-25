@@ -2,40 +2,43 @@
 <html lang="zh-CN">
 <head>
 <meta charset="utf-8" />
-<meta name="viewport" content="width=device-width, initial-scale=1" />
-<title>垂直赛道情报 · 游戏 / 科技 / 财经</title>
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+<meta name="theme-color" content="#0e1117" />
+<title>垂直赛道情报 · 游戏 / 科技 / 财经 / 生活</title>
 <style>
   :root { color-scheme: dark; }
   * { box-sizing: border-box; }
+  html { -webkit-text-size-adjust: 100%; }
   body {
     margin: 0; background: #0e1117; color: #e6e6e6;
     font: 14px/1.6 -apple-system, "Segoe UI", "Microsoft YaHei", sans-serif;
   }
   a { color: inherit; text-decoration: none; }
+  button { font-family: inherit; }
 
   .sidebar {
-    position: fixed; top: 0; left: 0; bottom: 0; width: 176px;
+    position: fixed; top: 0; left: 0; bottom: 0; width: 180px;
     background: #12161d; border-right: 1px solid #23272f;
     padding: 20px 12px; overflow-y: auto;
   }
   .sidebar .logo { font-size: 16px; font-weight: 700; margin: 0 8px 18px; color: #fff; }
   .sidebar a {
-    display: flex; align-items: center; gap: 9px; padding: 10px 12px;
+    display: flex; align-items: center; gap: 9px; padding: 11px 12px;
     margin: 2px 0; border-radius: 8px; color: #9aa3b2; font-size: 14px;
   }
   .sidebar a:hover { background: #1b212b; color: #e6e6e6; }
   .sidebar a.active { background: #1f2a3a; color: #4c9aff; font-weight: 600; }
   .sidebar .dot { width: 7px; height: 7px; border-radius: 50%; background: currentColor; opacity: .75; flex: 0 0 auto; }
 
-  main { margin-left: 176px; padding: 24px 28px; max-width: 1160px; }
-  header { display: flex; align-items: baseline; gap: 14px; margin-bottom: 24px; }
+  main { margin-left: 180px; padding: 24px 28px; max-width: 1160px; }
+  header { display: flex; align-items: center; gap: 14px; margin-bottom: 24px; }
   header h1 { font-size: 20px; margin: 0; }
   header .sub { color: #8b93a3; font-size: 12.5px; }
   header .spacer { flex: 1; }
-  button { background: #2f81f7; color: #fff; border: 0; border-radius: 6px; padding: 7px 14px; font-size: 12.5px; cursor: pointer; }
-  button:disabled { opacity: .5; }
+  header button { background: #2f81f7; color: #fff; border: 0; border-radius: 6px; padding: 8px 14px; font-size: 13px; cursor: pointer; }
+  header button:disabled { opacity: .5; }
 
-  section.vertical { margin-bottom: 38px; scroll-margin-top: 20px; }
+  section.vertical { margin-bottom: 38px; scroll-margin-top: 70px; }
   section.vertical > h2 {
     font-size: 18px; margin: 0 0 14px; padding-bottom: 10px;
     border-bottom: 1px solid #1f2530; display: flex; align-items: center; gap: 9px;
@@ -43,7 +46,6 @@
   section.vertical > h2 .tag { font-size: 11px; color: #8b93a3; background: #1c222c; padding: 2px 9px; border-radius: 10px; font-weight: normal; }
 
   .cards { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; }
-  @media (max-width: 760px) { .cards { grid-template-columns: 1fr; } }
   .card { background: #151a22; border: 1px solid #23272f; border-radius: 12px; padding: 14px 16px; }
   .card.full { grid-column: 1 / -1; }
   .card h3 { margin: 0 0 10px; font-size: 13.5px; color: #c6cdd8; font-weight: 600; }
@@ -51,9 +53,15 @@
   ol { margin: 0; padding: 0; list-style: none; }
   .row { display: flex; gap: 10px; align-items: center; padding: 7px 2px; border-bottom: 1px solid #161c25; }
   .row:last-child { border-bottom: 0; }
-  .rank { flex: 0 0 22px; text-align: center; font-weight: 700; color: #8b93a3; font-size: 12.5px; font-variant-numeric: tabular-nums; }
-  .rank.top { color: #f0883e; }
-  .icon { flex: 0 0 30px; width: 30px; height: 30px; border-radius: 7px; object-fit: cover; background: #1f2530; }
+  .rank {
+    flex: 0 0 24px; height: 24px; line-height: 24px; text-align: center;
+    border-radius: 6px; font-weight: 700; color: #8b93a3; font-size: 12px;
+    font-variant-numeric: tabular-nums; background: #1b212b;
+  }
+  .rank.r1 { background: #f5c518; color: #1a1200; }
+  .rank.r2 { background: #9aa5b1; color: #14181d; }
+  .rank.r3 { background: #c98a4b; color: #1c1004; }
+  .icon { flex: 0 0 34px; width: 34px; height: 34px; border-radius: 7px; object-fit: cover; background: #1f2530; }
   .body { flex: 1; min-width: 0; }
   .t { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
   .t a:hover { color: #4c9aff; }
@@ -63,10 +71,33 @@
   .time { color: #6b7280; font-size: 11.5px; white-space: nowrap; }
   .price { color: #8b93a3; font-size: 12px; white-space: nowrap; }
 
+  .more { border-bottom: 0 !important; padding-top: 10px; }
+  .more-btn {
+    width: 100%; background: #1a2029; color: #9aa3b2; border: 1px solid #23272f;
+    border-radius: 8px; padding: 8px 0; font-size: 12.5px; cursor: pointer;
+  }
+  .more-btn:hover { color: #e6e6e6; }
+
   @media (max-width: 760px) {
-    .sidebar { position: static; width: 100%; display: flex; flex-wrap: wrap; gap: 4px; border-right: 0; border-bottom: 1px solid #23272f; padding: 10px 12px; }
+    body { font-size: 13px; }
+    .sidebar {
+      position: sticky; top: 0; z-index: 30; width: 100%; height: auto;
+      display: flex; flex-direction: row; align-items: center;
+      overflow-x: auto; white-space: nowrap; -webkit-overflow-scrolling: touch;
+      padding: 8px 10px; border-right: 0; border-bottom: 1px solid #23272f;
+    }
     .sidebar .logo { display: none; }
-    main { margin-left: 0; padding: 16px; }
+    .sidebar a { flex: 0 0 auto; padding: 7px 13px; margin: 0 2px; font-size: 13px; }
+    main { margin-left: 0; padding: 14px 12px; }
+    header { margin-bottom: 16px; flex-wrap: wrap; }
+    header h1 { font-size: 17px; }
+    section.vertical { margin-bottom: 28px; }
+    .cards { grid-template-columns: 1fr; gap: 12px; }
+    .card { padding: 12px 12px; }
+    .row { padding: 8px 0; }
+    .icon { flex-basis: 38px; width: 38px; height: 38px; }
+    .m { font-size: 11px; }
+    .heat, .growth, .time, .price { font-size: 11px; }
   }
 </style>
 </head>
@@ -132,110 +163,110 @@ const fmt = (n) => {
   if (n >= 1e4) return (n / 1e4).toFixed(1) + "万";
   return n.toLocaleString();
 };
-const rc = (r) => (r <= 3 ? "rank top" : "rank");
+const rc = (r) => (r <= 3 ? "rank r" + r : "rank");
+const SHOW = 20;
 
-// App Store 榜单
-function renderAppStore(id, list) {
-  const el = $(id);
-  if (!list || !list.length) { el.innerHTML = '<div class="m">暂无数据</div>'; return; }
-  el.innerHTML = list.map((it) => `
-    <li class="row">
-      <span class="${rc(it.rank)}">${it.rank}</span>
-      <img class="icon" src="${esc(it.icon)}" loading="lazy" onerror="this.style.visibility='hidden'" alt="" />
-      <div class="body">
-        <div class="t"><a href="${esc(it.url)}" target="_blank" rel="noopener">${esc(it.name)}</a></div>
-        <div class="m">${esc(it.developer)}</div>
-      </div>
-      <span class="price">${esc(it.price)}</span>
-    </li>`).join("");
+let DATA = null;
+const expandState = {};
+
+const rowApp = (it) => `
+  <li class="row">
+    <span class="${rc(it.rank)}">${it.rank}</span>
+    <img class="icon" src="${esc(it.icon)}" loading="lazy" onerror="this.style.visibility='hidden'" alt="" />
+    <div class="body">
+      <div class="t"><a href="${esc(it.url)}" target="_blank" rel="noopener">${esc(it.name)}</a></div>
+      <div class="m">${esc(it.developer)}</div>
+    </div>
+    <span class="price">${esc(it.price)}</span>
+  </li>`;
+
+const rowSteam = (it) => `
+  <li class="row">
+    <span class="${rc(it.rank)}">${it.rank}</span>
+    <div class="body"><div class="t"><a href="${esc(it.url)}" target="_blank" rel="noopener">${esc(it.name)}</a></div></div>
+    <span class="heat">峰值 ${fmt(it.peak)}</span>
+  </li>`;
+
+const rowHN = (it) => `
+  <li class="row">
+    <span class="${rc(it.rank)}">${it.rank}</span>
+    <div class="body">
+      <div class="t"><a href="${esc(it.url)}" target="_blank" rel="noopener">${esc(it.titleZh || it.title)}</a></div>
+      ${it.titleZh ? `<div class="m">${esc(it.title)}</div>` : ""}
+    </div>
+    <span class="heat">${it.points}pt</span>
+    <span class="time">${it.comments}评</span>
+  </li>`;
+
+const rowGithub = (it, i) => `
+  <li class="row">
+    <span class="${rc(i + 1)}">${i + 1}</span>
+    <div class="body" style="white-space:normal">
+      <div class="t"><a href="${esc(it.url)}" target="_blank" rel="noopener"><b>${esc(it.repo)}</b></a></div>
+      ${it.desc ? `<div class="m">${esc(it.desc)}</div>` : ""}
+    </div>
+    <span class="heat">★ ${esc(it.stars || "0")}</span>
+    ${it.today ? `<span class="growth">+${esc(it.today)}</span>` : ""}
+  </li>`;
+
+const rowFinance = (it) => `
+  <li class="row" style="align-items:flex-start">
+    <span class="${rc(it.rank)}">${it.rank}</span>
+    <div class="body" style="white-space:normal">
+      <div class="t"><a href="${esc(it.url)}" target="_blank" rel="noopener">${esc(it.title)}</a></div>
+      ${it.summary ? `<div class="m" style="white-space:normal">${esc(it.summary)}</div>` : ""}
+    </div>
+    <span class="time">${esc(it.time)}</span>
+  </li>`;
+
+const rowHot = (it, sub, heatRaw) => `
+  <li class="row">
+    <span class="${rc(it.rank)}">${it.rank}</span>
+    <div class="body">
+      <div class="t"><a href="${esc(it.url)}" target="_blank" rel="noopener">${esc(it.title)}</a></div>
+      ${sub ? `<div class="m">${esc(sub(it))}</div>` : ""}
+    </div>
+    <span class="heat">${heatRaw ? esc(heatRaw(it)) : fmt(it.heat)}</span>
+  </li>`;
+
+const cards = [
+  { id: "g-cn-free", get: () => DATA.game?.appstore?.cn_free, row: rowApp },
+  { id: "g-cn-grossing", get: () => DATA.game?.appstore?.cn_grossing, row: rowApp },
+  { id: "g-us-free", get: () => DATA.game?.appstore?.us_free, row: rowApp },
+  { id: "g-steam", get: () => DATA.game?.steam, row: rowSteam },
+  { id: "t-hn", get: () => DATA.tech?.hackernews, row: rowHN },
+  { id: "t-github", get: () => DATA.tech?.github, row: rowGithub },
+  { id: "f-news", get: () => DATA.finance, row: rowFinance },
+  { id: "l-zhihu", get: () => DATA.life?.zhihu, row: (it) => rowHot(it, null, (x) => x.heat) },
+  { id: "l-douyin", get: () => DATA.life?.douyin, row: (it) => rowHot(it) },
+  { id: "l-bili", get: () => DATA.life?.bili, row: (it) => rowHot(it, (x) => x.owner) },
+];
+
+function drawCard(c) {
+  const items = c.get() || [];
+  const expanded = expandState[c.id];
+  const visible = expanded ? items : items.slice(0, SHOW);
+  const moreCount = items.length - visible.length;
+  const html = visible.map(c.row).join("");
+  const btn = moreCount > 0
+    ? `<li class="more"><button class="more-btn" onclick="toggleCard('${c.id}')">${expanded ? "收起" : "展开全部 " + items.length + " 条"} ▾</button></li>`
+    : "";
+  $(c.id).innerHTML = (html || '<li class="m" style="padding:8px 2px">暂无数据</li>') + btn;
 }
 
-// Steam
-function renderSteam(list) {
-  const el = $("g-steam");
-  if (!list || !list.length) { el.innerHTML = '<div class="m">暂无数据</div>'; return; }
-  el.innerHTML = list.map((it) => `
-    <li class="row">
-      <span class="${rc(it.rank)}">${it.rank}</span>
-      <div class="body"><div class="t"><a href="${esc(it.url)}" target="_blank" rel="noopener">${esc(it.name)}</a></div></div>
-      <span class="heat">峰值 ${fmt(it.peak)}</span>
-    </li>`).join("");
+function toggleCard(id) {
+  expandState[id] = !expandState[id];
+  const c = cards.find((x) => x.id === id);
+  if (c) drawCard(c);
 }
 
-// Hacker News
-function renderHN(list) {
-  const el = $("t-hn");
-  if (!list || !list.length) { el.innerHTML = '<div class="m">暂无数据</div>'; return; }
-  el.innerHTML = list.map((it) => `
-    <li class="row">
-      <span class="${rc(it.rank)}">${it.rank}</span>
-      <div class="body">
-        <div class="t"><a href="${esc(it.url)}" target="_blank" rel="noopener">${esc(it.titleZh || it.title)}</a></div>
-        ${it.titleZh ? `<div class="m">${esc(it.title)}</div>` : ""}
-      </div>
-      <span class="heat">${it.points}pt</span>
-      <span class="time">${it.comments}评</span>
-    </li>`).join("");
-}
-
-// GitHub
-function renderGithub(list) {
-  const el = $("t-github");
-  if (!list || !list.length) { el.innerHTML = '<div class="m">暂无数据</div>'; return; }
-  el.innerHTML = list.map((it, i) => `
-    <li class="row">
-      <span class="${rc(i + 1)}">${i + 1}</span>
-      <div class="body" style="white-space:normal">
-        <div class="t"><a href="${esc(it.url)}" target="_blank" rel="noopener"><b>${esc(it.repo)}</b></a></div>
-        ${it.desc ? `<div class="m">${esc(it.desc)}</div>` : ""}
-      </div>
-      <span class="heat">★ ${esc(it.stars || "0")}</span>
-      ${it.today ? `<span class="growth">+${esc(it.today)}</span>` : ""}
-    </li>`).join("");
-}
-
-// 通用热榜（知乎/抖音/B站）
-function renderHot(id, list, { sub, heatRaw } = {}) {
-  const el = $(id);
-  if (!list || !list.length) { el.innerHTML = '<div class="m">暂无数据</div>'; return; }
-  el.innerHTML = list.map((it) => `
-    <li class="row">
-      <span class="${rc(it.rank)}">${it.rank}</span>
-      <div class="body">
-        <div class="t"><a href="${esc(it.url)}" target="_blank" rel="noopener">${esc(it.title)}</a></div>
-        ${sub ? `<div class="m">${esc(sub(it))}</div>` : ""}
-      </div>
-      <span class="heat">${heatRaw ? esc(heatRaw(it)) : fmt(it.heat)}</span>
-    </li>`).join("");
-}
-
-// 财经快讯
-function renderFinance(list) {
-  const el = $("f-news");
-  if (!list || !list.length) { el.innerHTML = '<div class="m">暂无数据</div>'; return; }
-  el.innerHTML = list.map((it) => `
-    <li class="row" style="align-items:flex-start">
-      <span class="${rc(it.rank)}">${it.rank}</span>
-      <div class="body" style="white-space:normal">
-        <div class="t"><a href="${esc(it.url)}" target="_blank" rel="noopener">${esc(it.title)}</a></div>
-        ${it.summary ? `<div class="m" style="white-space:normal">${esc(it.summary)}</div>` : ""}
-      </div>
-      <span class="time">${esc(it.time)}</span>
-    </li>`).join("");
+function renderAll() {
+  cards.forEach(drawCard);
 }
 
 function render(d) {
-  const a = d.game?.appstore || {};
-  renderAppStore("g-cn-free", a.cn_free);
-  renderAppStore("g-cn-grossing", a.cn_grossing);
-  renderAppStore("g-us-free", a.us_free);
-  renderSteam(d.game?.steam);
-  renderHN(d.tech?.hackernews);
-  renderGithub(d.tech?.github);
-  renderFinance(d.finance);
-  renderHot("l-zhihu", d.life?.zhihu, { heatRaw: (it) => it.heat });
-  renderHot("l-douyin", d.life?.douyin);
-  renderHot("l-bili", d.life?.bili, { sub: (it) => it.owner });
+  DATA = d;
+  renderAll();
   if (d.updatedAt) $("updated").textContent = "更新于 " + new Date(d.updatedAt).toLocaleString("zh-CN");
 }
 
@@ -257,7 +288,7 @@ const links = [...document.querySelectorAll(".sidebar a")];
 const secs = links.map((a) => document.querySelector(a.getAttribute("href")));
 function spy() {
   let cur = secs[0];
-  for (const s of secs) { if (s && s.getBoundingClientRect().top <= 80) cur = s; }
+  for (const s of secs) { if (s && s.getBoundingClientRect().top <= 90) cur = s; }
   links.forEach((a) => a.classList.toggle("active", a.getAttribute("href") === "#" + cur.id));
 }
 window.addEventListener("scroll", spy, { passive: true });
