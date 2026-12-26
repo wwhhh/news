@@ -184,7 +184,9 @@ async function crawlZhihu() {
           rank: i + 1,
           title: t.title || "",
           heat: it.detail_text || "",
-          url: (t.url || "").replace("api.zhihu.com", "www.zhihu.com"),
+          url: (t.url || "")
+            .replace("api.zhihu.com", "www.zhihu.com")
+            .replace("/questions/", "/question/"),
         };
       })
       .filter((x) => x.title);
